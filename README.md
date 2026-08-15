@@ -1,4 +1,6 @@
 
+
+
 Text content of this page varies depending on whether it is displayed as HTML or as original MD file (written in Notepad++) + my possible error/omission in formatting may unintentionally alter content displayed in HTML.
 <br/>
 Textový obsah této stránky se liší podle toho, zda se zobrazí jako HTML a nebo jako MD originál (psaný v Notepad++) + moje případná chyba/opomenutí ve formátování může pozměnit zobrazený obsah v HTML i nechtěně.
@@ -13,9 +15,9 @@ Textový obsah této stránky se liší podle toho, zda se zobrazí jako HTML a 
 
 ***[📥 Win```7``` Epyc Bloatware List (services/tasks/processes/drivers/devices/installations) + NirSoft apps for comparing system via TXT/HTML + 4th mouse button AHK + some REG files. Size 1MB](https://raw.githubusercontent.com/hornster02/hornster02/main/win-bloatware.rar)***
 <br/>
-<img width="960" alt="win" src="https://github.com/user-attachments/assets/398697e5-a06a-4dd1-9d30-4d446a29f778" />
+<img width="1280" alt="win" src="https://github.com/user-attachments/assets/398697e5-a06a-4dd1-9d30-4d446a29f778" />
 <br/>
-<img width="720" alt="win-compare" src="https://github.com/user-attachments/assets/7063a12d-4156-4d6f-bb97-855c21cf6060" />
+<img width="960" alt="win-compare" src="https://github.com/user-attachments/assets/7063a12d-4156-4d6f-bb97-855c21cf6060" />
 
 [***📥 android Epyc Bloatware List + 🟦 ADB AppControl presets. Size 1MB***](https://raw.githubusercontent.com/hornster02/hornster02/main/android.rar)
 <br/>
@@ -25,17 +27,17 @@ Textový obsah této stránky se liší podle toho, zda se zobrazí jako HTML a 
 <br/>
 Remaining SYS Apps ```10``` ```16``` ```16``` (android ```4``` ```7``` ```9```)
 <br/>
-<img width="720" alt="4+9" src="https://github.com/user-attachments/assets/6a59c170-fbd6-46d3-abf2-8a66e8118f92" />
+<img width="1280" alt="4+9" src="https://github.com/user-attachments/assets/6a59c170-fbd6-46d3-abf2-8a66e8118f92" />
 
 ## Games CZ
 
-***[↗️ Češtiny do her 🔸 Počet: 110+ (text: 70+ , dabing: 40+) 🔸 Velikost: 7,5GB 🔸 Rok: 1998-2016 🔸 Na Github přidáno: 2023-2026](https://github.com/hornster02?language=&page=1&q=&sort=name&tab=repositories&type=template)***
+***[↗️ Češtiny do her 🔸 Počet: 120+ (text: 80+ , dabing: 40+) 🔸 Velikost: 7,5GB 🔸 Rok: 1998-2016 🔸 Na Github přidáno: 2023-2026](https://github.com/hornster02?language=&page=1&q=&sort=name&tab=repositories&type=template)***
 <br/>
-I'm not author of translations (most of them come from retail CD/DVD). Nejsem autor překladů (většina pochází z retail CD/DVD)
+I'm not author of translations (most of them come from retail CD/DVD). Nejsem autor překladů (většina pochází z retail CD/DVD). Hlavní filtrovací klíčová slova - "rok", fan, dabing, sub, drm
+
+■ k CZ přidávám ```SHA3_512``` (ověření souborů) + ```REG``` (instalace hry) + ```LST``` (archiv = katalog dat s přesností na byte) + složku ```_ZBYTECNOSTI``` (aktivace CZ souborem, různé menší zbytky, ...) = TotalCMD
 <br/>
-■ k CZ přidávám ```SHA3_512``` (ověření dat) + ```REG``` (instalace hry) + ```LST``` (archiv = katalog dat s přesností na byte) + složku ```_ZBYTECNOSTI``` (aktivace CZ souborem, různé menší zbytky, ...) = TotalCMD
-<br/>
-■ ```BAT``` (Windows\System32 "cmd.exe" "conhost.exe" "attrib.exe" - pokud chybí, tak je možné je jednoduše vložit) automatizace (hromadné úpravy dat, pouze ve složce spuštění) je možné nahradit čistějším TotalCMD (najít/hromadně/přejmenovat/přesunout/odstranit)
+■ ```BAT``` (Windows\System32 "cmd.exe" "conhost.exe" "attrib.exe" - pokud chybí, tak je možné je jednoduše vložit) automatizace (hromadné úpravy dat, pouze ve složce spuštění) je možné nahradit čistějším TotalCMD (spustit/najít/hromadně/přejmenovat/přesunout/odstranit)
 <br/>
 ■ slovo ```DOKUMENTY``` je označení systémových složek DocumentsAndSettings/Users/ProgramData = v různých systémech/nastaveních/jazycích/verzích her mohou být cesty různé a uvedení výchozích tedy nemá smysl = pokud hledaný soubor chybí, tak je pro jeho vygenerování zřejmě nutné hru nejdříve spustit (soubory je možné najít i podle datumu/Google/PCGW)
 <br/>
@@ -51,7 +53,7 @@ I'm not author of translations (most of them come from retail CD/DVD). Nejsem au
 <br/>
 ■ občas uveřejňuji instalátory (sám je zásadně nevytvářím) od jiných autorů (pokud jsou reálně nesehnatelné), musí ale splňovat tyto podmínky - konkurenceschopná velikost, bezpodmínečná instalace (extrahování EXE přes 7-Zip je bonus), podpora Win7, nechuť testování, je to patch
 
-***CZ patch (32-bit instalátor + 64-bit engine)*** (Výhoda - nejjednodušší způsob zprostředkování překladu komplikovanějších/velkých dat a jeho ~přijatelná velikost. Nevýhoda - překlad obsahuje pouze datové rozdíly = je závislý na 100% přesném hash patchovaných dat do posledního jejich bitu) - jednoduchá+automatická práce se soubory (ověřit je a přesunout do "_Backup" --> aktualizovat/zapsat je do původních složek). V Patch.exe nepoužívám automatizace/podmínky/stahování/úpravy registru/mimo vybranou složku = jednotlivé kroky odděluji složkami typu ```_CZ-PART1``` ```_CZ-PART2```, aby uživatel věděl, který krok případně selhal a měl možnost jednoduše použít alespoň část dat + veškeré jejich informace = 98% tvůrců patch instalátorů zná pouze 2 stavy (0/100%), ale já žádná nepřekročitelná omezení nedávám = u mých překladů je tedy možné CZ patch aplikovat jen částečně a nebo i rovnou vynechat (i když to u her většinou neuvádím) a v lepším případě se spokojit pouze s částečným překladem = jsou 4 druhy patchů -
+***CZ patch (32-bit instalátor + 64-bit engine)*** (Výhoda - nejjednodušší způsob zprostředkování překladu komplikovanějších/velkých souborů a jeho ~přijatelná velikost. Nevýhoda - překlad obsahuje pouze datové rozdíly = je závislý na 100% přesném hash patchovaných souborů do posledního jejich bitu) - jednoduchá+automatická práce se soubory (ověřit je a přesunout do "_Backup" --> aktualizovat/zapsat je do původních složek). V Patch.exe nepoužívám automatizace/podmínky/stahování/úpravy registru/mimo vybranou složku = jednotlivé kroky odděluji složkami typu ```_CZ-PART1``` ```_CZ-PART2```, aby uživatel věděl, který krok případně selhal a měl možnost jednoduše použít alespoň část dat + veškeré jejich informace = 98% tvůrců patch instalátorů zná pouze 2 stavy (0/100%), ale já žádná nepřekročitelná omezení nedávám = u mých překladů je tedy možné CZ patch aplikovat jen částečně a nebo i rovnou vynechat (i když to u her většinou neuvádím) a v lepším případě se spokojit pouze s částečným překladem = jsou 4 druhy patchů -
 <br/>
 ■ zbytečné (kdyby náhodou) - patchnutí je pro funkčnost překladu/hry zbytečné
 <br/>
@@ -65,9 +67,21 @@ I'm not author of translations (most of them come from retail CD/DVD). Nejsem au
 <br/>
 ■ hash kontrola najde chyby ```PŘED``` úpravou souborů (tato kontrola bohužel nejde vypnout) = HW/SW chyba na straně uživatele (problémy se stabilitou/poškozená/patch/mod/chybějící/přístupem omezená cílová data = 100% aplikování může být nemožné)
 <br/>
-■ hash kontrola najde chyby ```PO``` úpravě souborů které pak vrací do výchozího stavu (tato kontrola jde vypnout, ale pokud uživatel chce jistotu 100% aplikování, tak je nesmysl to dělat) = ```1``` HW/SW chyba na straně uživatele (problémy se stabilitou/poškozená data, málo paměti/místa, nežádoucí zásahy do procesu ve jménu "ochrany a bezpečí"). ```2``` chyba na straně tvůrce patche (pokud nebyla nastavena hash kontrola VŠECH dat PŘED úpravou = kontrola zdržuje, ale přesto jsem od určitých období opustil jak "žádnou kontrolu", tak "klíčový soubor" = čtení je pro SSD daleko méně škodlivé než potenciálně zbytečné zápisy, a také laikovi jednoznačně odhalí zda je problém PŘED nebo PO) = problémy se stabilitou/poškozená/patch/mod/chybějící/přístupem omezená cílová data = 100% aplikování může být nemožné.
+■ hash kontrola najde chyby ```PO``` úpravě souborů které pak vrací do výchozího stavu (tato kontrola jde vypnout, ale pokud uživatel chce jistotu 100% aplikování, tak je nesmysl to dělat) = ```1``` HW/SW chyba na straně uživatele (problémy se stabilitou/poškozené soubory, málo paměti/místa, nežádoucí zásahy do procesu ve jménu "ochrany a bezpečí"). ```2``` chyba na straně tvůrce patche (pokud nebyla nastavena hash kontrola VŠECH souborů PŘED úpravou = kontrola zdržuje, ale přesto jsem od určitých období opustil jak "žádnou kontrolu", tak "klíčový soubor" = čtení je pro SSD daleko méně škodlivé než potenciálně zbytečné zápisy, a také laikovi jednoznačně odhalí zda je problém PŘED nebo PO) = problémy se stabilitou/poškozená/patch/mod/chybějící/přístupem omezená cílová data = 100% aplikování může být nemožné.
 <br/>
 Řešení pro mírně pokročilé - v ```Checker.ini``` (TEMP) je ```MD5``` hash (32 znaků) všech souborů (před/po patchování) 🔸 číslo použité verze HDiffPatch je v (nekomprimovaném) Patch.exe (```hpatchz v```, vyšší hodnota platí) 🔸 CMD⬇️ patchování
+
+***Možné způsoby "odinstalace"*** (v TotalCMD) -
+<br/>
+❶ záloha souborů (PŘED přepsáním) = změnit datum obsahu RAR (např. rok ```2111```) + ```Automaticky přejmenovávat původní (cílové) soubory``` (kvůli nedostatečnému přejmenování může v některých hrách pořád docházet k jejich načítání, či přímo k nadřazení, čímž se může překlad/hra narušit/rozbít - toto chování uvádím u té které hry)
+<br/>
+❶ obnova souborů (PO přepsání) = odstranit soubory (```2111```) + odstranit (přejmenovat) ``` (2)```
+<br/>
+❷ záloha souborů (PŘED patchem) = zaškrtnout ```Save Backup``` (česky "Neodstraňovat složku _Backup")
+<br/>
+❷ obnova souborů (PO patchi) = přesunout data z ```_Backup``` a vše "přepsat" (nebude se nic přepisovat, ale dojde ke smazání kolizních souborů a pak přesunu)
+<br/>
+⓿ obnova souborů (PO BAT/REG/neXDELTApatchi/instalátoru) = většinou možná jen po kompletním zálohování hry. V případě REG použití např. ```Total Uninstall/Registry Workshop```
 
 ***Opravy které se nestanou*** -
 <br/>
@@ -93,6 +107,8 @@ I'm not author of translations (most of them come from retail CD/DVD). Nejsem au
 <br/>
 ■ SRT titulky vždy prohnat slovníkem
 <br/>
+■ jednotný datum obsahu RAR pro rychlou identifikaci dat
+<br/>
 ■ dodatečné ~8% datové úspory by se dosáhlo ZPAQ kompresí. Nevýhody - nutnost 2x rozbalit (RAR obal pro opravu dat) + nepodpora v RAR/7-Zip + rozbalování je o řád+ pomalejší
 
 ***Největší překlady (retail)*** -
@@ -111,11 +127,11 @@ I'm not author of translations (most of them come from retail CD/DVD). Nejsem au
 <br/>
 [```76561199485387654, [U:1:1525121926]``` - Fable 2004](https://web.archive.org/web/20260000000000*/https://steamcommunity.com/sharedfiles/filedetails/?id=3556901948)
 
-***[📥 Ultimátní seznamy CZ+SK překladů (35 000+ řádků z 43 serverů ⬇️. Velikost 1MB)](https://raw.githubusercontent.com/hornster02/hornster02/main/_cz%2Bsk-seznam.rar)***
+***[📥 Ultimátní seznamy CZ+SK překladů (35 000+ řádků z 43 serverů ⬇️ . Velikost 1MB)](https://raw.githubusercontent.com/hornster02/hornster02/main/_cz%2Bsk-seznam.rar)***
 <br/>
 [↗️ Zde je možné stáhnout minulé/současné/budoucí seznamy ("View code at this point" + "Raw") 2024-2025](https://github.com/hornster02/hornster02/commits/main/_cz%2Bsk-seznam.rar). Celá tato stránka je (včetně RARů) zálohovaná a volně dostupná na [web.archive.org](https://web.archive.org/web/20260000000000*/https://github.com/hornster02)
 <br/>
-<img width="960" alt="cz+sk" src="https://github.com/user-attachments/assets/31c8472b-8d21-49a4-bdaf-a24b187d9b10" />
+<img width="1280" alt="cz+sk" src="https://github.com/user-attachments/assets/31c8472b-8d21-49a4-bdaf-a24b187d9b10" />
 <br/>
 Pro otevření HTML je třeba FF2+, pro možnost filtrování 49+, pro úplnou podporu emoji 79+. Kód je v té nejjednodušší formě (nechtěné servery je možné snadno odstranit). PCGW 🔸 GOG 🔸 Steam 🔸 abcgames.cz 🔸 abecedaher.cz 🔸 bonusweb.cz 🔸 cdh.cz 🔸 ceskepreklady.estranky.cz 🔸 cestiny.net 🔸 cestinyodzhiliana.webnode.cz 🔸 dabingforum.cz 🔸 edownload.cz 🔸 farflame.cz 🔸 fenixprodabing.cz 🔸 folkemonovycestiny.cz 🔸 games.tiscali.cz 🔸 gamestar.cz 🔸 hannes.gameplanet.cz 🔸 hernipreklady.cz 🔸 jurgenovycestiny.cz 🔸 komunitni-preklady.org 🔸 lokalizace.net 🔸 lokalizacie.sk 🔸 madukas.cz 🔸 mrazikovycestiny.cz 🔸 necronos.pageride.cz 🔸 oldgames.sk 🔸 paranskyraj.cz 🔸 perlagroup.eu 🔸 pmx-preklady.webnode.sk 🔸 porse.cz 🔸 prekladyher.eu 🔸 raptor-cestiny.cz 🔸 rk-translations.cz 🔸 rpgcitadela.cz 🔸 sakratym.cz 🔸 slovenciny.com 🔸 spykertym.cz 🔸 squiee.cz 🔸 sukup.cz 🔸 war-forum 🔸 warcenter 🔸 warforum
 
@@ -143,6 +159,8 @@ Pro otevření HTML je třeba FF2+, pro možnost filtrování 49+, pro úplnou p
 <br/>
 ■ odstranit nutnost jakýchkoli textů/popisů v Patch.exe
 <br/>
+■ vlastní (autora) datum patchnutých souborů pro jejich rychlou identifikaci
+<br/>
 ■ 64-bit
 <br/>
 ■ po neúspěšném aplikování (rollback) se v Patch.exe logu objeví "Patching log saved to:" který nepochází z "_cz.ini" = drobný bug?
@@ -159,13 +177,13 @@ V roce 2024 vznikla CZ alternativa ISXPM [```🟦 CZMaker```](https://lokalizace
 <br/>
 V roce 2026 byl CZ Manager nahrazen revolučním ```CZManager Agent``` (zřejmě "nefunguje" ve Win7, takže i když by Win7 s některými hrami problém neměl, tak překlady do nich instalovat "nepůjdou" 🤦 = bude tedy nutné si několik let počkat až někdo šikovný všechna tato umělá omezení odstraní) který nutnost .NET Desktop Runtime odstranil, ale přidává takové ty klasické češtinářské věci jako je možnost instalace nové systémové online služby a online? instalace přes systémový ```powershell.exe```. Přesto není zas tak snadné instalátory používat (přihlášení v prohlížeči? + ```přidání vyjímek do firewallu``` + 1 instalace rozdělená do 2 oken různých programů + ? = zní to opravdu revolučně a přiznám se že i já mám z těch informací v hlavě trochu guláš, ale naštěstí je k dispozici [videonávod s komentářem 🙏](https://www.youtube.com/watch?v=iZyqh_GNlv8). Asi už bych někdy měl místo té nekonečné online instalační teorie zkusit praxi). Q - "Proč některé lokalizace nejdou stáhnout z webu?" A - "Protože je instalace tak složitá, že to není prostě technicky možné a nebo by velikost přesahovala desítky GB" (= je to složitější než offline instalace stažených operačních systémů. Velikost=nerozumím), Q - "Proč některé lokalizace nejdou stahovat z webu?" A - "některé lokalizace jsou tak složité a komplexní, že je téměř nemožné je instalovat ručně a nebo obsahují pouze rozdílové soubory" (ručně+rozdílové=nerozumím. Mezi uživatelským PC a servery lokalizace.net musí docházet k nějaké tajemné magii, racionálněji si to vysvětlit nedokážu 😕 . Ale letmý pohled na PCGW na zahraniční překlady inkriminovaných her naznačuje, že tento problém buď vyřešili a nebo se na jejich území vůbec nevyskytoval 🤔)
 <br/>
-<img width="941" alt="Inno Setup XDELTA Patch Maker" src="https://github.com/hornster02/hornster02/assets/127822397/91d7745e-6dd3-4c06-a382-794fbe422488">
+<img width="1254" alt="Inno Setup XDELTA Patch Maker" src="https://github.com/hornster02/hornster02/assets/127822397/91d7745e-6dd3-4c06-a382-794fbe422488">
 <br/>
 <img width="350" alt="czmaker" src="https://github.com/hornster02/hornster02/assets/127822397/9c3e97e2-88fd-45c1-a04f-8d9ac375eeba"> <img width="450" alt="isxpm-cz" src="https://github.com/user-attachments/assets/f868e1e7-f9c5-4322-aed3-01824db3ba23" />
 
 ***[📥 Level list (1995-2012). Velikost 1MB](https://raw.githubusercontent.com/hornster02/hornster02/main/level.rar)***
 <br/>
-<img width="960" alt="level" src="https://github.com/user-attachments/assets/025b6f96-2f79-449f-a36d-67d1232fda59" />
+<img width="1280" alt="level" src="https://github.com/user-attachments/assets/025b6f96-2f79-449f-a36d-67d1232fda59" />
 
 ***🟦 RadeonTuner + 🟦 RadeonMod, ATI Tray Tools*** - náhrada za Radeon Bloatware💩 + ATI/AMD Catalyst ***🟦 ATI GPU Scaling Fix***
 
@@ -207,13 +225,15 @@ V roce 2026 byl CZ Manager nahrazen revolučním ```CZManager Agent``` (zřejmě
 <br/>
 ■ přidat nové úložiště + vlastní složku A:\1 (nebo to provést v klientu a upravit "path") = vytvořit složku "A:\1\steamapps" ```+```  upravit soubor "config\libraryfolders.vdf" (pokud obsahuje pouze 1 úložiště, tak zkopírovat obsah mezi horní ```{``` a dolní ```}``` a ten vložit na nový řádek nad dolní ```}``` + upravit číslo na "1" + upravit "path" na "A:\\1" + odstranit hodnotu parametru "contentid" + odstranit všechny číselné řádky pod "apps") ```+``` zkopírovat upravený "libraryfolders.vdf" do "steamapps" (umístění klienta, ne A:)
 <br/>
-■ odemknout "Spustit" + "Recenze" u nestaženého/nenainstalovaného produktu (VHD/ramdisk = diskový oddíl s fake kapacitou) = spustit+pozastavit instalaci ```+``` přepnout klienta do offline (pokud už tak není nastaven ⬆️) a ukončit ho ```+``` vytvořit (nebo vložit celé z "steamapps\downloading" do "steamapps\common") podsložky ke spouštěcímu EXE (ten může být jakýkoli - třeba NirSoft) ```+``` upravit patřičný ```appmanifest_*.acf``` ("StateFlags" "4") ```+``` spustit klienta a produkt ```+``` přepnout klienta do online a počkat alespoň 10 minut (je možné spustit stovky "produktů" najednou) ```+``` zastavit všechny "produkty"
+■ odemknout "Spustit" + "Recenze" u nestaženého/nenainstalovaného produktu (VHD/ramdisk = diskový oddíl s fake kapacitou) = spustit+pozastavit instalaci ```+``` přepnout klienta do offline (pokud už tak není nastaven ⬆️) a ukončit ho ```+``` vytvořit (nebo vložit celé z "steamapps\downloading" do "steamapps\common") podsložky ke spouštěcímu EXE (ten může být jakýkoli - třeba NirSoft) ```+``` upravit patřičný ```appmanifest_*.acf``` ("StateFlags" "4") ```+``` spustit klienta a produkt (je možné spustit stovky "produktů" najednou) ```+``` přepnout klienta do online a počkat alespoň 10 minut ```+``` zastavit všechny "produkty"
 <br/>
 ■ jakýsi [Command-Line](https://developer.valvesoftware.com/wiki/Command_line_options_(Steam)) = -dev -console -nocache -nofriendsui -noverifyfiles -no-browser -disable-winh264 -forcedesktopscaling -offlinemode -cef-disable-breakpad -cef-disable-gpu -cef-disable-d3d11 -cef-single-process
 <br/>
 ■ zakázat ukládání log/crash = ```logs``` ```dumps``` (omezit přístup)
 <br/>
 ```Jak docílit?``` -
+<br/>
+■ nahradit zvráceně neefektivní aktualizační proces. Příklad aktualizace - 50GB soubor se liší 1 písmenkem na začátku a 1 písmenkem na konci = 50GB download (u BitTorrent od 2x16kb, u rozdílového patche 0)
 <br/>
 ■ skrýt ve vyhledávání recenzované/hrané produkty
 <br/>
@@ -281,7 +301,7 @@ Emoji (mají různý počet znaků) + různá písma + náhodné? HEX / části 
 
 🚫***Firewall*** (omezit přístup) - Outpost/TinyWall/🟦Firewall App Blocker. Doporučuji odstranit výchozí vyjímky.
 <br/>
-Win firewall má pravidla uložená zde ```HKLM\SYSTEM\ControlSet\services\SharedAccess\Parameters\FirewallPolicy\FirewallRules``` a zákaz svévolného přidávání vyjímek se snadno provede přidáním a úpravou oprávnění (⚠️ při neodborné manipulaci se může znemožnit internetové připojení a to dokonce bez ohledu zda jsou firewall nebo přidružené SYS služby spuštěné = chyby/varování nemusí být v Eventlogu uvedeny)
+Win firewall má pravidla uložená zde ```HKLM\SYSTEM\ControlSet\services\SharedAccess\Parameters\FirewallPolicy\FirewallRules``` a zákaz svévolného přidávání vyjímek se snadno provede úpravou oprávnění (⚠️ při neodborné manipulaci se může znemožnit internetové připojení a to dokonce bez ohledu zda jsou firewall nebo přidružené SYS služby spuštěné = chyby/varování nemusí být v Eventlogu uvedeny)
 
 🚫***🟦 hosts*** - omezit přístup k serverům ve formátu ```0.0.0.0 www.x.com``` ```0.0.0.0 x.com``` (někdy bez www nefunguje, takže jistota jsou oba formáty), http(s) se nepíše. Užitečné např. pro blokování agresivních reklam (video/animace/stahování/nové panely)
 
@@ -311,7 +331,7 @@ U WinXP je tento způsob zálohy/obnovy bezproblémový, u Win7 je to složitěj
 
 ***🟦 AlternateStreamView*** - NTFS ADS (odhalit a případně odstranit skrytá data - např. označení že soubor pochází z jiného PC). Při archivaci dat např. přes WinRAR se ve výchozím nastavení skrytá data neukládají
 
-***🟦 Registry Workshop*** - pokročilá náhrada "Regedit". Load Hive slouží pro načtení externího registru - je možné ho upravovat. Integrace s Total Uninstall se v jeho nastavení provede příkazem - ```"RegWorkshopX64.exe" /g```
+***🟦 Registry Workshop*** - pokročilá náhrada "Regedit". Load Hive slouží pro načtení externího registru - je možné ho upravovat. Integrace s Total Uninstall se v jeho nastavení provede příkazem - ```"RegWorkshopX64.exe" /g``` . Možnost při úpravách "vrátit zpět" + "opakovat"
 
 ***VMware Workstation*** (15) - možnost spustit např. Win11 ve Win7. Podpora připojení (přemostění) k internetu (router může vyřešit případné problémy s připojením) a možnost sdílení složek - host/guest (např. pro přímé stahování z Win11 do Win7). Pro úplnou funkčnost je po instalaci systému (běžné ISO) nutné v VMware připojit na virtuální mechaniku ISO s ovladači (VMware Tools) a nainstalovat je. 7-Zip umí otevřít VMDK soubor se systémem
 
@@ -381,7 +401,7 @@ ATI/AMD GPU Bios - ***🟦 GPU-Z, 🟦 RBE - Radeon BIOS Editor, 🟦 VBE7, 🟦
 
 ***🟦 Gamma Panel*** - ```softwarová``` změna jasu/kontrastu/gammy - profily - klávesové zkratky. Funguje i ve hrách (bezproblémový windowed/borderless, ale ve fullscreen některé hry změny neumožňují - ale v ```dgVoodoo2``` se tyto změny mohou vynutit - Output API / Inherit Color Profile...). Problémy s AHK - klávesu ALT poslanou (fyzicky nestisknutou) přes AHK Gamma Panel neakceptuje = při nepoužívání přepínačů (více funkcí na jedné klávese) to nemusí být problém protože Gamma Panel zkratky zřejmě bez omezení podporuje. Druhý problém je "nemožnost" spustit Gamma Panel (EXE,LNK) přes AHK protože nebude načten "gapa.ini" (obejde se to spuštěním přes AHK-->BAT-->EXE). ***PowerStrip***
 
-***🟦 UniFlash*** (MS-DOS, Rainbow Software) - uložení/obnovení CMOS paměti biosu (nastavení) do souboru. Na novějším HW možná už nefunkční (AM3+ +)
+***🟦 UniFlash*** (MS-DOS, Rainbow Software) - záloha/obnova CMOS paměti biosu (nastavení) do souboru. Na novějším HW možná už nefunkční (AM3+ +)
 
 ***🟦 NirCmd+🟦 DevManView*** - změna rozlišení+barevné hloubky+frekvence - ```c:\nircmdc.exe setdisplay 2560 1080 32 75```. Zakázání/manuální start služby 4 - ```"c:\nircmdc.exe service disabled 4"``` / ```"c:\nircmdc.exe service manual 4"```. Zapnutí/vypnutí zařízení 4 - ```C:\DevManView.exe /enable "4"``` / ```C:\DevManView.exe /disable "4"```... Ovládání i přes klávesové zkratky/zástupce
 
@@ -421,7 +441,7 @@ Přepínání ***Schéma napájení*** (ovládací panely) přes klávesové zkr
 
 ***android*** -
 <br/>
-```*#*#4636#*#*``` - zafixovat verzi sítě (2G/4G/...)
+```*#*#4636#*#*``` - zafixovat verzi sítě (2G/4G/...). Pokud to telefon neumožňuje a dochází k automatickému zafixování do 2G, tak přepnout do 3G a pak do 4G
 <br/>
 ```*#0808#``` ```Developer options``` - zafixovat USB připojení (Mass Storage/RNDIS/...)
 <br/>
@@ -521,6 +541,8 @@ Přepínání ***Schéma napájení*** (ovládací panely) přes klávesové zkr
 ■ hash - zobrazit "Pouze OK", "Pouze chybějící"
 <br/>
 ■ porovnání dat podle obsahu v Hledání souborů --> Zobrazit v panelu
+<br/>
+■ automatické přejmenování podle vlastního vzorce
 
 ***🟦 Notepad++*** - hromadné odstranění řádků obsahující prázdné/žádné znaky/duplikáty, řazení řádků, výběr bloku textu ```ALT+LButton```, výběr souboru seznam ```RButton+Wheel```, ...
 <br/>
@@ -575,6 +597,8 @@ Regulární výrazy (může se hodit především "Na konci znovu od začátku")
 ■ pod každý řádek vložit prázdný řádek ```$``` ```\n```
 <br/>
 ■ nad každý řádek vložit prázdný řádek ```^.``` ```\r\n$0```
+<br/>
+■ najít 4 a odstranit řádek + odstranit 1 řádek nad ním + odstranit 5 řádků pod ním ```(.*\r?\n){0,1}.*4.*\r?\n(.*\r?\n){5}```
 <br/>
 ■ opravit CZ diakritiku (PaddleOCR 2025) ```(ü)|(û)|(ñ)|(t')|(ù)|(ë)``` ```(?1ů)(?2ů)(?3ň)(?4ť)(?5ů)(?6ě)```
 <br/>
@@ -830,11 +854,11 @@ Z mých desetiletých pozorování je Firefox (určitě nebude jediný) nejlepš
 
 ***[📥 game-copy-world-list (2025-08). Size 1MB](https://drive.usercontent.google.com/download?id=1X2ez82eJaRQzIox53xc__wHmYsFY8_HH&export=download)***
 <br/>
-<img width="960" alt="gcw" src="https://github.com/user-attachments/assets/bf1c82c0-b320-462b-a195-1f44c66732d6" />
+<img width="1280" alt="gcw" src="https://github.com/user-attachments/assets/bf1c82c0-b320-462b-a195-1f44c66732d6" />
 
 ***[📥 PCGW lists (2026-07). Size 1MB. Cry 🔸 Chrome 🔸 Id Tech+ 🔸 LithTech+ 🔸 RenderWare 🔸 Unity 🔸 Unreal 🔸 Vision 🔸 WinG 🔸 DirectDraw 🔸 DirectX 🔸 Glide 🔸 Metal 🔸 OpenGL 🔸 Vulkan 🔸 Bink 🔸 Smacker 🔸 EAX 🔸 FMOD 🔸 Havok 🔸 Miles Sound System 🔸 OpenAL 🔸 PhysX 🔸 SpeedTree 🔸 WebM 🔸 Wwise 🔸 GFWL 🔸 XNA](https://raw.githubusercontent.com/hornster02/hornster02/main/pcgw-lists.rar)***
 <br/>
-<img width="1920" height="1080" alt="pcgw-lists" src="https://github.com/user-attachments/assets/e6390775-7851-4aff-9837-b74c6fa5fa78" />
+<img width="1280" alt="pcgw-lists" src="https://github.com/user-attachments/assets/e6390775-7851-4aff-9837-b74c6fa5fa78" />
 
 ***🟦 Inno Setup XDELTA Patch Maker*** - patch creator
 
@@ -878,13 +902,15 @@ Z mých desetiletých pozorování je Firefox (určitě nebude jediný) nejlepš
 <br/>
 ■ add new storage + custom folder A:\1 (or do this in client and edit "path") = create folder "A:\1\steamapps" ```+```  edit file "config\libraryfolders.vdf" (if it contains only 1 storage, then copy contents between top ```{``` and bottom ```}``` and paste it on a new line above bottom ```}``` + change number to "1" + change "path" to "A:\\1" + remove value of "contentid" parameter + remove all numbered lines below "apps") ```+``` copy modified "libraryfolders.vdf" to "steamapps" (client location, not A:)
 <br/>
-■ unlock "Run" + "Review" for an nondownloaded/noninstalled product (VHD/ramdisk = partition with a fake capacity) = run+pause installation ```+``` switch client to offline (if not already set ⬆️) and exit it ```+``` create (or copy entire contents from "steamapps\downloading" to "steamapps\common") a subfolders to executable EXE (it can be any - e.g. NirSoft) ```+``` edit corresponding ```appmanifest_*.acf``` ("StateFlags" "4") ```+``` launch client and product ```+``` switch client to online and wait at least 10 minutes (it is possible to launch hundreds of "products" at once) ```+``` stop all "products"
+■ unlock "Run" + "Review" for an nondownloaded/noninstalled product (VHD/ramdisk = partition with a fake capacity) = run+pause installation ```+``` switch client to offline (if not already set ⬆️) and exit it ```+``` create (or copy entire contents from "steamapps\downloading" to "steamapps\common") a subfolders to executable EXE (it can be any - e.g. NirSoft) ```+``` edit corresponding ```appmanifest_*.acf``` ("StateFlags" "4") ```+``` launch client and product (it is possible to launch hundreds of "products" at once) ```+``` switch client to online and wait at least 10 minutes ```+``` stop all "products"
 <br/>
 ■ some [Command-Line](https://developer.valvesoftware.com/wiki/Command_line_options_(Steam)) = -dev -console -nocache -nofriendsui -noverifyfiles -no-browser -disable-winh264 -forcedesktopscaling -offlinemode -cef-disable-breakpad -cef-disable-gpu -cef-disable-d3d11 -cef-single-process
 <br/>
 ■ deny saving log/crash = ```logs``` ```dumps``` (restrict access)
 <br/>
 ```How to achieve?``` -
+<br/>
+■ replace absurdly inefficient update process. Example of an update - 50GB file differs by 1 character at beginning and 1 character at end = 50GB download (from 2x16kb with BitTorrent, 0 with a diff patch)
 <br/>
 ■ hide reviewed/played products in search results
 <br/>
@@ -952,7 +978,7 @@ Emojis (have different numbers of characters) + various fonts + random? HEX / pa
 
 🚫***Firewall*** (restrict access) - Outpost/TinyWall/🟦Firewall App Blocker. I recommend removing default exceptions.
 <br/>
-Win firewall has rules stored here ```HKLM\SYSTEM\ControlSet\services\SharedAccess\Parameters\FirewallPolicy\FirewallRules``` and forbidding of arbitrarily adding exceptions is easily done by adding and modifying permissions (⚠️, improper handling may block Internet connection, regardless of whether firewall or associated SYS services are running = errors/warnings may not be listed in EventLog)
+Win firewall has rules stored here ```HKLM\SYSTEM\ControlSet\services\SharedAccess\Parameters\FirewallPolicy\FirewallRules``` and forbidding of arbitrarily adding exceptions is easily done by modifying permissions (⚠️, improper handling may block Internet connection, regardless of whether firewall or associated SYS services are running = errors/warnings may not be listed in EventLog)
 
 🚫***🟦 hosts*** - restrict access to servers in format ```0.0.0.0 www.x.com``` ```0.0.0.0 x.com``` (sometimes it doesn't work without "www", so use both formats to be sure); don't include http(s). Useful, for example, for blocking intrusive ads (videos/animation/downloads/new tabs)
 
@@ -982,7 +1008,7 @@ With WinXP, this backup/restore method is problem-free, with Win7 it is more com
 
 ***🟦 AlternateStreamView*** - NTFS ADS (reveal and, if necessary, delete hidden data - e.g., a mark indicating that file originates from another PC). When archiving data, e.g., using WinRAR, hidden data is not saved by default
 
-***🟦 Registry Workshop*** - advanced replacement of "Regedit". "Load Hive" can be used to load and edit an external registry. To integrate with Total Uninstall, use following command in its settings - ```"RegWorkshopX64.exe" /g```
+***🟦 Registry Workshop*** - advanced replacement of "Regedit". "Load Hive" can be used to load and edit an external registry. To integrate with Total Uninstall, use following command in its settings - ```"RegWorkshopX64.exe" /g``` . “Undo” and “Redo” options when editing
 
 ***VMware Workstation*** (15) - e.g. possibility to run Win11 in Win7. Support for internet connection (bridging) (router can solve possible connection problems) and possibility of sharing folders - host/guest (e.g. for direct downloading from Win11 to Win7). For full functionality, after installing system (regular ISO) in VMware, ISO with drivers (VMware Tools) must be mounted to virtual drive and installed. 7-Zip can open a VMDK file with system
 
@@ -1052,7 +1078,7 @@ ATI/AMD GPU Bios - ***🟦 GPU-Z, 🟦 RBE - Radeon BIOS Editor, 🟦 VBE7, 🟦
 
 ***🟦 Gamma Panel*** - ```software change``` brightness/contrast/gamma - profiles - hotkeys. Works in games too (windowed/borderless seamless, but in fullscreen some games don't allow changes - but for example in ```dgVoodoo2``` these changes can be forced - Output API / Inherit Color Profile...). Issues with AHK - ALT key sent (not physically pressed) via AHK is not accepted by Gamma Panel = when not using switches (multiple functions on one key) this may not be a problem because Gamma Panel supports hotkeys apparently without limitations. Second issue is "inability" to run Gamma Panel (EXE,LNK) via AHK because "gapa.ini" will not be loaded (workaround is to run via AHK-->BAT-->EXE). ***PowerStrip***
 
-***🟦 UniFlash*** (MS-DOS, Rainbow Software) - save/restore CMOS bios memory (settings) to a file. May not work on newer HW (AM3+ +)
+***🟦 UniFlash*** (MS-DOS, Rainbow Software) - backup/restore CMOS bios memory (settings) to a file. May not work on newer HW (AM3+ +)
 
 ***🟦 NirCmd+🟦 DevManView*** - change resolution+color depth+frequency - ```c:\nircmdc.exe setdisplay 2560 1080 32 75```. Disable/manual start of service 4 - ```"c:\nircmdc.exe service disabled 4"``` / ```"c:\nircmdc.exe service manual 4"```. Enabling/disabling device 4 - ```C:\DevManView.exe /enable "4"``` / ```C:\DevManView.exe /disable "4"```... Control via keyboard hotkeys/shortcuts
 
@@ -1092,7 +1118,7 @@ Switching ***Power Scheme*** (control panels) via hotkeys/shortcuts. ```HKLM\SYS
 
 ***android*** -
 <br/>
-```*#*#4636#*#*``` - lock network version (2G/4G/...)
+```*#*#4636#*#*``` - lock network version (2G/4G/...). If phone doesn't allow it and automatically locks onto 2G, switch to 3G and then to 4G
 <br/>
 ```*#0808#``` ```Developer options``` - lock USB connection (Mass Storage/RNDIS/...)
 <br/>
@@ -1142,7 +1168,7 @@ Switching ***Power Scheme*** (control panels) via hotkeys/shortcuts. ```HKLM\SYS
 <br/>
 7-Zip Command-Line -
 <br/>
-■ ZIP with password - without compression insert contents of folder 4 into 4.zip ```7z.exe a -tzip -p"heslo" -mx0 "4.zip" ".\4\*"```
+■ ZIP with password - without compression insert contents of folder 4 into 4.zip ```7z.exe a -tzip -p"password" -mx0 "4.zip" ".\4\*"```
 <br/>
 ```How to achieve?``` -
 <br/>
@@ -1192,6 +1218,8 @@ Switching ***Power Scheme*** (control panels) via hotkeys/shortcuts. ```HKLM\SYS
 ■ hash - Show “Only OK,” “Only Missing”
 <br/>
 ■ compare data by content in File Search --> Show in Panel
+<br/>
+■ automatic renaming based on a custom rule
 
 ***🟦 Notepad++*** - bulk removal of rows containing empty/no/duplicates characters, lines sorting, select text block ```ALT+left button```, file list show/select ```RButton+Wheel```, ...
 <br/>
@@ -1246,6 +1274,8 @@ Regular expressions (useful "Wrap around") -
 ■ insert a blank line below each line ```$``` ```\n```
 <br/>
 ■ insert a blank line above each line ```^.``` ```\r\n$0```
+<br/>
+■ find 4 and delete line + delete 1 line above it + delete 5 lines below it ```(.*\r?\n){0,1}.*4.*\r?\n(.*\r?\n){5}```
 <br/>
 ■ correct CZ diacritics (PaddleOCR 2025) ```(ü)|(û)|(ñ)|(t')|(ù)|(ë)``` ```(?1ů)(?2ů)(?3ň)(?4ť)(?5ů)(?6ě)```
 <br/>
@@ -1513,9 +1543,9 @@ Just reducing gamma in system makes original skin quite unusable. Combined with 
 <img width="320" alt="AUDIO - BIG-DEF-GAMMA" src="https://github.com/user-attachments/assets/c93733c3-7e6f-4761-8c28-f420956d5bb4" />
 <img width="320" alt="AUDIO - BIG-GAMMA" src="https://github.com/user-attachments/assets/9ba0a2dd-10be-4116-873d-5a3923861b01" />
 
-<img width="1280" alt="VIDEO" src="https://github.com/user-attachments/assets/7306df22-0acd-4bed-865b-439184af5fc7" />
+<img width="1706" alt="VIDEO" src="https://github.com/user-attachments/assets/7306df22-0acd-4bed-865b-439184af5fc7" />
 
-<img width="1280" alt="VIDEO-DEF" src="https://github.com/user-attachments/assets/4679f2e5-6f27-4632-b9d1-dd10d467d94b" />
+<img width="1706" alt="VIDEO-DEF" src="https://github.com/user-attachments/assets/4679f2e5-6f27-4632-b9d1-dd10d467d94b" />
 
 Multimedia keys ,🟩KMP64X doesn't support global hotkeys
 <br/>
@@ -1651,7 +1681,7 @@ Pro předejití chyb doporučuji používat AutoHotkeyU64.exe a ve skriptech for
 
 ***[📥 Font Contrast HTML - option to change font color by HEX/slider/system dialog (FF29+) or HEX only (9+). Size 1MB](https://raw.githubusercontent.com/hornster02/hornster02/main/_FontContrastHTML.rar)***
 <br/>
-<img width="960" alt="font" src="https://github.com/user-attachments/assets/40807f87-8f6e-4713-8faa-80d69be6f4fb" />
+<img width="1280" alt="font" src="https://github.com/user-attachments/assets/40807f87-8f6e-4713-8faa-80d69be6f4fb" />
 
 ## Starnet
 
