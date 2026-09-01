@@ -33,8 +33,8 @@ Remaining SYS Apps ```10``` ```16``` ```16``` (android ```4``` ```7``` ```9```)
 
 ***[↗️ Češtiny do her 🔸 Počet: 120+ (text: 80+ , dabing: 40+) 🔸 Velikost: 7,5GB 🔸 Rok: 1998-2016 🔸 Na Github přidáno: 2023-2026](https://github.com/hornster02?language=&page=1&q=&sort=name&tab=repositories&type=template)***
 <br/>
-I'm not author of translations (most of them come from retail CD/DVD). Nejsem autor překladů (většina pochází z retail CD/DVD). Hlavní filtrovací klíčová slova - "rok", fan, dabing, sub, drm
-
+I'm not author of translations (most of them come from retail CD/DVD). Nejsem autor překladů (většina pochází z retail CD/DVD). Hlavní filtrovací klíčová slova - "rok", fan, dabing, sub, drm.
+<br/>
 ■ k CZ přidávám ```SHA3_512``` (ověření souborů) + ```REG``` (instalace hry) + ```LST``` (archiv = katalog dat s přesností na byte) + složku ```_ZBYTECNOSTI``` (aktivace CZ souborem, různé menší zbytky, ...) = TotalCMD
 <br/>
 ■ ```BAT``` (Windows\System32 "cmd.exe" "conhost.exe" "attrib.exe" - pokud chybí, tak je možné je jednoduše vložit) automatizace (hromadné úpravy dat, pouze ve složce spuštění) je možné nahradit čistějším TotalCMD (spustit/najít/hromadně/přejmenovat/přesunout/odstranit)
@@ -87,15 +87,15 @@ I'm not author of translations (most of them come from retail CD/DVD). Nejsem au
 <br/>
 ■ v některých případech nemusel být patch jediné řešení (vytváření archivů neberu kvůli nutnosti speciálních nástrojů v potaz)
 <br/>
+■ nový patch/remaster znefunkční CZ = chyba vývojáře, nikdo ho k tomu nenutil + překlad fungující byť na jediné verzi není vyloženě špatně (především je to smutné)
+<br/>
 ■ data umístěná v Patch.exe je špatně (pomalejší patchování, opotřebení SSD, nemožnost CMD⬇️ patchování, netransparentnost)
 <br/>
 ■ interní komprimace patch dat je špatně (pomalejší patchování, větší RAR), data jde komprimovat jenom jednou a i proto je lepší externí (upravitelnější a zpětně nahraditelná)
 <br/>
 ■ používat v Patch.exe "CRC32C SUM" hash (méně než 32 znaků) je špatně (TotalCMD nepodporuje)
 <br/>
-■ nový patch/remaster znefunkční CZ = chyba vývojáře, nikdo ho k tomu nenutil + překlad fungující byť na jediné verzi není vyloženě špatně (především je to smutné)
-<br/>
-■ chybějící ⚖️ nechtěné soubory = přikládat soubory typu EXE+DLL může být ošemetné (i když jsou třeba někdy originální, tak fungují jako crack), ale lepení různých verzí dat dohromady by bez (nejen) jejich použití mohlo způsobit bugy/crashe/rozbití CZ. Ale jejich použití může zase způsobit problémy s HW/SW/mod kompatibilitou=bugy/crashe, nebo při dovolené instalaci DRM i "trvalý" bluescreen (oprava bez sebemenšího následku může být ve zbavení se SYS) = případné DRM uvádím
+■ chybějící ⚖️ nechtěné soubory = přikládat soubory typu EXE+DLL může být ošemetné (i když jsou třeba někdy originální, tak fungují jako crack), ale lepení různých verzí dat dohromady by bez (nejen) jejich použití mohlo způsobit bugy/crashe/rozbití CZ. Ale jejich použití může zase způsobit problémy s HW/SW/mod kompatibilitou=bugy/crashe, nebo při dovolené instalaci DRM i "trvalý" bluescreen (oprava bez sebemenšího následku může být ve zbavení se SYS) = případné DRM uvádím. Nejsem technik a tak překlady až na pár jednoduchých vyjímek neupravuji = v některých případech může dojít i ke kompletní regresi kdy se z remasterované EN verze stane původní CZ verze (to se dá zjistit použitím SHA3_512 - 100% shoda=100% originál, ať už pochází odkudkoli)
 <br/>
 ■ ne vždy je nutné použít veškerá přiložená data
 <br/>
@@ -135,7 +135,7 @@ I'm not author of translations (most of them come from retail CD/DVD). Nejsem au
 <br/>
 Pro otevření HTML je třeba FF2+, pro možnost filtrování 49+, pro úplnou podporu emoji 79+. Kód je v té nejjednodušší formě (nechtěné servery je možné snadno odstranit). PCGW 🔸 GOG 🔸 Steam 🔸 abcgames.cz 🔸 abecedaher.cz 🔸 bonusweb.cz 🔸 cdh.cz 🔸 ceskepreklady.estranky.cz 🔸 cestiny.net 🔸 cestinyodzhiliana.webnode.cz 🔸 dabingforum.cz 🔸 edownload.cz 🔸 farflame.cz 🔸 fenixprodabing.cz 🔸 folkemonovycestiny.cz 🔸 games.tiscali.cz 🔸 gamestar.cz 🔸 hannes.gameplanet.cz 🔸 hernipreklady.cz 🔸 jurgenovycestiny.cz 🔸 komunitni-preklady.org 🔸 lokalizace.net 🔸 lokalizacie.sk 🔸 madukas.cz 🔸 mrazikovycestiny.cz 🔸 necronos.pageride.cz 🔸 oldgames.sk 🔸 paranskyraj.cz 🔸 perlagroup.eu 🔸 pmx-preklady.webnode.sk 🔸 porse.cz 🔸 prekladyher.eu 🔸 raptor-cestiny.cz 🔸 rk-translations.cz 🔸 rpgcitadela.cz 🔸 sakratym.cz 🔸 slovenciny.com 🔸 spykertym.cz 🔸 squiee.cz 🔸 sukup.cz 🔸 war-forum 🔸 warcenter 🔸 warforum
 
-***[🟦 Inno Setup XDELTA Patch Maker (ISXPM)](https://jrsoftware.org/is3rdparty.php)*** - pokud jsou lokalizační data chráněna a součástí větších souborů a potřebné nástroje nejsou k dispozici, případně pokud hra "neumí" načíst externí rozbalená data, tak poslední způsob jak zprostředkovat překlad je vytvořit rozdílový patch. Pokud překlad vyžaduje i svoje konkrétní DLL/EXE/..., tak je dobré je z EN verze dočasně odebrat (tím dojde ke zkopírování CZ souborů do cíle bez ohledu na jejich verzi = výsledný patch může být kompatibilní i s jinými verzemi typu GOG/MYABANDONWARE/...) = tyto soubory mají běžně velikost pár desítek MB a jdou dobře komprimovat, takže patch způsob by přinesl úsporu pouze v rámci jednotek MB, ale pokud by se v cílové verzi v budoucnu změnilo jediné písmeno (je to daleko pravděpodobnější než změna v datových souborech), tak 100% aplikování nebude možné (podle nastavení patch aplikování buď odmítne, nebo skončí chybou a vrátí soubory zpět, nebo dojde bez vyjímky k poškození dat viz CMD⬇️ patchování). Pokud hra obsahuje stejné typy souborů lišící se v názvu/umístění, tak pokud se tyto věci sjednotí, tak bude patch menší (nebudou se kopírovat, ale patchovat). Některé hry/patche mohou data upravovat i lokálně kdy každé zpracování vytvoří jiná data = patchování nestálých (nebo šifrovaných) dat není možné (příklady takových her jsou označené 🔒). Data je dobré kontrolovat (porovnáním/hash) na případné nežádoucí změny=poškození (2 nezávislé instalace stejné verze hry, dodatečné úpravy, aplikování patche). Spuštěný ISXPM vypadá strašně složitě, ale ve skutečnosti může patch vytvořit i naprostý laik (drobná komplikace může být nutnost aktivovat CZ přes klíč v registru nebo souborem mimo herní složku) který si vystačí klidně i jen s řádky "Old version" a "Final version". 🔒I nechráněný patch může také být nestandardní a neprolomitelnou formou "šifrování" šifrovaných dat = pokud se oba typy souborů ručně poškodí, záhlaví/zápatí, nedohledatelná hash a názvy souborů, tak hledat potenciálně podezřelé soubory a zjistit které k sobě pasují a jak je upravit aby bylo možné 100% aplikování nebude žádná sranda ani pro ty nejvykvantovanější AI PC 4-tého milénia.
+***[🟦 Inno Setup XDELTA Patch Maker (ISXPM)](https://jrsoftware.org/is3rdparty.php)*** - pokud jsou lokalizační data chráněna a součástí větších souborů a potřebné nástroje nejsou k dispozici, případně pokud hra "neumí" načíst externí rozbalená data, tak poslední způsob jak zprostředkovat překlad je vytvořit rozdílový patch. Pokud překlad vyžaduje i svoje konkrétní DLL/EXE/..., tak je dobré je z EN verze dočasně odebrat (tím dojde ke zkopírování CZ souborů do cíle bez ohledu na jejich verzi = výsledný patch může být kompatibilní i s jinými verzemi typu GOG/MYABANDONWARE/...) = tyto soubory mají běžně velikost pár desítek MB a jdou dobře komprimovat, takže patch způsob by přinesl úsporu pouze v rámci jednotek MB, ale pokud by se v cílové verzi v budoucnu změnilo jediné písmeno (je to daleko pravděpodobnější než změna v datových souborech), tak 100% aplikování nebude možné (podle nastavení patch aplikování buď odmítne, nebo skončí chybou a vrátí soubory zpět, nebo dojde bez vyjímky k poškození dat viz CMD⬇️ patchování). Pokud hra obsahuje stejné typy souborů lišící se v názvu/umístění, tak pokud se tyto věci sjednotí, tak bude patch menší (nebudou se kopírovat, ale patchovat). Některé hry/patche mohou data upravovat i lokálně kdy každé zpracování vytvoří jiná data = patchování nestálých (nebo šifrovaných) dat není možné (příklady takových her jsou označené 🔒). Data je dobré kontrolovat (porovnáním/hash) na případné nežádoucí změny=poškození (2 nezávislé instalace stejné verze hry, dodatečné úpravy, aplikování patche). Spuštěný ISXPM vypadá strašně složitě, ale ve skutečnosti může patch vytvořit i naprostý laik (drobná komplikace může být nutnost aktivovat CZ přes klíč v registru nebo souborem mimo herní složku) který si vystačí klidně i jen s řádky "Old version" a "Final version".
 <br/>
 ***[📥 Přednastavený konfigurační soubor + CZ překlad těch nejhlavnějších textů - Velikost 1MB](https://raw.githubusercontent.com/hornster02/hornster02/main/_ISXPM-2.6.4.3-CONFIG-2024-03.rar)*** (načíst "_config.ini" přes "LOAD PROJECT" + upravit cesty k "_cz.ini" a "_info.txt" + upravit v nich texty = diakritika/kódování byly vyzkoušeny v EN+CZ Win. Pro zjištění změn v INI je možné soubory porovnat podle obsahu + odstraněním "settings.ini" se ISXPM vrátí do výchozího nastavení) zaměřený na ještě menší velikost patche (rozdíl je až v desítkách %). Využití RAM se odvíjí podle velikosti+počtu zpracovávaných souborů v jeden okamžik (1GB soubor na obou stranách = ~6GB RAM) = proces se může zrychlit zvýšením "Generating cores" v sekci "Build and Log Options" (např. 3x50GB soubor na obou stranách = ~900GB RAM, tuto spotřebu způsobuje "Custom HDiffPatch parameters" - zatím jsem nebyl nucen vyzkoušet, zda jde proces dokončit se zlomkem RAM + podtaktováním/BES throttlingem + brutálním využitím pagefile.sys). Je možné neaktualizovat samotný ISXPM (nemá na velikost patche vliv) a podle potřeby aktualizovat pouze "Patch Engine" (těch je na výběr několik, ale HDiffPatch má snad bez vyjímky nejlepší výsledky). BAT automatizace (začátek/konec/před/po patchování) - při spuštění Patch.exe se do TEMP extrahují ```On*Code.bat``` .
 <br/>
@@ -219,7 +219,7 @@ V roce 2026 byl CZ Manager nahrazen revolučním ```CZManager Agent``` (zřejmě
 <br/>
 ■ zakázat stáhnout+instalovat+aktualizovat+spustit produkt (např. Steamworks Common Redistributables Bloatware - kvůli nesmyslnému provázání se může znemožnit "instalace" ostatních produktů = pokročilejší uživatel jí ale nepotřebuje) = "appmanifest_228980.acf" (zakázat přístup)
 <br/>
-■ ⚠️ každé online spuštění/přepnutí/restartování klienta (ale i častá aktualizace v pozadí) může značně opotřebovávat SSD (jenom můj "appcache\appinfo.vdf" má 250+MB)
+■ ⚠️ každé online spuštění/přepnutí/restartování klienta (ale i častá aktualizace v pozadí) může značně opotřebovávat SSD (jenom můj "appcache\appinfo.vdf" má 300+MB)
 <br/>
 ■ nejde napsat recenze ve webovém rozhraní (chybí okénko) = spustit klient a vybrat produkt a po pravé straně je nabídka s napsáním recenze
 <br/>
@@ -267,7 +267,7 @@ Sjednocení datumů a vytvoření ```SHA3_512``` pro všechny EXE+DLL+SYS (oddě
 
 Na systému nezávislá automatizovaná záloha konfiguračních dat všech programů - ```1``` před použitím programů postaršit datum jejich dat (třeba 1888) čímž se zvýrazní konfigurační a další dodatečně upravená/nová data. ```2``` ***Link Shell Extension+🟦 NTFSLinksView*** - NTFS linky pro programy, které se svévolně rozlézají mimo svojí složku - ovládání přes kontextovou nabídku - vybrat zdroj (nové umístění) / vložit jako (původní umístění). ```3``` tcignore.txt (vyloučit různé cache, virtuální systémy, ovladače, ...). ```4``` případně seřadit nálezy (1889+) podle velikosti/přípon a doignorovat ručně. ```5``` WinRAR
 
-Skrytí EXE souborů - odstranit ikony, digitální podpisy, metadata + ruční HEX úpravy = může se zkomplikovat jejich identifikace (jako běžící proces / uložený EXE na SSD)
+Skrytí (EXE) souborů - odstranit ikony, digitální podpisy, metadata + ruční HEX úpravy = může se zkomplikovat jejich identifikace (jako běžící proces / uložený EXE na SSD). 🔒 Pro úplné "skrytí" (1 soubor bude nešifrovaně roztrhán a uložen do dvou) je možné vytvořit (komprimovaný) patch soubor (+ pro nedohledatelnost podle hash/názvu vše dodatečně upravit) a ten pak podle potřeby automatizovaně aplikovat v CMD = s pomocí neznámého/spícího/poškozeného souboru se sestaví třeba ten EXE
 
 Emoji (mají různý počet znaků) + různá písma + náhodné? HEX / části kódu dat zkopírovaných třeba přes Notepad++/Lister (na kódování záleží) zvyšují bezpečnost hesel ```🔒Йξᙲ🇨🇿;ĹdŃ¨^‡(ď¦<)HŤ0👍``` (např. WinRAR/7-Zip umožňují toto heslo vytvořit/vložit). Další příklad znaků - "velká mezera" ```⠀``` (HEX - E2 A0 80, 1 znak), "custom mezera" s přilepeným a při běžném psaní/vyhledávání v FF neviditelným znakem ``` ️``` (HEX - 20 EF B8 8F, znak č.1 - "klasická mezera" + znak č.2 - neviditelný), "klasická mezera" ``` ``` (HEX - 20, 1 znak). Archivování/šifrování přes několik různých formátů a ramdisk také zvyšují bezpečnost
 
@@ -331,7 +331,11 @@ U WinXP je tento způsob zálohy/obnovy bezproblémový, u Win7 je to složitěj
 
 ***🟦 AlternateStreamView*** - NTFS ADS (odhalit a případně odstranit skrytá data - např. označení že soubor pochází z jiného PC). Při archivaci dat např. přes WinRAR se ve výchozím nastavení skrytá data neukládají
 
-***🟦 Registry Workshop*** - pokročilá náhrada "Regedit". Load Hive slouží pro načtení externího registru - je možné ho upravovat. Integrace s Total Uninstall se v jeho nastavení provede příkazem - ```"RegWorkshopX64.exe" /g``` . Možnost při úpravách "vrátit zpět" + "opakovat"
+***🟦 Registry Workshop*** - pokročilá náhrada "Regedit". Load Hive slouží pro načtení externího registru - je možné ho upravovat. Integrace s Total Uninstall se v jeho nastavení provede příkazem - ```"RegWorkshopX64.exe" /g``` . Možnost při úpravách "vrátit zpět" + "opakovat".
+<br/>
+```Jak docílit?``` -
+<br/>
+■ pokročilejší (v samostatném UI) "vrátit zpět" + "opakovat"
 
 ***VMware Workstation*** (15) - možnost spustit např. Win11 ve Win7. Podpora připojení (přemostění) k internetu (router může vyřešit případné problémy s připojením) a možnost sdílení složek - host/guest (např. pro přímé stahování z Win11 do Win7). Pro úplnou funkčnost je po instalaci systému (běžné ISO) nutné v VMware připojit na virtuální mechaniku ISO s ovladači (VMware Tools) a nainstalovat je. 7-Zip umí otevřít VMDK soubor se systémem
 
@@ -896,7 +900,7 @@ Z mých desetiletých pozorování je Firefox (určitě nebude jediný) nejlepš
 <br/>
 ■ block downloading+installing+updating+running product (e.g., Steamworks Common Redistributables Bloatware - due to unnecessary dependencies, it may prevent "installation" of other products = but more advanced user don't need it) = "appmanifest_228980.acf" (deny access)
 <br/>
-■ ⚠️ every online launch/switch/restart of client (as well as frequent background updates) can cause significant SSD wear (only my "appcache\appinfo.vdf" file have 250+MB)
+■ ⚠️ every online launch/switch/restart of client (as well as frequent background updates) can cause significant SSD wear (only my "appcache\appinfo.vdf" file have 300+MB)
 <br/>
 ■ it is not possible to write a review in web interface (field is missing) = launch client, select a product, and on right side is a field for writing a review
 <br/>
@@ -944,7 +948,7 @@ Unifying dates and creating a ```SHA3_512``` for all EXE+DLL+SYS (separate types
 
 A system-independent automated backup of configuration data of all apps - ```1``` before using apps, set their data dates to an older date (e.g., 1888), which will highlight configuration data and other additionally modified/new data. ```2``` ***Link Shell Extension+🟦 NTFSLinksView*** - NTFS links for apps that arbitrarily spread outside their folder - control via context menu - pick link source (new location) / drop as (original location). ```3``` tcignore.txt (exclude various caches, virtual systems, drivers, ...). ```4``` if necessary, sort results (1889+) by size/extension and ignore rest manually. ```5``` WinRAR
 
-Hiding EXE files - removing icons, digital signatures, metadata + manual HEX editing = can make them harder to identify (as a running process or an EXE file stored on an SSD)
+Hiding (EXE) files - removing icons, digital signatures, metadata + manual HEX editing = can make them harder to identify (as a running process or an EXE file stored on an SSD). 🔒 To completely "hide" (1 file will be torn and saved into 2 unencrypted parts) it is possible to create a (compressed) patch file (+ additionally modify everything to make it untraceable by hash/name) and then automatically apply it as needed in CMD = with help of an unknown/dormant/corrupted file, EXE (for example) can be compiled
 
 Emojis (have different numbers of characters) + various fonts + random? HEX / parts of code copied e.g. via Notepad++/Lister (encoding matters) increase password security ```🔒Йξᙲ🇨🇿;ĹdŃ¨^‡(ď¦<)HŤ0👍``` (e.g. WinRAR/7-Zip allows create/paste this password). Another example of characters - "wide space" ```⠀``` (HEX - E2 A0 80, 1 character), "custom space" with an attached character that is invisible during normal typing/searching in FF ``` ️``` (HEX - 20 EF B8 8F, character #1 - "classic space" + character #2 - invisible), "classic space" ``` ``` (HEX - 20, 1 character). Archiving/encryption across multiple formats and ramdisks also enhance security
 
@@ -1008,7 +1012,11 @@ With WinXP, this backup/restore method is problem-free, with Win7 it is more com
 
 ***🟦 AlternateStreamView*** - NTFS ADS (reveal and, if necessary, delete hidden data - e.g., a mark indicating that file originates from another PC). When archiving data, e.g., using WinRAR, hidden data is not saved by default
 
-***🟦 Registry Workshop*** - advanced replacement of "Regedit". "Load Hive" can be used to load and edit an external registry. To integrate with Total Uninstall, use following command in its settings - ```"RegWorkshopX64.exe" /g``` . “Undo” and “Redo” options when editing
+***🟦 Registry Workshop*** - advanced replacement of "Regedit". "Load Hive" can be used to load and edit an external registry. To integrate with Total Uninstall, use following command in its settings - ```"RegWorkshopX64.exe" /g``` . “Undo” and “Redo” options when editing.
+<br/>
+```How to achieve?``` -
+<br/>
+■ more advanced (in a separate UI) "Undo" + "Redo"
 
 ***VMware Workstation*** (15) - e.g. possibility to run Win11 in Win7. Support for internet connection (bridging) (router can solve possible connection problems) and possibility of sharing folders - host/guest (e.g. for direct downloading from Win11 to Win7). For full functionality, after installing system (regular ISO) in VMware, ISO with drivers (VMware Tools) must be mounted to virtual drive and installed. 7-Zip can open a VMDK file with system
 
