@@ -1,6 +1,5 @@
 
 
-
 Text content of this page varies depending on whether it is displayed as HTML or as original MD file (written in Notepad++) + my possible error/omission in formatting may unintentionally alter content displayed in HTML.
 <br/>
 Textový obsah této stránky se liší podle toho, zda se zobrazí jako HTML a nebo jako MD originál (psaný v Notepad++) + moje případná chyba/opomenutí ve formátování může pozměnit zobrazený obsah v HTML i nechtěně.
@@ -303,7 +302,7 @@ Emoji (mají různý počet znaků) + různá písma + náhodné? HEX / části 
 <br/>
 Win firewall má pravidla uložená zde ```HKLM\SYSTEM\ControlSet\services\SharedAccess\Parameters\FirewallPolicy\FirewallRules``` a zákaz svévolného přidávání vyjímek se snadno provede úpravou oprávnění (⚠️ při neodborné manipulaci se může znemožnit internetové připojení a to dokonce bez ohledu zda jsou firewall nebo přidružené SYS služby spuštěné = chyby/varování nemusí být v Eventlogu uvedeny)
 
-🚫***🟦 hosts*** - omezit přístup k serverům ve formátu ```0.0.0.0 www.x.com``` ```0.0.0.0 x.com``` (někdy bez www nefunguje, takže jistota jsou oba formáty), http(s) se nepíše. Užitečné např. pro blokování agresivních reklam (video/animace/stahování/nové panely)
+🚫***🟦 hosts*** - omezit přístup k serverům ve formátu ```0.0.0.0 www.x.com``` ```0.0.0.0 x.com``` (někdy bez www nefunguje, takže jistota jsou oba formáty), http(s) se nepíše. Užitečné např. pro blokování agresivních reklam (audio/video/animace/stahování/nové panely/přesměrování)
 
 🚫***🟦 Autoruns*** - automaticky spouštěné aplikace/knihovny/ovladače
 
@@ -642,8 +641,6 @@ Rozšířené vyhledávání -
 
 ***🟦 Ultimate Icon Converter*** - tvorba ikon
 
-***[🟦 tableManager](https://github.com/pietrantonio91/tablemanager)*** - HTML tabulky, možnost řazení a filtrování ve vybraných sloupcích
-
 ***🟦 SCURLed*** - hromadná úprava LNK/URL zástupců
 
 ***🟦 WinSetView*** - globální úpravy Průzkumníku💩 - může snížit spotřebu RAM o desítky MB (explorer.exe)
@@ -766,7 +763,7 @@ Rozšířené vyhledávání -
 
 ***🟦 devmanview/AdvancedRun/AlternateStreamView/FileActivityWatch/NirCmd/NTFSLinksView***
 
-***Ovladače*** - Visual C++ Redistributable 2005-2022, .NET Framework3.5+4.8 + .NET Desktop Runtime 5-8, DirectX End-User Runtimes, Edge WebView2 Runtime, (Legacy)PhysX, OpenAL, K-Lite Codec Pack, 🟦 3D Sound Back Beta 0.1, 🟦 DI-Wrapper, 🟦 IndirectSound, 🟦 Microsoft DirectInput Mapper, 🟦 SecuROMLoader, 🟦 SafeDiscLoader, 🟦 Xliveless
+***Ovladače*** - Visual C++ Redistributable 2005-2022, .NET Framework3.5+4.8 + .NET Desktop Runtime 5-8, DirectX End-User Runtimes, (Legacy)PhysX, OpenAL, K-Lite Codec Pack, 🟦 3D Sound Back Beta 0.1, 🟦 DI-Wrapper, 🟦 IndirectSound, 🟦 Microsoft DirectInput Mapper, 🟦 SecuROMLoader, 🟦 SafeDiscLoader, 🟦 Xliveless
 
 ```HW/SW problémy a možná řešení``` -
 <br/>
@@ -984,7 +981,7 @@ Emojis (have different numbers of characters) + various fonts + random? HEX / pa
 <br/>
 Win firewall has rules stored here ```HKLM\SYSTEM\ControlSet\services\SharedAccess\Parameters\FirewallPolicy\FirewallRules``` and forbidding of arbitrarily adding exceptions is easily done by modifying permissions (⚠️, improper handling may block Internet connection, regardless of whether firewall or associated SYS services are running = errors/warnings may not be listed in EventLog)
 
-🚫***🟦 hosts*** - restrict access to servers in format ```0.0.0.0 www.x.com``` ```0.0.0.0 x.com``` (sometimes it doesn't work without "www", so use both formats to be sure); don't include http(s). Useful, for example, for blocking intrusive ads (videos/animation/downloads/new tabs)
+🚫***🟦 hosts*** - restrict access to servers in format ```0.0.0.0 www.x.com``` ```0.0.0.0 x.com``` (sometimes it doesn't work without "www", so use both formats to be sure); don't include http(s). Useful, for example, for blocking aggressive ads (audio/video/animation/downloads/new tabs/redirecting)
 
 🚫***🟦 Autoruns*** - automatically launched apps/libraries/drivers
 
@@ -1323,8 +1320,6 @@ Advanced search -
 
 ***🟦 Ultimate Icon Converter*** - icon creator
 
-***[🟦 tableManager](https://github.com/pietrantonio91/tablemanager)*** - HTML tables, option of sorting and filtering in selected columns
-
 ***🟦 SCURLed*** - mass editing of LNK/URL shortcuts
 
 ***🟦 WinSetView*** - Explorer💩 global customizations - can reduce RAM usage by tens of MB (explorer.exe)
@@ -1447,7 +1442,7 @@ Advanced search -
 
 ***🟦 devmanview/AdvancedRun/AlternateStreamView/FileActivityWatch/NirCmd/NTFSLinksView***
 
-***Drivers*** - Visual C++ Redistributable 2005-2022, .NET Framework3.5+4.8 + .NET Desktop Runtime 5-8, DirectX End-User Runtimes, Edge WebView2 Runtime, (Legacy)PhysX, OpenAL, K-Lite Codec Pack, 🟦 3D Sound Back Beta 0.1, 🟦 DI-Wrapper, 🟦 IndirectSound, 🟦 Microsoft DirectInput Mapper, 🟦 SecuROMLoader, 🟦 SafeDiscLoader, 🟦 Xliveless
+***Drivers*** - Visual C++ Redistributable 2005-2022, .NET Framework3.5+4.8 + .NET Desktop Runtime 5-8, DirectX End-User Runtimes, (Legacy)PhysX, OpenAL, K-Lite Codec Pack, 🟦 3D Sound Back Beta 0.1, 🟦 DI-Wrapper, 🟦 IndirectSound, 🟦 Microsoft DirectInput Mapper, 🟦 SecuROMLoader, 🟦 SafeDiscLoader, 🟦 Xliveless
 
 ```HW/SW issues and possible solutions``` -
 <br/>
@@ -1687,9 +1682,47 @@ Pro předejití chyb doporučuji používat AutoHotkeyU64.exe a ve skriptech for
 <br/>
 ■ změnit gamma/kontrast/jas/hlasitost+zap+vyp/schéma napájení/frekvence/napětí/citlivost myši/rozlišení/síť/..., držení printscreen uloží obrázek na SSD = většinou vyžaduje externí programy
 
-***[📥 Font Contrast HTML - option to change font color by HEX/slider/system dialog (FF29+) or HEX only (9+). Size 1MB](https://raw.githubusercontent.com/hornster02/hornster02/main/_FontContrastHTML.rar)***
+***HTML tools (🟦 offline = can be saved to SSD) -***
+<br/>
+***[1](https://github.com/pietrantonio91/tablemanager)*** - tables (option of sorting and filtering in selected columns)
+<br/>
+***[2](https://github.com/WingsMaker/qr_reader)*** - QR code reader (images)
+<br/>
+***[3](https://www.rapidtables.com/convert/index.html)*** - units conversion (number/color/...)
+<br/>
+***[4](https://eleif.net/permutations.html)*** - permutations generator
+<br/>
+***[5](https://pocet-slov.mojepdf.cz/)*** - character/word/... counter
+<br/>
+***[6](https://phrogz.net/tmp/ScreenDensityCalculator.html)*** - screen PPI calculator
+<br/>
+***[7](http://screen-size.info/)*** - screen size calculator
+<br/>
+***[8](https://webaim.org/resources/contrastchecker/)*** - font color contrast
+<br/>
+***[9](https://pages.ucsd.edu/~dkjordan/resources/colorform.html)*** - background color contrast
+<br/>
+***[10 - 📥 Size 1MB](https://raw.githubusercontent.com/hornster02/hornster02/main/_FontContrastHTML.rar)*** -
+<br/>
+■ Display Test (FF39+. No measurement = by eye only + Hz/FPS/Sync/display settings matters) - black text on white background + infinite HOR/VERT scrolling + page zoom=speed/font size -
+<br/>
+-blur (blurry text)
+<br/>
+-ghosting (duplicate text) = for me, it's clearly visible ~only after editing in "Gamma Panel", because high brightness hides display's ghosting
+<br/>
+-tearing (deformed text) = for me, it's clearly visible only in FF39-119 (I don't know if problem is in FF core or just in his default settings)
+<br/>
+-scrolling smoothness
+<br/>
+<img width="1280" alt="display" src="https://github.com/user-attachments/assets/c416d3e5-ad31-4b5f-8c52-d150e8863d3d" />
+<br/>
+■ Font Contrast - option to change font color by HEX/slider/system dialog (FF29+) or HEX only (9+)
 <br/>
 <img width="1280" alt="font" src="https://github.com/user-attachments/assets/40807f87-8f6e-4713-8faa-80d69be6f4fb" />
+<br/>
+■ 1 Button Stopwatch (start/pause/save/reset, L/M/R mouse button, up to 60-min, FF59+)
+<br/>
+<img width="1280" alt="stopwatch" src="https://github.com/user-attachments/assets/cfc37bc0-0a4c-4c97-a815-cbd8b884b749" />
 
 ## Starnet
 
@@ -1793,3 +1826,5 @@ VOP = Všeobecné obchodní podmínky
 ■ nevýhoda - "zastaralé" generace sítí se v ČR postupně vypínají a tak i moderní 4G/android7 bude někdy nutné za ~250,- vyměnit
 <br/>
 ■ teoretická a bohužel postupně se zmenšující nevýhoda - 1200+GB FUP
+
+
