@@ -1,5 +1,6 @@
 
 
+
 Text content of this page varies depending on whether it is displayed as HTML or as original MD file (written in Notepad++) + my possible error/omission in formatting may unintentionally alter content displayed in HTML.
 <br/>
 Textový obsah této stránky se liší podle toho, zda se zobrazí jako HTML a nebo jako MD originál (psaný v Notepad++) + moje případná chyba/opomenutí ve formátování může pozměnit zobrazený obsah v HTML i nechtěně.
@@ -26,7 +27,7 @@ Textový obsah této stránky se liší podle toho, zda se zobrazí jako HTML a 
 <br/>
 Remaining SYS Apps ```10``` ```16``` ```16``` (android ```4``` ```7``` ```9```)
 <br/>
-<img width="1280" alt="4+9" src="https://github.com/user-attachments/assets/6a59c170-fbd6-46d3-abf2-8a66e8118f92" />
+<img width="960" alt="4+9" src="https://github.com/user-attachments/assets/6a59c170-fbd6-46d3-abf2-8a66e8118f92" />
 
 ## Games CZ
 
@@ -72,7 +73,7 @@ I'm not author of translations (most of them come from retail CD/DVD). Nejsem au
 
 ***Možné způsoby "odinstalace"*** (v TotalCMD) -
 <br/>
-❶ záloha souborů (PŘED přepsáním) = změnit datum obsahu RAR (např. rok ```2111```) + ```Automaticky přejmenovávat původní (cílové) soubory``` (kvůli nedostatečnému přejmenování může v některých hrách pořád docházet k jejich načítání, či přímo k nadřazení, čímž se může překlad/hra narušit/rozbít - toto chování uvádím u té které hry)
+❶ záloha souborů (PŘED přepsáním) = změnit datum obsahu RAR (např. rok ```2111```) + ```Automaticky přejmenovávat původní (cílové) soubory``` (kvůli nedostatečnému přejmenování se tím mohou některé překlady/hry narušit/rozbít - toto chování uvádím u té které hry = problém se ale může vyřešit hromadným přesunem se zachováním cest ``` (2)``` mimo herní složku)
 <br/>
 ❶ obnova souborů (PO přepsání) = odstranit soubory (```2111```) + odstranit (přejmenovat) ``` (2)```
 <br/>
@@ -84,7 +85,7 @@ I'm not author of translations (most of them come from retail CD/DVD). Nejsem au
 
 ***Opravy které se nestanou*** -
 <br/>
-■ v některých případech nemusel být patch jediné řešení (vytváření archivů neberu kvůli nutnosti speciálních nástrojů v potaz)
+■ v některých případech nemusel být patch jediné řešení (vytváření archivů neberu kvůli nutnosti speciálních nástrojů v potaz) = patche bohužel nejsou ze své podstaty univerzálně aplikovatelné + většinou upravují i soubory, které s překladem nesouvisí
 <br/>
 ■ nový patch/remaster znefunkční CZ = chyba vývojáře, nikdo ho k tomu nenutil + překlad fungující byť na jediné verzi není vyloženě špatně (především je to smutné)
 <br/>
@@ -120,11 +121,15 @@ I'm not author of translations (most of them come from retail CD/DVD). Nejsem au
 
 ***Skryté překlady*** (dají se sehnat jinde) -
 <br/>
-[King's Bounty 2014](https://web.archive.org/web/20250000000000*/https://github.com/hornster02/King-s_Bounty_Dark_Side-2014-CZ) 🔸 [No One Lives Forever 2000](https://web.archive.org/web/20250000000000*/https://github.com/hornster02/No_One_Lives_Forever-2000-CZ) 🔸 [Trine 2009](https://web.archive.org/web/20250000000000*/https://github.com/hornster02/Trine-2009-CZ)
+[No One Lives Forever 2000](https://web.archive.org/web/20250000000000*/https://github.com/hornster02/No_One_Lives_Forever-2000-CZ) 🔸 [Alone in the Dark 2001](https://web.archive.org/web/20250000000000*/https://github.com/hornster02/Alone_in_the_Dark_4-2001-CZ) 🔸 [Trine 2009](https://web.archive.org/web/20250000000000*/https://github.com/hornster02/Trine-2009-CZ) 🔸 [King's Bounty 2014](https://web.archive.org/web/20250000000000*/https://github.com/hornster02/King-s_Bounty_Dark_Side-2014-CZ)
 
 ***Seznam uživatelů, kteří si přivlastňují cizí práce a lživě (i přes upozornění) se prohlašují za autory*** -
 <br/>
 [```76561199485387654, [U:1:1525121926]``` - Fable 2004](https://web.archive.org/web/20260000000000*/https://steamcommunity.com/sharedfiles/filedetails/?id=3556901948)
+
+***[📥 Kromě obsahu RARů veškerý obsah "CZ" repozitářů = informace a přímé stahování (MD - Notepad++) + seznam webových odkazů (TXT - Notepad++) + procházení/vyhledávání v RARech s přesností na byte (LST - TotalCMD=DiskDir/Extended) + podrobný seznam obsahu RARů vygenerovaný v 7-Zip (TXT - Notepad++) + SHA3_512 + REG. 2026. Velikost 3MB)](https://raw.githubusercontent.com/hornster02/hornster02/main/cz-repositories-data.rar)***
+<br/>
+<img width="1280" alt="cz-repositories-data" src="https://github.com/user-attachments/assets/2a24ef67-8f3d-4280-a278-504845f80910" />
 
 ***[📥 Ultimátní seznamy CZ+SK překladů (35 000+ řádků z 43 serverů ⬇️ . Velikost 1MB)](https://raw.githubusercontent.com/hornster02/hornster02/main/_cz%2Bsk-seznam.rar)***
 <br/>
@@ -192,7 +197,7 @@ V roce 2026 byl CZ Manager nahrazen revolučním ```CZManager Agent``` (zřejmě
 
 ***RTSS*** - překrytí obrazu - čas, HW monitoring, limit FPS/Frametime (klávesové zkratky), Scanline Sync, tray ikony
 
-***🟦 dgVoodoo2*** - DX11/12 wrapper pro DX1-9 hry (může zvýšit kompatibilitu + plynulost obrazu, ale v ~98% případů také zvyšuje HW nároky), vynucení rozlišení/obnovovací frekvence/FPS limit/AF filtrování textur/... Pravá myš = pokročilé možnosti. Pro zapnutí wrapperu se musí potřebné DLL z podsložky dgVoodoo2 nakopírovat k (hlavnímu) EXE hry a pak nakonfigurovat (dgVoodooCpl.exe) čímž se u EXE hry vytvoří "dgVoodoo.conf".
+***🟦 dgVoodoo2*** - DX11/12 wrapper pro DX1-9 hry (může zvýšit kompatibilitu + plynulost obrazu, ale v ~98% případů také zvyšuje HW nároky), vynucení rozlišení/obnovovací frekvence/FPS limit/AF filtrování textur/... Pravá myš = pokročilé možnosti. Pro zapnutí wrapperu se musí potřebné DLL z podsložky dgVoodoo2 nakopírovat k (hlavnímu) EXE hry a pak nakonfigurovat (dgVoodooCpl.exe) čímž se u EXE hry vytvoří "dgVoodoo.conf". ***[Wrappers](https://emulation.gametechwiki.com/index.php/Wrappers)***
 <br/>
 ■ zvětšit rozhraní her ve vysokých rozlišeních = rozlišení ve hře je ~1280x720, v dgVoodoo2 ~1920x1080 = rozhraní bude velké jako v 720p, ale rozlišení bude 1080p
 <br/>
@@ -496,6 +501,8 @@ Přepínání ***Schéma napájení*** (ovládací panely) přes klávesové zkr
 <br/>
 ■ ZIP s heslem - bez komprese vložit obsah složky 4 do 4.zip ```7z.exe a -tzip -p"heslo" -mx0 "4.zip" ".\4\*"```
 <br/>
+■ uložit informace (včetně obsahu archivů) o složce 4 do 1.TXT ```"7z.exe" l "a:\4" -sccUTF-8 > "a:\1.txt"```
+<br/>
 ```Jak docílit?``` -
 <br/>
 ■ katalog dat s využitím existující funkce - při vytváření archivu je možné přidat informační záznam o datech (Quick open information), který se ukládá na konec archivu a je nejen pro běžného uživatele těžko prozkoumatelný přes HEX/Notepad++. Pokud by (pro nechráněné archivy?) byl informační záznam povinný a byl uložen na začátku archivu a bylo by možné ho přes WinRAR použít (pro pokročilejšího uživatele možnost zobrazit obsah archivu primárně z informačního záznamu bez ohledu na fyzicky chybějící/poškozená data), tak pro zjištění obsahu+záhlaví souborů např. neznámého 100GB RAR archivu někde na úložišti by nebylo nutné stahovat celý RAR, ale stačilo by prvních ~0-10MB
@@ -513,7 +520,7 @@ Přepínání ***Schéma napájení*** (ovládací panely) přes klávesové zkr
 ```EditWaitTime=-1```
 ```AlwaysCopyInBackground=1```
 <br/>
-■ s doplňkem ***DiskDir Extended***  se dá vytvářet katalog dat (funkce komprimovat - LST soubor se prochází jako archiv a dá se v něm vyhledávat)
+■ s doplňkem ***DiskDir Extended***  se dá vytvářet katalog dat (funkce komprimovat - LST soubor se prochází jako archiv a dá se v něm vyhledávat), nepodporuje procházení obsahu RAR5/7z, částečně podporuje synchronizaci
 <br/>
 ■ hromadné přejmenování - odstranění znaků (počet) od začátku ```[N2-]``` od konce ```[N1--2]```
 <br/>
@@ -571,7 +578,13 @@ Regulární výrazy (může se hodit především "Na konci znovu od začátku")
 <br/>
 ■ odstranit měsíce+dny ve formátu "January 4, 4444" ```(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},\s+``` = výsledek je "4444" (pro předejití nechtěným+... ⬆️)
 <br/>
-■ odstranit všechna čísla ```[0-9]+```
+■ nahradit datum+čas ve formátu "1616-06-06 19:39:53" nulami ```(\d{4})-(\d{2})-(\d{2})\s(\d{2}):(\d{2}):(\d{2})``` ```0000-00-00 00:00:00```
+<br/>
+■ odstranit čísla ```[0-9]+```
+<br/>
+■ odstranit písmena ```[aAbBcCdDeEfFgGhHiIjJkKlLmMnNoOpPqQrRsStTuUvVwWxXyYzZ]```
+<br/>
+■ odstranit speciální znaky (od @ včetně a dál je co znak to výmaz) ```[\[\]\\@!,®'+().:_-]```
 <br/>
 ■ odstranit první 4 řádky ```\A.*(?:\R.*){3}\R?([\s\S]*)``` ```$1```
 <br/>
@@ -871,7 +884,7 @@ Z mých desetiletých pozorování je Firefox (určitě nebude jediný) nejlepš
 
 ***RTSS*** - screen overlay - time, HW monitoring, FPS/Frametime limit (hotkeys), Scanline Sync, tray icons
 
-***🟦 dgVoodoo2*** - DX11/12 wrapper for DX1-9 games (can increase compatibility + screen smoothness, but in ~98% of cases also increases HW requirements), resolution/refresh rate/FPS limit/AF texture filtering enforcement/... Right mouse button = advanced options. To enable wrapper, necessary DLLs from dgVoodoo2 subfolder must be copied to (main) game EXE and then configured (dgVoodooCpl.exe), which creates "dgVoodoo.conf" in game EXE.
+***🟦 dgVoodoo2*** - DX11/12 wrapper for DX1-9 games (can increase compatibility + screen smoothness, but in ~98% of cases also increases HW requirements), resolution/refresh rate/FPS limit/AF texture filtering enforcement/... Right mouse button = advanced options. To enable wrapper, necessary DLLs from dgVoodoo2 subfolder must be copied to (main) game EXE and then configured (dgVoodooCpl.exe), which creates "dgVoodoo.conf" in game EXE. ***[Wrappers](https://emulation.gametechwiki.com/index.php/Wrappers)***
 <br/>
 ■ enlarge game interface in high resolutions = game resolution is ~1280x720, in dgVoodoo2 ~1920x1080 = interface will be as large as in 720p, but resolution will be 1080p
 <br/>
@@ -1175,6 +1188,8 @@ Switching ***Power Scheme*** (control panels) via hotkeys/shortcuts. ```HKLM\SYS
 <br/>
 ■ ZIP with password - without compression insert contents of folder 4 into 4.zip ```7z.exe a -tzip -p"password" -mx0 "4.zip" ".\4\*"```
 <br/>
+■ save information (including contents of archives) of folder 4 to 1.TXT ```"7z.exe" l "a:\4" -sccUTF-8 > "a:\1.txt"```
+<br/>
 ```How to achieve?``` -
 <br/>
 ■ data catalogue with using an existing function - when creating an archive, it is possible to add an information record about data (Quick open information), which is stored at end of archive and not only for a normal user is difficult to explore via HEX/Notepad++. If (for unprotected archives?) information record was mandatory and was stored at beginning of archive and could be used via WinRAR (for more advanced users possibility to view archive content primarily from "Quick open information" regardless of physically missing/damaged data), then to get content+file headers of e.g. an unknown 100GB RAR archive somewhere on webstorage it would not be necessary to download whole RAR, but first ~0-10MB would be enough
@@ -1192,7 +1207,7 @@ Switching ***Power Scheme*** (control panels) via hotkeys/shortcuts. ```HKLM\SYS
 ```EditWaitTime=-1```
 ```AlwaysCopyInBackground=1```
 <br/>
-■ ***DiskDir Extended*** addon for creating data catalog ("pack files" function - LST file is like an archive and can be searched in it)
+■ ***DiskDir Extended*** addon for creating data catalog ("pack files" function - LST file is like an archive and can be searched in it), it doesn't support indexing contents of RAR5/7z, partially supports synchronization
 <br/>
 ■ bulk renaming - remove characters (number) from start ```[N2-]``` from end ```[N1--2]```
 <br/>
@@ -1250,7 +1265,13 @@ Regular expressions (useful "Wrap around") -
 <br/>
 ■ remove months+days in format "January 4, 4444" ```(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},\s+```  = result is "4444" (to avoid unwanted+... ⬆️)
 <br/>
-■ remove all numbers ```[0-9]+```
+■ replace date+time in format “1616-06-06 19:39:53” with zeros ```(\d{4})-(\d{2})-(\d{2})\s(\d{2}):(\d{2}):(\d{2})``` ```0000-00-00 00:00:00```
+<br/>
+■ remove numbers ```[0-9]+```
+<br/>
+■ remove letters ```[aAbBcCdDeEfFgGhHiIjJkKlLmMnNoOpPqQrRsStTuUvVwWxXyYzZ]```
+<br/>
+■ remove special characters (starting with @ onwards, delete each character one by one) ```[\[\]\\@!,®'+().:_-]```
 <br/>
 ■ remove first 4 lines ```\A.*(?:\R.*){3}\R?([\s\S]*)``` ```$1```
 <br/>
@@ -1546,9 +1567,9 @@ Just reducing gamma in system makes original skin quite unusable. Combined with 
 <img width="320" alt="AUDIO - BIG-DEF-GAMMA" src="https://github.com/user-attachments/assets/c93733c3-7e6f-4761-8c28-f420956d5bb4" />
 <img width="320" alt="AUDIO - BIG-GAMMA" src="https://github.com/user-attachments/assets/9ba0a2dd-10be-4116-873d-5a3923861b01" />
 
-<img width="1706" alt="VIDEO" src="https://github.com/user-attachments/assets/7306df22-0acd-4bed-865b-439184af5fc7" />
+<img width="1690" alt="VIDEO" src="https://github.com/user-attachments/assets/7306df22-0acd-4bed-865b-439184af5fc7" />
 
-<img width="1706" alt="VIDEO-DEF" src="https://github.com/user-attachments/assets/4679f2e5-6f27-4632-b9d1-dd10d467d94b" />
+<img width="1690" alt="VIDEO-DEF" src="https://github.com/user-attachments/assets/4679f2e5-6f27-4632-b9d1-dd10d467d94b" />
 
 Multimedia keys ,🟩KMP64X doesn't support global hotkeys
 <br/>
@@ -1684,7 +1705,7 @@ Pro předejití chyb doporučuji používat AutoHotkeyU64.exe a ve skriptech for
 
 ***HTML tools (🟦 offline = can be saved to SSD) -***
 <br/>
-***[1](https://github.com/pietrantonio91/tablemanager)*** - tables (option of sorting and filtering in selected columns)
+***[1](https://github.com/pietrantonio91/tablemanager)*** - tables (+ sorting/filtering in selected columns)
 <br/>
 ***[2](https://github.com/WingsMaker/qr_reader)*** - QR code reader (images)
 <br/>
@@ -1826,5 +1847,4 @@ VOP = Všeobecné obchodní podmínky
 ■ nevýhoda - "zastaralé" generace sítí se v ČR postupně vypínají a tak i moderní 4G/android7 bude někdy nutné za ~250,- vyměnit
 <br/>
 ■ teoretická a bohužel postupně se zmenšující nevýhoda - 1200+GB FUP
-
 
