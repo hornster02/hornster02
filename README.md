@@ -9,7 +9,7 @@ Textový obsah této stránky se liší podle toho, zda se zobrazí jako HTML a 
 <br/>
 ⬇️ ***CZ*** - [Security](#security-cz) 🔸 [HW](#hw-cz) 🔸 [Games](#games-cz) 🔸 [Other](#other-cz) ⬇️⠀ [↗️ Stars-list](https://github.com/stars/hornster02/lists/non-41444)⠀ ⬇️ ***EN***(deepl.com) - [Security](#security-en) 🔸 [HW](#hw-en) 🔸 [Games](#games-en) 🔸 [Other](#other-en) ⬇️
 <br/>
-```What's new``` - Verpatch (Oct 1, 2025), more detailed CTRL+C/V metod for Windows install/backup/restore process (Jan 15, 2026), AlternateStreamView (Feb 1, 2026), RadeonTuner+Null File Finder+Hexer+AIM Toolkit (May 1, 2026), UnSign (May 15, 2026), VideoSubFinder (Jun 1, 2026)
+```What's new``` - more detailed CTRL+C/V metod for Windows install/backup/restore process (Jan 15, 2026), AlternateStreamView (Feb 1, 2026), RadeonTuner+Null File Finder+Hexer+AIM Toolkit (May 1, 2026), UnSign (May 15, 2026), VideoSubFinder (Jun 1, 2026)
 
 ⬇️ [Autohotkey v1.1 scripts](#ahk) 🔸 [KMPlayer Skin + AHK](#kmp) 🔸 [Starnet](#Starnet) ⬇️
 
@@ -35,7 +35,7 @@ Remaining SYS Apps ```10``` ```16``` ```16``` (android ```4``` ```7``` ```9```)
 <br/>
 I'm not author of translations (most of them come from retail CD/DVD). Nejsem autor překladů (většina pochází z retail CD/DVD). Hlavní filtrovací klíčová slova - "rok", fan, dabing, sub, drm.
 <br/>
-■ k CZ přidávám ```SHA3_512``` (ověření souborů) + ```REG``` (instalace hry) + ```LST``` (archiv = katalog dat s přesností na byte) + složku ```_ZBYTECNOSTI``` (aktivace CZ souborem, různé menší zbytky, ...) = TotalCMD
+■ k CZ přidávám ```SHA3_512``` (ověření souborů) + ```REG``` (instalace hry) + ```LST``` (archiv = katalog dat - podporuje synchronizaci i mezi skutečnými daty a katalogem [podle byte velikosti, ne podle obsahu]) + složku ```_ZBYTECNOSTI``` (aktivace CZ souborem, různé menší zbytky, ...) = TotalCMD
 <br/>
 ■ ```BAT``` (Windows\System32 "cmd.exe" "conhost.exe" "attrib.exe" - pokud chybí, tak je možné je jednoduše vložit) automatizace (hromadné úpravy dat, pouze ve složce spuštění) je možné nahradit čistějším TotalCMD (spustit/najít/hromadně/přejmenovat/přesunout/odstranit)
 <br/>
@@ -47,13 +47,13 @@ I'm not author of translations (most of them come from retail CD/DVD). Nejsem au
 <br/>
 ■ pro načtení SRT titulků používám ```BikMod``` (beta), který pokud funguje, tak může způsobit fatální app "crash" (zřejmě jen při ukončování). Pokud funguje napůl, tak může způsobit fatální app "freeze" (zřejmě jen při nahrávání). Moje chyba v SRT (třeba špatné číslování) by mohla způsobit fatální app "freeze" (zřejmě jen při načtení/přehrávání videa). Nejrychlejší oprava by byla vrátit původní "Binkw32.dll" ze složky "Binkw32"
 <br/>
-■ pokud je to možné, tak k překladům zásadně nepřikládám videosoubory = v nejhorším případě z nich CZ audiostopy/titulky extrahuji a to i přesto, že ve hře tyto externí stopy načíst nepůjdou (ve videopřehrávači jde ale načíst cokoli) = unifikovaný videoobsah by mohl zvětšit RAR až o stovky % a přitom by mohl přidat třeba jen 1% překladu. A to by bylo zvráceně neefektivní (+ mám k dispozici pouze 25MB na každý Github repozitář a 15GB GoogleDrive). Opravdu jen ve vyjímečných případech nepřikládám veškeré datové soubory s překladem (zatím asi jenom CoD). Pokud je to možné, tak k překladům zásadně přikládám manuály (bez ohledu na velikost)
+■ pokud je to možné, tak k překladům zásadně nepřikládám videosoubory = v nejhorším případě z nich CZ audiostopy/titulky extrahuji a to i přesto, že ve hře tyto externí stopy načíst nepůjdou (ve videopřehrávači jde ale načíst cokoli) = unifikovaný videoobsah by mohl zvětšit RAR "až" 300x+ a přitom by mohl přidat třeba jen 1% překladu. A to by bylo zvráceně neefektivní (+ mám k dispozici pouze 25MB na každý Github repozitář a 15GB GoogleDrive). Opravdu jen ve vyjímečných případech nepřikládám veškeré datové soubory s překladem (zatím asi jenom CoD). Pokud je to možné, tak k překladům zásadně přikládám manuály (bez ohledu na velikost)
 <br/>
 ■ pokud byla CZ vyzkoušena ve Steam/Epic/Amazon/EA/Ubi/..., tak hry přes ně nespouštím (spouštím je "OFFLINE" PORTABLE/RIP)
 <br/>
 ■ občas uveřejňuji instalátory (sám je zásadně nevytvářím) od jiných autorů (pokud jsou reálně nesehnatelné), musí ale splňovat tyto podmínky - konkurenceschopná velikost, bezpodmínečná instalace (extrahování EXE přes 7-Zip je bonus), podpora Win7, nechuť testování, je to patch
 
-***CZ patch (32-bit instalátor + 64-bit engine)*** (Výhoda - nejjednodušší způsob zprostředkování překladu komplikovanějších/velkých souborů a jeho ~přijatelná velikost. Nevýhoda - překlad obsahuje pouze datové rozdíly = je závislý na 100% přesném hash patchovaných souborů do posledního jejich bitu) - jednoduchá+automatická práce se soubory (ověřit je a přesunout do "_Backup" --> aktualizovat/zapsat je do původních složek). V Patch.exe nepoužívám automatizace/podmínky/stahování/úpravy registru/mimo vybranou složku = jednotlivé kroky odděluji složkami typu ```_CZ-PART1``` ```_CZ-PART2```, aby uživatel věděl, který krok případně selhal a měl možnost jednoduše použít alespoň část dat + veškeré jejich informace = 98% tvůrců patch instalátorů zná pouze 2 stavy (0/100%), ale já žádná nepřekročitelná omezení nedávám = u mých překladů je tedy možné CZ patch aplikovat jen částečně a nebo i rovnou vynechat (i když to u her většinou neuvádím) a v lepším případě se spokojit pouze s částečným překladem = jsou 4 druhy patchů -
+***CZ patch (32-bit instalátor + 64-bit engine)*** (Výhoda - nejjednodušší způsob zprostředkování překladu komplikovanějších/velkých souborů a jeho ~přijatelná velikost. Nevýhoda - překlad obsahuje pouze datové rozdíly = je závislý na 100% přesném hash patchovaných souborů do posledního jejich bitu) - jednoduchá+automatická úprava souborů. V Patch.exe nepoužívám automatizace/podmínky/stahování/úpravy registru/mimo vybranou složku = jednotlivé kroky odděluji složkami typu ```_CZ-PART1``` ```_CZ-PART2```, aby uživatel věděl, který krok případně selhal a měl možnost jednoduše použít alespoň část dat + veškeré jejich informace = 98% tvůrců patch instalátorů zná pouze 2 stavy (0/100%), ale já žádná nepřekročitelná omezení nedávám = u mých překladů je tedy možné CZ patch aplikovat jen částečně a nebo i rovnou vynechat (i když to u her většinou neuvádím) a v lepším případě se spokojit pouze s částečným překladem = jsou 4 druhy patchů -
 <br/>
 ■ zbytečné (kdyby náhodou) - patchnutí je pro funkčnost překladu/hry zbytečné
 <br/>
@@ -67,7 +67,7 @@ I'm not author of translations (most of them come from retail CD/DVD). Nejsem au
 <br/>
 ■ hash kontrola najde chyby ```PŘED``` úpravou souborů (tato kontrola bohužel nejde vypnout) = HW/SW chyba na straně uživatele (problémy se stabilitou/poškozená/patch/mod/chybějící/přístupem omezená cílová data = 100% aplikování může být nemožné)
 <br/>
-■ hash kontrola najde chyby ```PO``` úpravě souborů které pak vrací do výchozího stavu (tato kontrola jde vypnout, ale pokud uživatel chce jistotu 100% aplikování, tak je nesmysl to dělat) = ```1``` HW/SW chyba na straně uživatele (problémy se stabilitou/poškozené soubory, málo paměti/místa, nežádoucí zásahy do procesu ve jménu "ochrany a bezpečí"). ```2``` chyba na straně tvůrce patche (pokud nebyla nastavena hash kontrola VŠECH souborů PŘED úpravou = kontrola zdržuje, ale přesto jsem od určitých období opustil jak "žádnou kontrolu", tak "klíčový soubor" = čtení je pro SSD daleko méně škodlivé než potenciálně zbytečné zápisy, a také laikovi jednoznačně odhalí zda je problém PŘED nebo PO) = problémy se stabilitou/poškozená/patch/mod/chybějící/přístupem omezená cílová data = 100% aplikování může být nemožné.
+■ hash kontrola najde chyby ```PO``` úpravě souborů které pak vrací do výchozího stavu (tato kontrola jde vypnout, ale pokud uživatel chce jistotu 100% aplikování, tak je nesmysl to dělat) = ```1``` HW/SW chyba na straně uživatele (problémy se stabilitou/poškozené soubory, málo paměti/místa, nežádoucí zásahy do procesu ve jménu "ochrany a bezpečí"). ```2``` chyba na straně tvůrce patche (pokud nebyla nastavena hash kontrola VŠECH souborů PŘED úpravou) = problémy se stabilitou/poškozená/patch/mod/chybějící/přístupem omezená cílová data = 100% aplikování může být nemožné.
 <br/>
 Řešení pro mírně pokročilé - v ```Checker.ini``` (TEMP) je ```MD5``` hash (32 znaků) všech souborů (před/po patchování) 🔸 číslo použité verze HDiffPatch je v (nekomprimovaném) Patch.exe (```hpatchz v```, vyšší hodnota platí) 🔸 CMD⬇️ patchování
 
@@ -83,39 +83,11 @@ I'm not author of translations (most of them come from retail CD/DVD). Nejsem au
 <br/>
 ⓿ obnova souborů (PO BAT/REG/neXDELTApatchi/instalátoru) = většinou možná jen po kompletním zálohování hry. V případě REG použití např. ```Total Uninstall/Registry Workshop```
 
-***Opravy které se nestanou*** -
-<br/>
-■ v některých případech nemusel být patch jediné řešení (vytváření archivů neberu kvůli nutnosti speciálních nástrojů v potaz) = patche bohužel nejsou ze své podstaty univerzálně aplikovatelné + většinou upravují i soubory, které s překladem nesouvisí
-<br/>
-■ nový patch/remaster znefunkční CZ = chyba vývojáře, nikdo ho k tomu nenutil + překlad fungující byť na jediné verzi není vyloženě špatně (především je to smutné)
-<br/>
-■ data umístěná v Patch.exe je špatně (pomalejší patchování, opotřebení SSD, nemožnost CMD⬇️ patchování, netransparentnost)
-<br/>
-■ interní komprimace patch dat je špatně (pomalejší patchování, větší RAR), data jde komprimovat jenom jednou a i proto je lepší externí (upravitelnější a zpětně nahraditelná)
-<br/>
-■ používat v Patch.exe "CRC32C SUM" hash (méně než 32 znaků) je špatně (TotalCMD nepodporuje)
-<br/>
-■ chybějící ⚖️ nechtěné soubory = přikládat soubory typu EXE+DLL může být ošemetné (i když jsou třeba někdy originální, tak fungují jako crack), ale lepení různých verzí dat dohromady by bez (nejen) jejich použití mohlo způsobit bugy/crashe/rozbití CZ. Ale jejich použití může zase způsobit problémy s HW/SW/mod kompatibilitou=bugy/crashe, nebo při dovolené instalaci DRM i "trvalý" bluescreen (oprava bez sebemenšího následku může být ve zbavení se SYS) = případné DRM uvádím. Nejsem technik a tak překlady až na pár jednoduchých vyjímek neupravuji = v některých případech může dojít i ke kompletní regresi kdy se z remasterované EN verze stane původní CZ verze (to se dá zjistit použitím SHA3_512 - 100% shoda=100% originál, ať už pochází odkudkoli)
-<br/>
-■ ne vždy je nutné použít veškerá přiložená data
-<br/>
-■ vždy přikládat SHA3_512 + instalační data + LST
-<br/>
-■ úpravy v HEX/Notepad++/... (vždy přikládat i původní soubory = RAR velikost bude stejná = solid komprese)
-<br/>
-■ dodatečné úpravy v samotné herní složce vždy automatizovat. Pokud je součástí překladu patch, tak vždy dát automatizaci jako některý krok po něm (= v případě neaplikování patche se může uživatel rozhodnout, zda bude pokračovat dalšími kroky a nebo skončí = tímto pořadím se vše může automaticky ponechat v nezměněné podobě)
-<br/>
-■ SRT titulky vždy prohnat slovníkem
-<br/>
-■ jednotný datum obsahu RAR pro rychlou identifikaci dat
-<br/>
-■ dodatečné ~8% datové úspory by se dosáhlo ZPAQ kompresí. Nevýhody - nutnost 2x rozbalit (RAR obal pro opravu dat) + nepodpora v RAR/7-Zip + rozbalování je o řád+ pomalejší
-
 ***Největší překlady (retail)*** -
 <br/>
-```Dabing``` - Prince of Persia 2008 ***832MB***, Turok 2008 ***466MB***, Runaway 2001 ***417MB***, Rainbow Six 2006 ***345MB*** = 2060MB
+```Dabing``` - Prince of Persia 2008 ***832MB***, Turok 2008 ***466MB***, 🎞️ Runaway 2001 ***406MB***, Rainbow Six 2006 ***345MB*** = 2049MB
 <br/>
-```Text``` - 🎞️ Numen 2009 ***271MB***, Overclocked 2007 ***200MB***, Devil May Cry 2008 ***58MB*** = 529MB
+```Text``` - Devil May Cry 2008 ***58MB***, The Next Big Thing 2011 ***53MB*** = 111MB
 
 ***Kompatibilita*** - stahování z Github+GoogleDrive bylo v roce 2026 vyzkoušeno v FF49 (2016) ```general.useragent.override``` ```Mozilla/5.0 (PlayStation 5 3.03/SmartTV) AppleWebKit/605.1.15 (KHTML, like Gecko)``` 🔸 CMD⬇️ patchování ➡️ ⬅️ (hdiffz-x64.exe), 4.12.2 (2026), 4.4.0 (2022) 🔸 TotalCMD 2020+ 🔸 WinRAR 2013+ 🔸 Win7 2009 (od 2016-10) 🔸 WinXP 2001 32-bit (do 2016-10)
 
@@ -127,7 +99,7 @@ I'm not author of translations (most of them come from retail CD/DVD). Nejsem au
 <br/>
 [```76561199485387654, [U:1:1525121926]``` - Fable 2004](https://web.archive.org/web/20260000000000*/https://steamcommunity.com/sharedfiles/filedetails/?id=3556901948)
 
-***[📥 Kromě obsahu RARů veškerý obsah "CZ" repozitářů = informace a přímé stahování (MD - Notepad++) + seznam webových odkazů (TXT - Notepad++) + procházení/vyhledávání v RARech s přesností na byte (LST - TotalCMD=DiskDir/Extended) + podrobný seznam obsahu RARů vygenerovaný v 7-Zip (TXT - Notepad++) + SHA3_512 + REG. 2026. Velikost 3MB)](https://raw.githubusercontent.com/hornster02/hornster02/main/cz-repositories-data.rar)***
+***[📥 Kromě obsahu RARů veškerý obsah "CZ" repozitářů = informace a přímé stahování (MD - Notepad++) + seznam webových odkazů (TXT - Notepad++) + katalog dat (LST - TotalCMD=DiskDir/Extended) + podrobný seznam obsahu RARů vygenerovaný v 7-Zip (TXT - Notepad++) + SHA3_512 + REG. 2026. Velikost 3MB](https://raw.githubusercontent.com/hornster02/hornster02/main/cz-repositories-data.rar)***
 <br/>
 <img width="1280" alt="cz-repositories-data" src="https://github.com/user-attachments/assets/2a24ef67-8f3d-4280-a278-504845f80910" />
 
@@ -139,9 +111,55 @@ I'm not author of translations (most of them come from retail CD/DVD). Nejsem au
 <br/>
 Pro otevření HTML je třeba FF2+, pro možnost filtrování 49+, pro úplnou podporu emoji 79+. Kód je v té nejjednodušší formě (nechtěné servery je možné snadno odstranit). PCGW 🔸 GOG 🔸 Steam 🔸 abcgames.cz 🔸 abecedaher.cz 🔸 bonusweb.cz 🔸 cdh.cz 🔸 ceskepreklady.estranky.cz 🔸 cestiny.net 🔸 cestinyodzhiliana.webnode.cz 🔸 dabingforum.cz 🔸 edownload.cz 🔸 farflame.cz 🔸 fenixprodabing.cz 🔸 folkemonovycestiny.cz 🔸 games.tiscali.cz 🔸 gamestar.cz 🔸 hannes.gameplanet.cz 🔸 hernipreklady.cz 🔸 jurgenovycestiny.cz 🔸 komunitni-preklady.org 🔸 lokalizace.net 🔸 lokalizacie.sk 🔸 madukas.cz 🔸 mrazikovycestiny.cz 🔸 necronos.pageride.cz 🔸 oldgames.sk 🔸 paranskyraj.cz 🔸 perlagroup.eu 🔸 pmx-preklady.webnode.sk 🔸 porse.cz 🔸 prekladyher.eu 🔸 raptor-cestiny.cz 🔸 rk-translations.cz 🔸 rpgcitadela.cz 🔸 sakratym.cz 🔸 slovenciny.com 🔸 spykertym.cz 🔸 squiee.cz 🔸 sukup.cz 🔸 war-forum 🔸 warcenter 🔸 warforum
 
-***[🟦 Inno Setup XDELTA Patch Maker (ISXPM)](https://jrsoftware.org/is3rdparty.php)*** - pokud jsou lokalizační data chráněna a součástí větších souborů a potřebné nástroje nejsou k dispozici, případně pokud hra "neumí" načíst externí rozbalená data, tak poslední způsob jak zprostředkovat překlad je vytvořit rozdílový patch. Pokud překlad vyžaduje i svoje konkrétní DLL/EXE/..., tak je dobré je z EN verze dočasně odebrat (tím dojde ke zkopírování CZ souborů do cíle bez ohledu na jejich verzi = výsledný patch může být kompatibilní i s jinými verzemi typu GOG/MYABANDONWARE/...) = tyto soubory mají běžně velikost pár desítek MB a jdou dobře komprimovat, takže patch způsob by přinesl úsporu pouze v rámci jednotek MB, ale pokud by se v cílové verzi v budoucnu změnilo jediné písmeno (je to daleko pravděpodobnější než změna v datových souborech), tak 100% aplikování nebude možné (podle nastavení patch aplikování buď odmítne, nebo skončí chybou a vrátí soubory zpět, nebo dojde bez vyjímky k poškození dat viz CMD⬇️ patchování). Pokud hra obsahuje stejné typy souborů lišící se v názvu/umístění, tak pokud se tyto věci sjednotí, tak bude patch menší (nebudou se kopírovat, ale patchovat). Některé hry/patche mohou data upravovat i lokálně kdy každé zpracování vytvoří jiná data = patchování nestálých (nebo šifrovaných) dat není možné (příklady takových her jsou označené 🔒). Data je dobré kontrolovat (porovnáním/hash) na případné nežádoucí změny=poškození (2 nezávislé instalace stejné verze hry, dodatečné úpravy, aplikování patche). Spuštěný ISXPM vypadá strašně složitě, ale ve skutečnosti může patch vytvořit i naprostý laik (drobná komplikace může být nutnost aktivovat CZ přes klíč v registru nebo souborem mimo herní složku) který si vystačí klidně i jen s řádky "Old version" a "Final version".
+***Info o už uveřejněných překladech (opravy které se nestanou) + tipy na tvorbu*** (tato část končí před "Level list") -
+
+■ ***🟦 Process Monitor*** - detailní seznam činností procesů na SSD/registru/sítě. Přesunutím archivů se může zjistit zda se hra při spuštění pokusí načíst data v jiných formách/umístěních + je možné odhalit i tajemné podmínky instalátorů. ***🟦 FileActivityWatch*** - zřejmě zabugovaná aplikace = může dojít k vytížení CPU + zápisům na SSD
+
+■ ***🟦 Universal Extractor*** (PORTABLE - zkopírovat konfigurační data do složky) - ultimátní extraktor s podporou stovek formátů. Možnost hromadného extrahování archivů jedním klikem s použitím TXT seznamu s nastřádanými hesly. aluigi.altervista.org, elberethzone.net, watto.org, gildor.org, oezmen.eu, regfiles.net, XeNTaX, ResHax, GAUP PRO
+
+■ získat z nespuštěných EXE/DLL/SYS (32-bit) heslo k herním "ZIP" (PK) archivům (CMD) - ```1``` ***🟦 Executable's strings lister and replacer 0.2.3a (exestringz)*** (EXE) - proskenovat a uložit do TXT ```exestringz.exe 1 "4.exe" "passwords_list.txt"``` . ```2``` ***🟦 ZIP password scanner - zipcrypto*** (BMS) - vložit TXT k "ZIP" a ```quickbms.exe "zip_pwd_scan.bms" "4.zip"``` a "Password found:" v CMD značí úspěch. Test č.1 - 1CPU + 10MB EXE + 2MB TXT = 0,5 minuty
+
+■ ***🟦 ISO Directory v0.5*** (Michel) - Mini-image CD/DVD (může se také vytvořit ručně odstraněním konce nebo prostředku souboru v "HxD"). Maxi-image se může vytvořit ručně metodou pokus/omyl (přepisování 0 v "HxD" + kontrolou v "FullEventLogView" při spuštění EXE, ⚠️ i nestabilní PC může způsobit posunutí dat čímž se může maxi-image v očích DRM znevěrohodnit). ***🟦 WinCDEmu, (Alcohol 52% = DRM)*** - virtuální mechanika
+
+■ chybějící ⚖️ nechtěné soubory = přikládat soubory typu EXE+DLL může být ošemetné (i když jsou třeba někdy originální, tak fungují jako crack), ale lepení různých verzí dat dohromady by bez (nejen) jejich použití mohlo způsobit bugy/crashe/rozbití CZ. Ale jejich použití může zase způsobit problémy s HW/SW/mod kompatibilitou=bugy/crashe, nebo při dovolené instalaci DRM i "trvalý" bluescreen (oprava bez sebemenšího následku může být ve zbavení se SYS) = případné DRM uvádím. Nejsem technik a tak překlady až na pár jednoduchých vyjímek neupravuji = v některých případech může dojít i ke kompletní regresi kdy se z remasterované EN verze stane původní CZ verze (to se dá zjistit použitím SHA3_512 - 100% shoda=100% originál, ať už pochází odkudkoli)
 <br/>
-***[📥 Přednastavený konfigurační soubor + CZ překlad těch nejhlavnějších textů - Velikost 1MB](https://raw.githubusercontent.com/hornster02/hornster02/main/_ISXPM-2.6.4.3-CONFIG-2024-03.rar)*** (načíst "_config.ini" přes "LOAD PROJECT" + upravit cesty k "_cz.ini" a "_info.txt" + upravit v nich texty = diakritika/kódování byly vyzkoušeny v EN+CZ Win. Pro zjištění změn v INI je možné soubory porovnat podle obsahu + odstraněním "settings.ini" se ISXPM vrátí do výchozího nastavení) zaměřený na ještě menší velikost patche (rozdíl je až v desítkách %). Využití RAM se odvíjí podle velikosti+počtu zpracovávaných souborů v jeden okamžik (1GB soubor na obou stranách = ~6GB RAM) = proces se může zrychlit zvýšením "Generating cores" v sekci "Build and Log Options" (např. 3x50GB soubor na obou stranách = ~900GB RAM, tuto spotřebu způsobuje "Custom HDiffPatch parameters" - zatím jsem nebyl nucen vyzkoušet, zda jde proces dokončit se zlomkem RAM + podtaktováním/BES throttlingem + brutálním využitím pagefile.sys). Je možné neaktualizovat samotný ISXPM (nemá na velikost patche vliv) a podle potřeby aktualizovat pouze "Patch Engine" (těch je na výběr několik, ale HDiffPatch má snad bez vyjímky nejlepší výsledky). BAT automatizace (začátek/konec/před/po patchování) - při spuštění Patch.exe se do TEMP extrahují ```On*Code.bat``` .
+■ ne vždy je nutné použít veškerá přiložená data
+<br/>
+■ vždy přikládat instalační data + SHA3_512 + LST (celých her, protože budoucí update může mezi soubory způsobit nekompatibilitu a to i když se nejedná o CZ patch závislý na hash)
+<br/>
+■ úpravy v HEX/Notepad++/... (vždy přikládat i původní soubory = RAR velikost bude stejná = solid komprese)
+<br/>
+■ dodatečné úpravy v samotné herní složce vždy automatizovat. Pokud je součástí překladu patch, tak vždy dát automatizaci jako některý krok po něm (= v případě neaplikování patche se může uživatel rozhodnout, zda bude pokračovat dalšími kroky a nebo skončí = tímto pořadím se vše může automaticky ponechat v nezměněné podobě)
+<br/>
+■ SRT titulky vždy prohnat slovníkem
+<br/>
+■ jednotný datum obsahu RAR pro rychlou identifikaci dat
+<br/>
+■ kontrolovat data (porovnáním/hash) na případné nežádoucí změny=poškození (```2 nezávislé``` instalace stejné verze hry, dodatečné úpravy, aplikování patche)
+<br/>
+■ dodatečné ~8% datové úspory by se dosáhlo ZPAQ (2016) kompresí. Nevýhody - nutnost 2x rozbalit (3% RAR obal pro opravu dat) + nepodpora v RAR/7-Zip + rozbalování je ~200x pomalejší
+<br/>
+***[🟦 Inno Setup XDELTA Patch Maker (ISXPM)](https://jrsoftware.org/is3rdparty.php)*** -
+<br/>
+■ zpětným pohledem nebyl patch v některých případech jediným řešením (ale vytváření archivů neberu kvůli nutnosti speciálních nástrojů v potaz) = patche bohužel nejsou ze své podstaty univerzálně aplikovatelné + většinou upravují i soubory, které s překladem nesouvisí. Každý kdo uveřejní verzi překladu která nebude datově zásadně větší (desítky MB +) než moje a zároveň to nebude patch vytvořil mistrovské dílo a moje verze bude zbytečná (originální archivy/soubory nikdo reálně nepotřebuje)
+<br/>
+■ nedávat data do Patch.exe (pomalejší patchování, opotřebení SSD, nemožnost CMD⬇️ patchování, netransparentnost)
+<br/>
+■ nekomprimovat interní patch data (pomalejší patchování, větší RAR), data jde komprimovat jenom jednou a i proto je lepší externí (upravitelnější a zpětně nahraditelná)
+<br/>
+■ nepoužívat v Patch.exe "CRC32C SUM" hash (méně než 32 znaků) = TotalCMD nepodporuje
+<br/>
+■ pokud RAM nestačí, tak je možné patch rozdělit (EXE1 - velké soubory s omezenými parametry /// EXE2 - zbytek souborů s nejlepšími parametry. Toto je bohužel jediný způsob jak z HW získat maximum. Crash/freeze patch procesů z důvodu nedostatku RAM je někdy možné vyřešit nouzovým režimem + Mem Reduct = pagefile.sys je zřejmě k ničemu). Rozdělení dat do několika patchů může také zvýšit jejich kompatibilitu při aplikování (pokud patch č.1 obsahuje nezbytná data a patch č.2 obsahuje ne až tak důležitá data)
+<br/>
+■ nepoužívat v Patch.exe "žádná kontrola" nebo "klíčový soubor" = čtení je pro SSD daleko méně škodlivé než potenciálně zbytečné zápisy, a také laikovi jednoznačně odhalí zda je problém PŘED nebo PO patchování + další výhoda je, že neúspěšná kontrola vypíše stav všech patchovaných souborů což může být cenná informace
+<br/>
+■ nedávat do patchů DLL/EXE/... + jiné menší soubory + soubory mezi nimiž jsou obrovské rozdíly (typicky audio/video/některé/archivy/šifrované/...) = čím více je souborů v patchi, tím větší je pravděpodobnost, že patch nebude (nejen) v případě nového updatu hry fungovat + nedává smysl patchovat soubory pokud nedojde k zásadnější úspoře dat
+<br/>
+■ pokud hra obsahuje stejné typy souborů lišící se v názvu/umístění, tak pokud se tyto věci sjednotí, tak bude patch menší (nebudou se kopírovat, ale patchovat)
+<br/>
+■ BAT automatizace (začátek/konec/před/po patchování) - při spuštění Patch.exe se do TEMP extrahují ```On*Code.bat```
+<br/>
+***[📥 ISXPM - přednastavený konfigurační soubor + CZ překlad těch nejhlavnějších textů - Velikost 1MB](https://raw.githubusercontent.com/hornster02/hornster02/main/_ISXPM-2.6.4.3-CONFIG-2024-03.rar)*** (načíst "_config.ini" přes "LOAD PROJECT" + upravit cesty k "_cz.ini" a "_info.txt" + upravit v nich texty = diakritika/kódování byly vyzkoušeny v EN+CZ Win. Odstraněním "settings.ini" se ISXPM vrátí do výchozího nastavení) zaměřený na ještě menší velikost patche (rozdíl je až v desítkách %). Využití RAM se odvíjí podle velikosti+počtu zpracovávaných souborů v jeden okamžik (1GB soubor na obou stranách = ~6GB RAM) = proces se může zrychlit zvýšením "Generating cores" v sekci "Build and Log Options" (např. 3x50GB soubor na obou stranách = ~900GB RAM, tuto spotřebu způsobuje "Custom HDiffPatch parameters"). Je možné neaktualizovat samotný ISXPM (nemá na velikost patche vliv) a podle potřeby aktualizovat pouze "Patch Engine" (těch je na výběr několik, ale HDiffPatch má snad bez vyjímky nejlepší výsledky)
 <br/>
 ```Jak docílit?``` -
 <br/>
@@ -176,6 +194,8 @@ Pro otevření HTML je třeba FF2+, pro možnost filtrování 49+, pro úplnou p
 ■ možnost vynechat v CMD "a:\Stary\0.txt" (vypnout i tu poslední kontrolu = vytvořit "a:\Novy\0.txt" pouze z "a:\Patch\0.txt.xdelta") = momentálně jde "patchnout" i prázdný (bez ohledu na hash) "a:\Stary\0.txt" (jen je třeba dodržet byte velikost) = "a:\Patch\0.txt.xdelta" se aplikuje do patřičných míst "a:\Novy\0.txt" a zbytek zůstane prázdný = soubor bude poškozený, ale část dat by se z něj vyškrábat dala (např. 1% velikost XDELTA = ~99% poškození "a:\Novy\0.txt", někdy ale i poškození 0.000001% může být fatální)
 <br/>
 ■ možná revoluce v patchování ("až" 100% úspora dat) - problém s různým umístěním stejných dat (Stary, Novy) napříč soubory. ```Soubor1``` - 2GB archiv (Stary1) + 1GB archiv (Novy1 - obsahuje stejná data jako Stary1, jen jich je půlka) = 0GB XDELTA1 (správně - dojde k vyříznutí/zahození zbytečných dat). ```Soubor2``` - 1GB archiv (Stary2) + 2GB archiv (Novy2 - obsahuje stejná data jako Stary2 + obsahuje 1GB vyříznutých/zahozených zbytečných dat z 2GB Stary1) = 1GB XDELTA2 (špatně - v pohádkovém světě by měl Patch engine dát tvůrci možnost při patchování čerpat nová data nejen klasicky z přidruženého XDELTA staženého z internetu, ale podle potřeby i z několika nesouvisejících Stary z uživatelských SSD = ```a:\hdiffz-x64.exe -f --patch "a:\Stary\0.txt" "a:\Stary\1.txt" "a:\Patch\0.txt.xdelta" "a:\Novy\0.txt"``` = 0GB XDELTA2)
+<br/>
+■ přidat funkci, která by v případě nedostatku RAM u určitých souborů automaticky ignorovala "-m[-matchScore]" a související parametry (= necrashovat a dokončit proces a tím automaticky umožnit ISXPM využít maximum RAM pro vytvoření co nejmenšího patche)
 
 V roce 2024 vznikla CZ alternativa ISXPM [```🟦 CZMaker```](https://lokalizace.net/aplikace-ke-stazeni). Test patch+komprese (ne kopírování) [rozbalených](https://get.videolan.org/vlc/2.2.0/win32/vlc-2.2.0-win32.exe) [souborů](https://get.videolan.org/vlc/3.0.18/win32/vlc-3.0.18-win32.exe) = +24% k velikosti (+75% u EN/CZ verzí "Data1.fbz" hry Shadowgrounds, třetí pokus by byl zbytečný). CZMaker neumí vytvořit instalátor (1MB dat u ISXPM) = zřejmě kvůli vnucení ```CZ Manager``` (vyžaduje ```.NET Desktop Runtime 8``` a ```internetové spojení``` = zřejmě se jedná o jakousi formu DRM pro překlady, i když samozřejmě že všechny jdou ripnout do datově menšího future-proof offline formátu). [[2/3] CZMaker (Jak dělat balíčky pro manager)](https://youtu.be/fBQSt8eEe2Y) (⚠️ Obsahuje dezinformace).
 <br/>
@@ -235,6 +255,8 @@ V roce 2026 byl CZ Manager nahrazen revolučním ```CZManager Agent``` (zřejmě
 <br/>
 ■ zakázat ukládání log/crash = ```logs``` ```dumps``` (omezit přístup)
 <br/>
+■ jak opravdu ověřit integritu herních souborů (odhalení cizích souborů které mohou hru měnit) - ***1*** smazat jakýkoli malý herní soubor a přidružený ```appmanifest_*.acf```. ***2*** v nastavení omezit rychlost stahování na pár kb. ***3*** nainstalovat hru + pozastavit stahování + zbavit se obsahu herní složky + pokračovat ve stahování + ověřit integritu herních souborů
+<br/>
 ```Jak docílit?``` -
 <br/>
 ■ nahradit zvráceně neefektivní aktualizační proces. Příklad aktualizace - 50GB soubor se liší 1 písmenkem na začátku a 1 písmenkem na konci = 50GB download (u BitTorrent od 2x16kb, u rozdílového patche 0)
@@ -252,16 +274,10 @@ V roce 2026 byl CZ Manager nahrazen revolučním ```CZManager Agent``` (zřejmě
 ■ vypnout aktualizace klienta = parametr ```/runWithoutUpdating```
 <br/>
 ■ zakázat ukládání log/crash a stahování obrázků = ```GOG.com\Galaxy\logs``` ```...\crashdumps``` ```...\webcache\XXX\gog``` (omezit přístup)
-
-🔒 ```Jak získat čistá data z archivů/instalátorů/CD/DVD -```
-
-***🟦 Process Monitor*** - detailní seznam činností procesů na SSD/registru/sítě. Přesunutím archivů se může zjistit zda se hra při spuštění pokusí načíst data v jiných formách/umístěních + je možné odhalit i tajemné podmínky instalátorů. ***🟦 FileActivityWatch*** - zřejmě zabugovaná aplikace = může dojít k vytížení CPU + zápisům na SSD
-
-⓿ ***🟦 Universal Extractor*** (PORTABLE - zkopírovat konfigurační data do složky) - ultimátní extraktor s podporou stovek formátů. Možnost hromadného extrahování archivů jedním klikem s použitím TXT seznamu s nastřádanými hesly. ***🟦 Dragon UnPACKer, 🟦 Game Extractor, [gildor.org](https://www.gildor.org/) / [aluigi.altervista.org/quickbms.htm](https://aluigi.altervista.org/quickbms.htm) / [oezmen.eu/gameresources](https://oezmen.eu/gameresources/)***
-
-❶ získat z nespuštěných EXE/DLL/SYS (32-bit) heslo k herním "ZIP" (PK) archivům (CMD) - ```1``` ***🟦 Executable's strings lister and replacer 0.2.3a (exestringz)*** (EXE) - proskenovat a uložit do TXT ```exestringz.exe 1 "4.exe" "passwords_list.txt"``` . ```2``` ***🟦 ZIP password scanner - zipcrypto*** (BMS) - vložit TXT k "ZIP" a ```quickbms.exe "zip_pwd_scan.bms" "4.zip"``` a "Password found:" v CMD značí úspěch. Test č.1 - 1CPU + 10MB EXE + 2MB TXT = 0,5 minuty
-
-***🟦 ISO Directory v0.5*** (Michel) - Mini-image CD/DVD. Maxi-image se může vytvořit ručně metodou pokus/omyl (přepisování 0 v "HxD" + kontrolou v "FullEventLogView" při spuštění EXE, ⚠️ i nestabilní PC může způsobit posunutí dat čímž se může maxi-image v očích DRM znevěrohodnit). ***🟦 WinCDEmu, (Alcohol 52% = DRM)*** - virtuální mechanika
+<br/>
+```Jak docílit?``` -
+<br/>
+■ alespoň (když už ne BitTorrent) stejný princip ověření integrity herních souborů jako u Steamu (pro odhalení cizích souborů přesunout HASHově správné soubory mimo herní složku a v ní aktualizovat zbytek a pak vše přesunout zpět)
 
 ## Security CZ
 
@@ -349,7 +365,7 @@ U WinXP je tento způsob zálohy/obnovy bezproblémový, u Win7 je to složitěj
 
 ***Microsoft Management Console*** (MMC) - přidání vlastních modulů do jedné MMC konzole. Postup - spustit/mmc/přidat nebo odebrat moduly snap-in/vybrat moduly/uložit
 
-***🟦 Goldberg Emulator + 🟦 SmartSteamEmu*** - alternativy Steam klienta (Goldberg je bez zbytečného UI). Nenáročné na RAM - v mém případě se jedná o 0 vs. 1,5GB (bez přístupu k internetu pro ```steamwebhelper.exe``` jinak by se jednalo o 2,5-3GB) spotřebované V+RAM a o 0 vs. 1+ minutu pro start klienta. Nefalšovaný offline mód (žádné přihlašování a vynucování aktualizací) + Game Booster
+***🟦 Goldberg Emulator + 🟦 SmartSteamEmu*** - alternativy Steam klienta (Goldberg je bez zbytečného UI). Nenáročné na RAM - v mém případě se jedná o 0 vs. 2GB (bez přístupu k internetu pro ```steamwebhelper.exe```) spotřebované V+RAM a o 0 vs. 1+ minutu pro start klienta. Nefalšovaný offline mód (žádné přihlašování a vynucování aktualizací) + Game Booster
 
 ***🟦 WizTree*** - analýza dat na disku (zobrazuje i skrytá $ NTFS data)
 
@@ -449,7 +465,9 @@ Přepínání ***Schéma napájení*** (ovládací panely) přes klávesové zkr
 
 ***android*** -
 <br/>
-```*#*#4636#*#*``` - zafixovat verzi sítě (2G/4G/...). Pokud to telefon neumožňuje a dochází k automatickému zafixování do 2G, tak přepnout do 3G a pak do 4G
+■ jak maximalizovat stabilitu/rychlost mobilního internetu (USB hotspot - z androidu do Win) (zákaz volání/SMS/2G/3G) = "Connections" --> "Mobile Networks" --> "Access Point Names" --> zde odstranit vše kromě internetu --> otevřít internet (zde je možné vynutit i IPv6) a v "Beaer" vypnout vše kromě "LTE" a pak "Save" přes 3 tečky. Pokud po této operaci nastanou problémy s připojením, tak v "Mobile Networks" nastavit neexistující síť (třeba 3G) a pak 4G. Přes ADB je také možné vypnout volací/SMS aplikace
+<br/>
+```*#*#4636#*#*``` - zafixovat verzi sítě (2G/4G/...)
 <br/>
 ```*#0808#``` ```Developer options``` - zafixovat USB připojení (Mass Storage/RNDIS/...)
 <br/>
@@ -520,7 +538,7 @@ Přepínání ***Schéma napájení*** (ovládací panely) přes klávesové zkr
 ```EditWaitTime=-1```
 ```AlwaysCopyInBackground=1```
 <br/>
-■ s doplňkem ***DiskDir Extended***  se dá vytvářet katalog dat (funkce komprimovat - LST soubor se prochází jako archiv a dá se v něm vyhledávat), nepodporuje procházení obsahu RAR5/7z, částečně podporuje synchronizaci
+■ s doplňkem ***DiskDir Extended***  se dá vytvářet katalog dat (funkce komprimovat - LST soubor se prochází jako archiv a dá se v něm vyhledávat), nepodporuje procházení obsahu RAR5/7z, podporuje synchronizaci i mezi skutečnými daty a katalogem (podle byte velikosti, ne podle obsahu)
 <br/>
 ■ hromadné přejmenování - odstranění znaků (počet) od začátku ```[N2-]``` od konce ```[N1--2]```
 <br/>
@@ -592,7 +610,7 @@ Regulární výrazy (může se hodit především "Na konci znovu od začátku")
 <br/>
 ■ odstranit prázdné řádky (obsahující prázdné znaky) ```^\s*$\r?\n```
 <br/>
-■ najít 4 a vložit prázdný řádek ```(?-s)4.*``` ```$0\r\n```
+■ odstranit stejné řádky (odshora dolů + ignorovat velikost písma) a zachovat pouze jeden z duplikátů (poslední v pořadí) ```^(?i)(.+)\R(?s)(?=.*^\1(?:\R|$))```
 <br/>
 ■ vložit 4 na prázdný řádek ```^$``` ```4```
 <br/>
@@ -606,6 +624,12 @@ Regulární výrazy (může se hodit především "Na konci znovu od začátku")
 <br/>
 ■ najít 4 který je na řádku třetím až devátým znakem v pořadí ```^.{2,9}4```
 <br/>
+■ najít 4 a odstranit všechny znaky na řádcích následující (včetně 4) ```4.*```
+<br/>
+■ najít 4 a vložit prázdný řádek ```(?-s)4.*``` ```$0\r\n```
+<br/>
+■ najít 4 a odstranit řádek + odstranit 1 řádek nad ním + odstranit 5 řádků pod ním ```(.*\r?\n){0,1}.*4.*\r?\n(.*\r?\n){5}```
+<br/>
 ■ sloučit řádky do jednoho ```\s*(.+)\s+``` ```$1```
 <br/>
 ■ za každou nalezenou 4 stisknout Enter (rozdělit do řádků) ```(?-s)4``` ```$0\r\n```
@@ -613,8 +637,6 @@ Regulární výrazy (může se hodit především "Na konci znovu od začátku")
 ■ pod každý řádek vložit prázdný řádek ```$``` ```\n```
 <br/>
 ■ nad každý řádek vložit prázdný řádek ```^.``` ```\r\n$0```
-<br/>
-■ najít 4 a odstranit řádek + odstranit 1 řádek nad ním + odstranit 5 řádků pod ním ```(.*\r?\n){0,1}.*4.*\r?\n(.*\r?\n){5}```
 <br/>
 ■ opravit CZ diakritiku (PaddleOCR 2025) ```(ü)|(û)|(ñ)|(t')|(ù)|(ë)``` ```(?1ů)(?2ů)(?3ň)(?4ť)(?5ů)(?6ě)```
 <br/>
@@ -671,6 +693,8 @@ Rozšířené vyhledávání -
 ■ zapnutý/vypnutý "Protocol Encryption" může vyřešit nepřipojení k seedům/peerům
 
 ***🟦 DOSBox*** - (PORTABLE - zkopírovat konfigurační data do složky a přejmenovat na ```dosbox.conf```)
+<br/>
+■ připojit externí složku ```a:\1``` jako ```c:``` = ```mount c a:\1``` ```c:``` (```dir``` - vypsat obsah složky)
 
 ***HardSub to SRT*** - ```1``` ***🟦 VideoSubFinder*** (automatické rozkouskování videa s titulky včetně časování do JPG - pokud některé JPG vynechává, tak "moderate_threshold = 0.6" + ručně? odstranit nadbytečná JPG) ```2``` ***🟦 Subtitle Edit*** (File/Import/Images) + ***🟦 PaddleOCR*** + ***🟦 LibreOffice CZ Dictionary*** + nahrazení chybných OCR ("Add pair to OCR replace list" - ces_OCRFixReplaceList_User.xml) slov (hlavně kvůli CZ diakritice - kvůli nízké pravděpodobnosti výskytu zřejmě nemá smysl nahrazovat spojená slova např. "OCRco" "OCR co" /// kvůli gramatickým chybám či různým významům zřejmě nemá smysl nahrazovat slova např. "pasy" "pásy") + vlastní slovník ("Add to names/noise list" - cs_names_user.xml). "Unknown words" se po vybrání zobrazí na tom kterém obrázku. Po úpravě OCR/slovníku spustit OCR znovu. [📥 CZ custom OCR/dictionary, Size 1MB, 2026-05](https://raw.githubusercontent.com/hornster02/hornster02/main/Subtitle_Edit-Custom_OCR_Replace-CZ.rar)
 <br/>
@@ -776,7 +800,7 @@ Rozšířené vyhledávání -
 
 ***🟦 devmanview/AdvancedRun/AlternateStreamView/FileActivityWatch/NirCmd/NTFSLinksView***
 
-***Ovladače*** - Visual C++ Redistributable 2005-2022, .NET Framework3.5+4.8 + .NET Desktop Runtime 5-8, DirectX End-User Runtimes, (Legacy)PhysX, OpenAL, K-Lite Codec Pack, 🟦 3D Sound Back Beta 0.1, 🟦 DI-Wrapper, 🟦 IndirectSound, 🟦 Microsoft DirectInput Mapper, 🟦 SecuROMLoader, 🟦 SafeDiscLoader, 🟦 Xliveless
+***Ovladače*** - Visual C++ Redistributable 2005-2022, .NET Framework3.5+4.8 + .NET Desktop Runtime 5-8, DirectX End-User Runtimes, (Legacy)PhysX, OpenAL, LAV Filters, 🟦 Codec Tweak Tool, 🟦 3D Sound Back Beta 0.1, 🟦 DI-Wrapper, 🟦 IndirectSound, 🟦 Microsoft DirectInput Mapper, 🟦 SecuROMLoader, 🟦 SafeDiscLoader, 🟦 Xliveless
 
 ```HW/SW problémy a možná řešení``` -
 <br/>
@@ -824,7 +848,7 @@ Z mých desetiletých pozorování je Firefox (určitě nebude jediný) nejlepš
 <br/>
 ***HRY***
 <br/>
-■ crash/error/bug = nestandardní FOV/FPS, režim kompatibility + Extended Kernel, dgVoodoo2 + DLL/EXE fixy/ovladače, CPU affinity, vypnout fullscreen/kodeky/overlay /Power Efficiency (~Radeon Bloatware💩), chybějící rozlišení/frekvence, zapnout síťovou kartu/SWAP, neodstraňovat WMP/kodeky (oprava přes K-Lite je otázkou), přejmenovat na "codsp.exe" (OpenGL), špatný název EXE
+■ crash/error/bug = nestandardní FOV/FPS, režim kompatibility + Extended Kernel, dgVoodoo2 + DLL/EXE fixy/ovladače, CPU affinity, vypnout fullscreen/overlay /Power Efficiency (~Radeon Bloatware💩), chybějící rozlišení/frekvence, zapnout síťovou kartu/SWAP, zapnout/vypnout/kodeky/upravit/LAV Filters, neodstraňovat WMP, přejmenovat na "codsp.exe" (OpenGL), špatný název EXE
 <br/>
 ■ propady/nízké FPS, lagy, vysoké vytížení GPU, obrazové glitche = vypnout V-Sync/overlay /Power Efficiency (~Radeon Bloatware💩), dgVoodoo2
 <br/>
@@ -922,6 +946,8 @@ Z mých desetiletých pozorování je Firefox (určitě nebude jediný) nejlepš
 <br/>
 ■ deny saving log/crash = ```logs``` ```dumps``` (restrict access)
 <br/>
+■ how to truly verify integrity of game files (detecting foreign files that may alter game) - ***1*** delete any small game file and associated ```appmanifest_*.acf```. ***2*** in settings, limit download speed to a few kb. ***3*** install game + pause download + get rid of contents of game folder + resume download + verify integrity of game files
+<br/>
 ```How to achieve?``` -
 <br/>
 ■ replace absurdly inefficient update process. Example of an update - 50GB file differs by 1 character at beginning and 1 character at end = 50GB download (from 2x16kb with BitTorrent, 0 with a diff patch)
@@ -939,16 +965,18 @@ Z mých desetiletých pozorování je Firefox (určitě nebude jediný) nejlepš
 ■ disable client updates = parameter ```/runWithoutUpdating```
 <br/>
 ■ deny saving logs/crash and downloading images = ```GOG.com\Galaxy\logs``` ```...\crashdumps``` ```...\webcache\XXX\gog``` (restrict access)
+<br/>
+```How to achieve?``` -
+<br/>
+■ at very least (if not BitTorrent), same principle for verifying integrity of game files as used by Steam (to reveal foreign files, move files with correct hashes out of game folder, update rest of files within this folder, and then move everything back)
 
-🔒 ```How to get clean data from archives/installers/CD/DVD -```
+■ ***🟦 Process Monitor*** - detailed list of processes activities on SSD/registry/network. By moving archives, it is possible to determine whether game attempts to load data in different formats/locations when launched + it is also possible to uncover mysterious conditions of installers. ***🟦 FileActivityWatch*** - probably a buggy app = may cause CPU load + writes to SSD
 
-***🟦 Process Monitor*** - detailed list of processes activities on SSD/registry/network. By moving archives, it is possible to determine whether game attempts to load data in different formats/locations when launched + it is also possible to uncover mysterious conditions of installers. ***🟦 FileActivityWatch*** - probably a buggy app = may cause CPU load + writes to SSD
+■ ***🟦 Universal Extractor*** (PORTABLE - copy configuration data to folder) - ultimate extractor supporting hundreds of formats. Ability to extract archives in bulk with a single click using a TXT list with accumulated passwords. aluigi.altervista.org, elberethzone.net, watto.org, gildor.org, oezmen.eu, regfiles.net, XeNTaX, ResHax, GAUP PRO
 
-⓿ ***🟦 Universal Extractor*** (PORTABLE - copy configuration data to folder) - ultimate extractor supporting hundreds of formats. Ability to extract archives in bulk with a single click using a TXT list with accumulated passwords. ***🟦 Dragon UnPACKer, 🟦 Game Extractor, [gildor.org](https://www.gildor.org/) / [aluigi.altervista.org/quickbms.htm](https://aluigi.altervista.org/quickbms.htm) / [oezmen.eu/gameresources](https://oezmen.eu/gameresources/)***
+■ get password for game "ZIP" (PK) archives from unlaunched EXE/DLL/SYS (32-bit) (CMD) - ```1``` ***🟦 Executable's strings lister and replacer 0.2.3a (exestringz)*** (EXE) - scan and save to TXT ```exestringz.exe 1 "4.exe" "passwords_list.txt"``` . ```2``` ***🟦 ZIP password scanner - zipcrypto*** (BMS) - add TXT to "ZIP" and ```quickbms.exe "zip_pwd_scan.bms" "4.zip"``` and "Password found:" in CMD indicates success. Test #1 - 1CPU + 10MB EXE + 2MB TXT = 0.5 minutes
 
-❶ get password for game "ZIP" (PK) archives from unlaunched EXE/DLL/SYS (32-bit) (CMD) - ```1``` ***🟦 Executable's strings lister and replacer 0.2.3a (exestringz)*** (EXE) - scan and save to TXT ```exestringz.exe 1 "4.exe" "passwords_list.txt"``` . ```2``` ***🟦 ZIP password scanner - zipcrypto*** (BMS) - add TXT to "ZIP" and ```quickbms.exe "zip_pwd_scan.bms" "4.zip"``` and "Password found:" in CMD indicates success. Test #1 - 1CPU + 10MB EXE + 2MB TXT = 0.5 minutes
-
-***🟦 ISO Directory v0.5*** (Michel) - CD/DVD mini-image. Maxi-image can be created manually using attempt/error metod (overwriting by 0 in "HxD" and checking in "FullEventLogView" when running EXE, ⚠️ even an unstable PC can cause data shift, which can invalidate maxi-image in eyes of DRM). ***🟦 WinCDEmu, (Alcohol 52% = DRM)*** - virtual drive
+■ ***🟦 ISO Directory v0.5*** (Michel) - CD/DVD mini-image (can also be created manually by deleting end or middle of file in “HxD”). Maxi-image can be created manually using attempt/error metod (overwriting by 0 in "HxD" and checking in "FullEventLogView" when running EXE, ⚠️ even an unstable PC can cause data shift, which can invalidate maxi-image in eyes of DRM). ***🟦 WinCDEmu, (Alcohol 52% = DRM)*** - virtual drive
 
 ## Security EN
 
@@ -1036,7 +1064,7 @@ With WinXP, this backup/restore method is problem-free, with Win7 it is more com
 
 ***Microsoft Management Console*** (MMC) - add custom modules to a single MMC console. Procedure - run/mmc/add or remove snap-in modules/select modules/save
 
-***🟦 Goldberg Emulator + 🟦 SmartSteamEmu*** - Steam client alternatives (Goldberg is without UI). Low RAM requirements – in my case, it's 0 vs. 1.5GB (without internet access for ```steamwebhelper.exe```, otherwise it would be 2,5-3GB) consumed V+RAM and 0 vs. 1+ minute to start client. True offline mode (no login and forced updates) + Game Booster
+***🟦 Goldberg Emulator + 🟦 SmartSteamEmu*** - Steam client alternatives (Goldberg is without UI). Low RAM requirements – in my case, it's 0 vs. 2GB (without internet access for ```steamwebhelper.exe```) consumed V+RAM and 0 vs. 1+ minute to start client. True offline mode (no login and forced updates) + Game Booster
 
 ***🟦 WizTree*** - disk data analysis (also shows hidden $ NTFS data)
 
@@ -1136,7 +1164,9 @@ Switching ***Power Scheme*** (control panels) via hotkeys/shortcuts. ```HKLM\SYS
 
 ***android*** -
 <br/>
-```*#*#4636#*#*``` - lock network version (2G/4G/...). If phone doesn't allow it and automatically locks onto 2G, switch to 3G and then to 4G
+■ how to maximize mobile internet stability/speed (USB hotspot - from Android to Win) (disable calls/SMS/2G/3G) = “Connections” --> “Mobile Networks” --> “Access Point Names” --> here, remove everything except Internet --> open Internet (It's also possible to force IPv6 here) and in “Beaer,” turn off everything except “LTE", then tap “Save” via 3 dots. If connection issues arise after this, go to “Mobile Networks” and set up a nonexistent network (such as 3G) and then 4G. It is also possible to disable call/SMS apps via ADB
+<br/>
+```*#*#4636#*#*``` - lock network version (2G/4G/...)
 <br/>
 ```*#0808#``` ```Developer options``` - lock USB connection (Mass Storage/RNDIS/...)
 <br/>
@@ -1207,7 +1237,7 @@ Switching ***Power Scheme*** (control panels) via hotkeys/shortcuts. ```HKLM\SYS
 ```EditWaitTime=-1```
 ```AlwaysCopyInBackground=1```
 <br/>
-■ ***DiskDir Extended*** addon for creating data catalog ("pack files" function - LST file is like an archive and can be searched in it), it doesn't support indexing contents of RAR5/7z, partially supports synchronization
+■ ***DiskDir Extended*** addon for creating data catalog ("pack files" function - LST file is like an archive and can be searched in it), it doesn't support indexing contents of RAR5/7z, supports synchronization even between real data and catalog (by byte size, not by content)
 <br/>
 ■ bulk renaming - remove characters (number) from start ```[N2-]``` from end ```[N1--2]```
 <br/>
@@ -1279,7 +1309,7 @@ Regular expressions (useful "Wrap around") -
 <br/>
 ■ remove empty lines (containing empty characters) ```^\s*$\r?\n```
 <br/>
-■ find 4 and insert empty line ```(?-s)4.*``` ```$0\r\n```
+■ remove duplicate rows (from top to bottom + ignore character size) and keep only one of duplicates (last one in list) ```^(?i)(.+)\R(?s)(?=.*^\1(?:\R|$))```
 <br/>
 ■ insert 4 on empty line ```^$``` ```4```
 <br/>
@@ -1293,6 +1323,12 @@ Regular expressions (useful "Wrap around") -
 <br/>
 ■ find 4, which is third to ninth character in line ```^.{2,9}4```
 <br/>
+■ find 4 and delete all characters on lines that follow (including 4) ```4.*```
+<br/>
+■ find 4 and insert empty line ```(?-s)4.*``` ```$0\r\n```
+<br/>
+■ find 4 and delete line + delete 1 line above it + delete 5 lines below it ```(.*\r?\n){0,1}.*4.*\r?\n(.*\r?\n){5}```
+<br/>
 ■ merge lines into one ```\s*(.+)\s+``` ```$1```
 <br/>
 ■ after each founded 4 press Enter (split into lines) ```(?-s)4``` ```$0\r\n```
@@ -1300,8 +1336,6 @@ Regular expressions (useful "Wrap around") -
 ■ insert a blank line below each line ```$``` ```\n```
 <br/>
 ■ insert a blank line above each line ```^.``` ```\r\n$0```
-<br/>
-■ find 4 and delete line + delete 1 line above it + delete 5 lines below it ```(.*\r?\n){0,1}.*4.*\r?\n(.*\r?\n){5}```
 <br/>
 ■ correct CZ diacritics (PaddleOCR 2025) ```(ü)|(û)|(ñ)|(t')|(ù)|(ë)``` ```(?1ů)(?2ů)(?3ň)(?4ť)(?5ů)(?6ě)```
 <br/>
@@ -1358,6 +1392,8 @@ Advanced search -
 ■ on/off "Protocol Encryption" can solve inability to connect to seeds/peers
 
 ***🟦 DOSBox*** - (PORTABLE - copy configuration data to folder and rename to ```dosbox.conf```)
+<br/>
+■ mount external folder ```a:\1``` as ```c:``` = ```mount c a:\1``` ```c:``` (```dir``` - list folder's contents)
 
 ***HardSub to SRT*** - ```1``` ***🟦 VideoSubFinder*** (automatically split a video with subtitles, including timing, to JPG - if some JPG are missing, then "moderate_threshold = 0.6" + manually? remove unnecessary JPG) ```2``` ***🟦 Subtitle Edit*** (File/Import/Images) + ***🟦 PaddleOCR*** + ***🟦 LibreOffice CZ Dictionary*** + replacing incorrect OCR ("Add pair to OCR replace list" - ces_OCRFixReplaceList_User.xml) words (mainly because of CZ diacritics - given low probability of occurrence, it probably doesn't make sense to replace combined words such as "OCRwhat" "OCR what" /// given grammatical errors and differing meanings, it probably doesn't make sense to replace words such as "pasy" "pásy") + custom dictionary ("Add to names/noise list" - cs_names_user.xml). After selecting "Unknown words", image will appear. After editing OCR/dictionary, run OCR again. [📥 CZ custom OCR/dictionary, Size 1MB, 2026-05](https://raw.githubusercontent.com/hornster02/hornster02/main/Subtitle_Edit-Custom_OCR_Replace-CZ.rar)
 <br/>
@@ -1463,7 +1499,7 @@ Advanced search -
 
 ***🟦 devmanview/AdvancedRun/AlternateStreamView/FileActivityWatch/NirCmd/NTFSLinksView***
 
-***Drivers*** - Visual C++ Redistributable 2005-2022, .NET Framework3.5+4.8 + .NET Desktop Runtime 5-8, DirectX End-User Runtimes, (Legacy)PhysX, OpenAL, K-Lite Codec Pack, 🟦 3D Sound Back Beta 0.1, 🟦 DI-Wrapper, 🟦 IndirectSound, 🟦 Microsoft DirectInput Mapper, 🟦 SecuROMLoader, 🟦 SafeDiscLoader, 🟦 Xliveless
+***Drivers*** - Visual C++ Redistributable 2005-2022, .NET Framework3.5+4.8 + .NET Desktop Runtime 5-8, DirectX End-User Runtimes, (Legacy)PhysX, OpenAL, LAV Filters, 🟦 Codec Tweak Tool, 🟦 3D Sound Back Beta 0.1, 🟦 DI-Wrapper, 🟦 IndirectSound, 🟦 Microsoft DirectInput Mapper, 🟦 SecuROMLoader, 🟦 SafeDiscLoader, 🟦 Xliveless
 
 ```HW/SW issues and possible solutions``` -
 <br/>
@@ -1511,7 +1547,7 @@ Based on my ten years of observation, Firefox (surely won't be only one) is best
 <br/>
 ***GAMES***
 <br/>
-■ crash/error/bug = non-standard FOV/FPS, compatibility mode + Extended Kernel, dgVoodoo2 + DLL/EXE fixes/drivers, CPU affinity, disable fullscreen/codecs/overlay /Power Efficiency (~Radeon Bloatware💩), resolution/frequency missing, enable network card/SWAP, don't remove WMP/codecs (fix via K-Lite is questionable), rename to "codsp.exe" (OpenGL), wrong EXE filename
+■ crash/error/bug = non-standard FOV/FPS, compatibility mode + Extended Kernel, dgVoodoo2 + DLL/EXE fixes/drivers, CPU affinity, disable fullscreen/overlay /Power Efficiency (~Radeon Bloatware💩), resolution/frequency missing, enable network card/SWAP, enable/disable/codecs/edit/LAV Filters, don't remove WMP, rename to "codsp.exe" (OpenGL), wrong EXE filename
 <br/>
 ■ drops/low FPS, lag, high GPU usage, visual glitches = disable V-Sync/overlay /Power Efficiency (~Radeon Bloatware💩), dgVoodoo2
 <br/>
@@ -1747,7 +1783,7 @@ Pro předejití chyb doporučuji používat AutoHotkeyU64.exe a ve skriptech for
 
 ## Starnet
 
-Jak probíhá ukončení smlouvy s internetovým poskytovatelem Starnet (⚠️ tento způsob ukončování je buď běžným a nebo přímo nepsaným pravidlem a to už po celá léta a je s podivem, že této podvodné společnosti ještě nebyl soudem nařízen zákaz činnosti ⚠️). Konsolidace trhu poskytovatelů je nevyhnutelná a Starnet se každým rokem stává méně vyjímečným a tak se za každou cenu snaží si svého milovaného zákazníka udržet. Konverzace s paní (říkejme jí třeba Kateřina) z podpory o pár řádků níže. Všeobecné obchodní podmínky (VOP) 1.7.2022+. R.I.P. (Rest in Pain) 2006-2026
+Jak probíhá ukončení smlouvy s internetovým poskytovatelem [Starnet](https://www.starnet.cz/) (⚠️ tento způsob ukončování je buď běžným a nebo přímo nepsaným pravidlem a to už po celá léta a je s podivem, že této podvodné společnosti ještě nebyl soudem nařízen zákaz činnosti ⚠️). Konsolidace trhu poskytovatelů je nevyhnutelná a Starnet se každým rokem stává méně vyjímečným a tak se za každou cenu snaží si svého milovaného zákazníka udržet. Konverzace s paní (říkejme jí třeba Kateřina) z podpory o pár řádků níže. Všeobecné obchodní podmínky (VOP) 1.7.2022+. R.I.P. (Rest in Pain) 2006-2026
 <br/>
 Zkušenosti jiných - pozor na trolící nadšenecké výkřiky typu "profesionální, milé, obětavé a sympatické techniky při práci ani na chvíli nepřešel úsměv na tváři" a další zaměnitelná hodnocení s nápadně podobnou strukturou+obsahem
 <br/>
