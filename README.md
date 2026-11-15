@@ -1,6 +1,5 @@
 
 
-
 Text content of this page varies depending on whether it is displayed as HTML or as original MD file (written in Notepad++) + my possible error/omission in formatting may unintentionally alter content displayed in HTML.
 <br/>
 Textový obsah této stránky se liší podle toho, zda se zobrazí jako HTML a nebo jako MD originál (psaný v Notepad++) + moje případná chyba/opomenutí ve formátování může pozměnit zobrazený obsah v HTML i nechtěně.
@@ -31,10 +30,12 @@ Remaining SYS Apps ```10``` ```16``` ```16``` (android ```4``` ```7``` ```9```)
 
 ## Games CZ
 
-***[↗️ Češtiny do her 🔸 Počet: 120+ (text: 80+ , dabing: 40+) 🔸 Velikost: 7,5GB 🔸 Rok: 1998-2016 🔸 Na Github přidáno: 2023-2026](https://github.com/hornster02?language=&page=1&q=&sort=name&tab=repositories&type=template)***
+***[↗️ Češtiny do her 🔸 Počet: 120+ (text: 80+ , dabing: 40+) 🔸 Velikost: 7,5GB 🔸 Rok: 1998-2013 🔸 Na Github přidáno: 2023-2026](https://github.com/hornster02?language=&page=1&q=&sort=name&tab=repositories&type=template)***
 <br/>
-I'm not author of translations (most of them come from retail CD/DVD). Nejsem autor překladů (většina pochází z retail CD/DVD). Hlavní filtrovací klíčová slova - "rok", fan, dabing, sub, drm.
-<br/>
+I'm not author of translations (most of them come from retail CD/DVD). Nejsem autor překladů (většina pochází z retail CD/DVD). Hlavní filtrovací klíčová slova - "rok", dabing, sub, drm, ⚠️ fan (tyto překlady se mi do retail kolekce nehodí a pokud je někdo uveřejní jinde, tak je zde postupně mažu = ty zbývající, 10 ze 14, budou smazány tak jako tak do 1.1.2028) ⚠️
+
+***Kompatibilita*** - stahování z Github+GoogleDrive bylo v roce 2026 vyzkoušeno v FF49 (2016) ```general.useragent.override``` ```Mozilla/5.0 (PlayStation 5 3.03/SmartTV) AppleWebKit/605.1.15 (KHTML, like Gecko)``` 🔸 CMD⬇️ patchování ➡️ ⬅️ (hdiffz-x64.exe), 4.12.2 (2026), 4.4.0 (2022) 🔸 TotalCMD 2020+ 🔸 WinRAR 2013+ 🔸 Win7 2009 (od 2016-10) 🔸 WinXP 2001 32-bit (do 2016-10). Modifikace jiných autorů typu wrapper/widescreen/compatibility/fix/... ~zásadně nepřikládám + překlady ~zásadně neaktualizuji = cíl je uveřejnit co nejvíce co nejmenších překladů (můj limit je 25MB na každý Github repozitář a 15GB GoogleDrive) za co nejméně času = cíl tedy ani náznakem není 100% funkčnost u 100% uživatelů u 100% překladů u milionu kombinací verzí/her/nastavení/HW/SW
+
 ■ k CZ přidávám ```SHA3_512``` (ověření souborů) + ```REG``` (instalace hry) + ```LST``` (archiv = katalog dat - podporuje synchronizaci i mezi skutečnými daty a katalogem [podle byte velikosti, ne podle obsahu]) + složku ```_ZBYTECNOSTI``` (aktivace CZ souborem, různé menší zbytky, ...) = TotalCMD
 <br/>
 ■ ```BAT``` (Windows\System32 "cmd.exe" "conhost.exe" "attrib.exe" - pokud chybí, tak je možné je jednoduše vložit) automatizace (hromadné úpravy dat, pouze ve složce spuštění) je možné nahradit čistějším TotalCMD (spustit/najít/hromadně/přejmenovat/přesunout/odstranit)
@@ -47,7 +48,7 @@ I'm not author of translations (most of them come from retail CD/DVD). Nejsem au
 <br/>
 ■ pro načtení SRT titulků používám ```BikMod``` (beta), který pokud funguje, tak může způsobit fatální app "crash" (zřejmě jen při ukončování). Pokud funguje napůl, tak může způsobit fatální app "freeze" (zřejmě jen při nahrávání). Moje chyba v SRT (třeba špatné číslování) by mohla způsobit fatální app "freeze" (zřejmě jen při načtení/přehrávání videa). Nejrychlejší oprava by byla vrátit původní "Binkw32.dll" ze složky "Binkw32"
 <br/>
-■ pokud je to možné, tak k překladům zásadně nepřikládám videosoubory = v nejhorším případě z nich CZ audiostopy/titulky extrahuji a to i přesto, že ve hře tyto externí stopy načíst nepůjdou (ve videopřehrávači jde ale načíst cokoli) = unifikovaný videoobsah by mohl zvětšit RAR "až" 300x+ a přitom by mohl přidat třeba jen 1% překladu. A to by bylo zvráceně neefektivní (+ mám k dispozici pouze 25MB na každý Github repozitář a 15GB GoogleDrive). Opravdu jen ve vyjímečných případech nepřikládám veškeré datové soubory s překladem (zatím asi jenom CoD). Pokud je to možné, tak k překladům zásadně přikládám manuály (bez ohledu na velikost)
+■ pokud je to možné, tak k překladům zásadně nepřikládám videosoubory = v nejhorším případě z nich CZ audiostopy/titulky extrahuji a to i přesto, že ve hře tyto externí stopy načíst nepůjdou (ve videopřehrávači jde ale načíst cokoli) = unifikovaný videoobsah by mohl zvětšit RAR "až" 300x+ a přitom by mohl přidat třeba jen 1% překladu. Opravdu jen ve vyjímečných případech nepřikládám veškeré datové soubory s překladem (zatím asi jenom CoD). Pokud je to možné, tak k překladům zásadně přikládám manuály (bez ohledu na velikost)
 <br/>
 ■ pokud byla CZ vyzkoušena ve Steam/Epic/Amazon/EA/Ubi/..., tak hry přes ně nespouštím (spouštím je "OFFLINE" PORTABLE/RIP)
 <br/>
@@ -83,17 +84,11 @@ I'm not author of translations (most of them come from retail CD/DVD). Nejsem au
 <br/>
 ⓿ obnova souborů (PO BAT/REG/neXDELTApatchi/instalátoru) = většinou možná jen po kompletním zálohování hry. V případě REG použití např. ```Total Uninstall/Registry Workshop```
 
-***Největší překlady (retail)*** -
+***Největší překlady*** -
 <br/>
 ```Dabing``` - Prince of Persia 2008 ***832MB***, Turok 2008 ***466MB***, 🎞️ Runaway 2001 ***406MB***, Rainbow Six 2006 ***345MB*** = 2049MB
 <br/>
 ```Text``` - Devil May Cry 2008 ***58MB***, The Next Big Thing 2011 ***53MB*** = 111MB
-
-***Kompatibilita*** - stahování z Github+GoogleDrive bylo v roce 2026 vyzkoušeno v FF49 (2016) ```general.useragent.override``` ```Mozilla/5.0 (PlayStation 5 3.03/SmartTV) AppleWebKit/605.1.15 (KHTML, like Gecko)``` 🔸 CMD⬇️ patchování ➡️ ⬅️ (hdiffz-x64.exe), 4.12.2 (2026), 4.4.0 (2022) 🔸 TotalCMD 2020+ 🔸 WinRAR 2013+ 🔸 Win7 2009 (od 2016-10) 🔸 WinXP 2001 32-bit (do 2016-10)
-
-***Skryté překlady*** (dají se sehnat jinde) -
-<br/>
-[No One Lives Forever 2000](https://web.archive.org/web/20250000000000*/https://github.com/hornster02/No_One_Lives_Forever-2000-CZ) 🔸 [Alone in the Dark 2001](https://web.archive.org/web/20250000000000*/https://github.com/hornster02/Alone_in_the_Dark_4-2001-CZ) 🔸 [Trine 2009](https://web.archive.org/web/20250000000000*/https://github.com/hornster02/Trine-2009-CZ) 🔸 [King's Bounty 2014](https://web.archive.org/web/20250000000000*/https://github.com/hornster02/King-s_Bounty_Dark_Side-2014-CZ)
 
 ***Seznam uživatelů, kteří si přivlastňují cizí práce a lživě (i přes upozornění) se prohlašují za autory*** -
 <br/>
@@ -120,6 +115,8 @@ Pro otevření HTML je třeba FF2+, pro možnost filtrování 49+, pro úplnou p
 ■ získat z nespuštěných EXE/DLL/SYS (32-bit) heslo k herním "ZIP" (PK) archivům (CMD) - ```1``` ***🟦 Executable's strings lister and replacer 0.2.3a (exestringz)*** (EXE) - proskenovat a uložit do TXT ```exestringz.exe 1 "4.exe" "passwords_list.txt"``` . ```2``` ***🟦 ZIP password scanner - zipcrypto*** (BMS) - vložit TXT k "ZIP" a ```quickbms.exe "zip_pwd_scan.bms" "4.zip"``` a "Password found:" v CMD značí úspěch. Test č.1 - 1CPU + 10MB EXE + 2MB TXT = 0,5 minuty
 
 ■ ***🟦 ISO Directory v0.5*** (Michel) - Mini-image CD/DVD (může se také vytvořit ručně odstraněním konce nebo prostředku souboru v "HxD"). Maxi-image se může vytvořit ručně metodou pokus/omyl (přepisování 0 v "HxD" + kontrolou v "FullEventLogView" při spuštění EXE, ⚠️ i nestabilní PC může způsobit posunutí dat čímž se může maxi-image v očích DRM znevěrohodnit). ***🟦 WinCDEmu, (Alcohol 52% = DRM)*** - virtuální mechanika
+
+***🟦 BikMod v0.3e (Beta) + 🟦 bink2-libass*** - ```binkw32.dll``` pro načtení SRT titulků. ***🟦 RADTools*** - úprava BIK/SMK video souborů
 
 ■ chybějící ⚖️ nechtěné soubory = přikládat soubory typu EXE+DLL může být ošemetné (i když jsou třeba někdy originální, tak fungují jako crack), ale lepení různých verzí dat dohromady by bez (nejen) jejich použití mohlo způsobit bugy/crashe/rozbití CZ. Ale jejich použití může zase způsobit problémy s HW/SW/mod kompatibilitou=bugy/crashe, nebo při dovolené instalaci DRM i "trvalý" bluescreen (oprava bez sebemenšího následku může být ve zbavení se SYS) = případné DRM uvádím. Nejsem technik a tak překlady až na pár jednoduchých vyjímek neupravuji = v některých případech může dojít i ke kompletní regresi kdy se z remasterované EN verze stane původní CZ verze (to se dá zjistit použitím SHA3_512 - 100% shoda=100% originál, ať už pochází odkudkoli)
 <br/>
@@ -232,8 +229,6 @@ V roce 2026 byl CZ Manager nahrazen revolučním ```CZManager Agent``` (zřejmě
 ```Jak docílit?``` -
 <br/>
 ■ fake widescreen = deformovat interní 4:3 poměr a při vykreslení ho natáhnout do widescreen monitoru do původních 4:3 proporcí
-
-***🟦 BikMod v0.3e (Beta) + 🟦 bink2-libass*** - ```binkw32.dll``` pro načtení SRT titulků. ***🟦 RADTools*** - úprava BIK/SMK video souborů
 
 ***Steam*** -
 <br/>
@@ -351,11 +346,7 @@ U WinXP je tento způsob zálohy/obnovy bezproblémový, u Win7 je to složitěj
 
 ***🟦 AlternateStreamView*** - NTFS ADS (odhalit a případně odstranit skrytá data - např. označení že soubor pochází z jiného PC). Při archivaci dat např. přes WinRAR se ve výchozím nastavení skrytá data neukládají
 
-***🟦 Registry Workshop*** - pokročilá náhrada "Regedit". Load Hive slouží pro načtení externího registru - je možné ho upravovat. Integrace s Total Uninstall se v jeho nastavení provede příkazem - ```"RegWorkshopX64.exe" /g``` . Možnost při úpravách "vrátit zpět" + "opakovat".
-<br/>
-```Jak docílit?``` -
-<br/>
-■ pokročilejší (v samostatném UI) "vrátit zpět" + "opakovat"
+***🟦 Registry Workshop*** - pokročilá náhrada "Regedit". Load Hive slouží pro načtení externího registru - je možné ho upravovat. Integrace s Total Uninstall se v jeho nastavení provede příkazem - ```"RegWorkshopX64.exe" /g``` . Možnost při úpravách "vrátit zpět" + "opakovat" (historie)
 
 ***VMware Workstation*** (15) - možnost spustit např. Win11 ve Win7. Podpora připojení (přemostění) k internetu (router může vyřešit případné problémy s připojením) a možnost sdílení složek - host/guest (např. pro přímé stahování z Win11 do Win7). Pro úplnou funkčnost je po instalaci systému (běžné ISO) nutné v VMware připojit na virtuální mechaniku ISO s ovladači (VMware Tools) a nainstalovat je. 7-Zip umí otevřít VMDK soubor se systémem
 
@@ -529,7 +520,7 @@ Přepínání ***Schéma napájení*** (ovládací panely) přes klávesové zkr
 <br/>
 ■ bug? - rozdělení může u některých dat zvětšit archiv o desítky % (1 RAR 214MB/56% vs 26 RAR 254MB/67%, zřejmě anomálie) [1](https://github.com/hornster02/Colin_McRae_Rally-2003-CZ)
 
-***🟦 Total Commander*** (PORTABLE - zkopírovat konfigurační data do složky + upravit ```UseIniInProgramDir=1``` ```pluginbasedir=%COMMANDER_PATH%\plugins```) - rychlá/efektivní náhrada Průzkumníka/Plochy/NabídkyStart se spoustou funkcí navíc (vnitřní přidružení souborů včetně ikon, porovnání souborů podle obsahu, změna atributů, kopírování cest k datům do schránky, zobrazit/skrýt určitá data, kopírování souborů s určitým datumem se zachováním adresářové struktury, kopírování složek bez souborů, seznam záložek pro rychlý přístup k datům, vytvoření kontrolních CRC souborů, pokročilá hledání souborů podle obsahu - obsahující/neobsahující/text/HEX/..., přesuny dat přes adresní řádek a jeho podsložky, vyjmout+vložit stiknutím levé+pravé myši, pravá myš pro výběr dat a podržení pro kontextovou nabídku, levá+pravá klávesa pro procházení historie panelů, nová složka/soubor, ověření nakopírovaných dat kvůli jejich případnému poškození,... = nižší stovky klávesových zkratek). wincmd.ini -
+***🟦 Total Commander*** (PORTABLE - zkopírovat konfigurační data do složky + upravit ```UseIniInProgramDir=1``` ```pluginbasedir=%COMMANDER_PATH%\plugins```) - rychlá/efektivní náhrada Průzkumníka/Plochy/NabídkyStart se spoustou funkcí navíc (vnitřní přidružení souborů včetně ikon, porovnání souborů podle obsahu, změna atributů, kopírování cest k datům do schránky, zobrazit/skrýt určitá data, seznam záložek pro rychlý přístup k datům, vytvoření kontrolních CRC souborů, pokročilá hledání souborů podle obsahu - obsahující/neobsahující/text/HEX/..., přesuny dat přes adresní řádek a jeho podsložky, vyjmout+vložit stiknutím levé+pravé myši, pravá myš pro výběr dat a podržení pro kontextovou nabídku, levá+pravá klávesa pro procházení historie panelů, nová složka/soubor, ověření nakopírovaných dat kvůli jejich případnému poškození,... = nižší stovky klávesových zkratek). wincmd.ini -
 <br/>
 ```IgnoreLinks=8```
 ```CopyLinks=1```
@@ -552,7 +543,13 @@ Přepínání ***Schéma napájení*** (ovládací panely) přes klávesové zkr
 <br/>
 ■ najít přípony abc a ignorovat první nalezené složky 12 (nepíšou se cesty a proto to prakticky nefunguje) - ```*.a *.b *.c |1\ |2\```
 <br/>
+■ najít všechny DLL soubory ale ignorovat ty které v názvu obsahují ```4*``` - ```*.dll | 4*```
+<br/>
 ■ hromadně zkopírovat soubory do různých složek - vyhledat+označit složky (panel1), vyhledat+označit soubory (panel2) a ty přetáhnout do panel1 (+ "Možnosti" + "Kopírovat do všech vybraných složek nebo odkazů v cílovém panelu")
+<br/>
+❷ "Synchronizace složek" - ignorovat archivy ```*.* | *.rar *.7z *.zip```
+<br/>
+❷ zkopírovat soubory včetně podsložek ("Pouze soubory tohoto typu") = ```s datem v rozmezí 2000 - 2050_SearchFlags=0|002002000020|1.1.2000|1.1.2050|||||||0000|||``` / ```složky bez souborů_SearchFlags=0|002000000000||||||||00001|0000|||``` / ```soubory ne starší než 10 minut_SearchFlags=0|002002000020|||10|-1|||||0000|||``` / ```soubory menší než 1MB_SearchFlags=0|002002000020|||||2|1|2||0000|||``` (vložit spolu se souvisejícími řádky do wincmd.ini pod [searches], znaky před ```_``` jsou uživatelský název funkce)
 <br/>
 ```Jak docílit?``` -
 <br/>
@@ -571,6 +568,8 @@ Přepínání ***Schéma napájení*** (ovládací panely) přes klávesové zkr
 ■ porovnání dat podle obsahu v Hledání souborů --> Zobrazit v panelu
 <br/>
 ■ automatické přejmenování podle vlastního vzorce
+<br/>
+❷ třetí panel
 
 ***🟦 Notepad++*** - hromadné odstranění řádků obsahující prázdné/žádné znaky/duplikáty, řazení řádků, výběr bloku textu ```ALT+LButton```, výběr souboru seznam ```RButton+Wheel```, ...
 <br/>
@@ -848,7 +847,7 @@ Z mých desetiletých pozorování je Firefox (určitě nebude jediný) nejlepš
 <br/>
 ***HRY***
 <br/>
-■ crash/error/bug = nestandardní FOV/FPS, režim kompatibility + Extended Kernel, dgVoodoo2 + DLL/EXE fixy/ovladače, CPU affinity, vypnout fullscreen/overlay /Power Efficiency (~Radeon Bloatware💩), chybějící rozlišení/frekvence, zapnout síťovou kartu/SWAP, zapnout/vypnout/kodeky/upravit/LAV Filters, neodstraňovat WMP, přejmenovat na "codsp.exe" (OpenGL), špatný název EXE
+■ crash/error/bug = nestandardní FOV/FPS, režim kompatibility + Extended Kernel, dgVoodoo2 + DLL/EXE fixy/ovladače, CPU affinity, vypnout fullscreen/overlay /Power Efficiency (~Radeon Bloatware💩), chybějící rozlišení/frekvence, zapnout síťovou kartu/SWAP, zapnout/vypnout/kodeky/upravit/LAV Filters, přejmenovat na "codsp.exe" (OpenGL), špatný název EXE
 <br/>
 ■ propady/nízké FPS, lagy, vysoké vytížení GPU, obrazové glitche = vypnout V-Sync/overlay /Power Efficiency (~Radeon Bloatware💩), dgVoodoo2
 <br/>
@@ -898,6 +897,16 @@ Z mých desetiletých pozorování je Firefox (určitě nebude jediný) nejlepš
 <br/>
 <img width="1280" alt="pcgw-lists" src="https://github.com/user-attachments/assets/e6390775-7851-4aff-9837-b74c6fa5fa78" />
 
+■ ***🟦 Process Monitor*** - detailed list of processes activities on SSD/registry/network. By moving archives, it is possible to determine whether game attempts to load data in different formats/locations when launched + it is also possible to uncover mysterious conditions of installers. ***🟦 FileActivityWatch*** - probably a buggy app = may cause CPU load + writes to SSD
+
+■ ***🟦 Universal Extractor*** (PORTABLE - copy configuration data to folder) - ultimate extractor supporting hundreds of formats. Ability to extract archives in bulk with a single click using a TXT list with accumulated passwords. aluigi.altervista.org, elberethzone.net, watto.org, gildor.org, oezmen.eu, regfiles.net, XeNTaX, ResHax, GAUP PRO
+
+■ get password for game "ZIP" (PK) archives from unlaunched EXE/DLL/SYS (32-bit) (CMD) - ```1``` ***🟦 Executable's strings lister and replacer 0.2.3a (exestringz)*** (EXE) - scan and save to TXT ```exestringz.exe 1 "4.exe" "passwords_list.txt"``` . ```2``` ***🟦 ZIP password scanner - zipcrypto*** (BMS) - add TXT to "ZIP" and ```quickbms.exe "zip_pwd_scan.bms" "4.zip"``` and "Password found:" in CMD indicates success. Test #1 - 1CPU + 10MB EXE + 2MB TXT = 0.5 minutes
+
+■ ***🟦 ISO Directory v0.5*** (Michel) - CD/DVD mini-image (can also be created manually by deleting end or middle of file in “HxD”). Maxi-image can be created manually using attempt/error metod (overwriting by 0 in "HxD" and checking in "FullEventLogView" when running EXE, ⚠️ even an unstable PC can cause data shift, which can invalidate maxi-image in eyes of DRM). ***🟦 WinCDEmu, (Alcohol 52% = DRM)*** - virtual drive
+
+***🟦 BikMod v0.3e (Beta) + 🟦 bink2-libass*** - ```binkw32.dll``` for loading SRT subtitles. 🟦 RADTools - modification of BIK/SMK video files
+
 ***🟦 Inno Setup XDELTA Patch Maker*** - patch creator
 
 ***🟦 RadeonTuner + 🟦 RadeonMod, ATI Tray Tools*** - Radeon Bloatware💩 + ATI/AMD Catalyst replacement ***🟦 ATI GPU Scaling Fix***
@@ -923,8 +932,6 @@ Z mých desetiletých pozorování je Firefox (určitě nebude jediný) nejlepš
 ```How to achieve?``` -
 <br/>
 ■ fake widescreen = deform internal 4:3 aspect ratio and, when rendering, stretch it to fit a widescreen monitor while maintaining original 4:3 aspect ratio
-
-***🟦 BikMod v0.3e (Beta) + 🟦 bink2-libass*** - ```binkw32.dll``` for loading SRT subtitles. 🟦 RADTools - modification of BIK/SMK video files
 
 ***Steam*** -
 <br/>
@@ -969,14 +976,6 @@ Z mých desetiletých pozorování je Firefox (určitě nebude jediný) nejlepš
 ```How to achieve?``` -
 <br/>
 ■ at very least (if not BitTorrent), same principle for verifying integrity of game files as used by Steam (to reveal foreign files, move files with correct hashes out of game folder, update rest of files within this folder, and then move everything back)
-
-■ ***🟦 Process Monitor*** - detailed list of processes activities on SSD/registry/network. By moving archives, it is possible to determine whether game attempts to load data in different formats/locations when launched + it is also possible to uncover mysterious conditions of installers. ***🟦 FileActivityWatch*** - probably a buggy app = may cause CPU load + writes to SSD
-
-■ ***🟦 Universal Extractor*** (PORTABLE - copy configuration data to folder) - ultimate extractor supporting hundreds of formats. Ability to extract archives in bulk with a single click using a TXT list with accumulated passwords. aluigi.altervista.org, elberethzone.net, watto.org, gildor.org, oezmen.eu, regfiles.net, XeNTaX, ResHax, GAUP PRO
-
-■ get password for game "ZIP" (PK) archives from unlaunched EXE/DLL/SYS (32-bit) (CMD) - ```1``` ***🟦 Executable's strings lister and replacer 0.2.3a (exestringz)*** (EXE) - scan and save to TXT ```exestringz.exe 1 "4.exe" "passwords_list.txt"``` . ```2``` ***🟦 ZIP password scanner - zipcrypto*** (BMS) - add TXT to "ZIP" and ```quickbms.exe "zip_pwd_scan.bms" "4.zip"``` and "Password found:" in CMD indicates success. Test #1 - 1CPU + 10MB EXE + 2MB TXT = 0.5 minutes
-
-■ ***🟦 ISO Directory v0.5*** (Michel) - CD/DVD mini-image (can also be created manually by deleting end or middle of file in “HxD”). Maxi-image can be created manually using attempt/error metod (overwriting by 0 in "HxD" and checking in "FullEventLogView" when running EXE, ⚠️ even an unstable PC can cause data shift, which can invalidate maxi-image in eyes of DRM). ***🟦 WinCDEmu, (Alcohol 52% = DRM)*** - virtual drive
 
 ## Security EN
 
@@ -1050,11 +1049,7 @@ With WinXP, this backup/restore method is problem-free, with Win7 it is more com
 
 ***🟦 AlternateStreamView*** - NTFS ADS (reveal and, if necessary, delete hidden data - e.g., a mark indicating that file originates from another PC). When archiving data, e.g., using WinRAR, hidden data is not saved by default
 
-***🟦 Registry Workshop*** - advanced replacement of "Regedit". "Load Hive" can be used to load and edit an external registry. To integrate with Total Uninstall, use following command in its settings - ```"RegWorkshopX64.exe" /g``` . “Undo” and “Redo” options when editing.
-<br/>
-```How to achieve?``` -
-<br/>
-■ more advanced (in a separate UI) "Undo" + "Redo"
+***🟦 Registry Workshop*** - advanced replacement of "Regedit". "Load Hive" can be used to load and edit an external registry. To integrate with Total Uninstall, use following command in its settings - ```"RegWorkshopX64.exe" /g``` . “Undo” and “Redo” options when editing (history)
 
 ***VMware Workstation*** (15) - e.g. possibility to run Win11 in Win7. Support for internet connection (bridging) (router can solve possible connection problems) and possibility of sharing folders - host/guest (e.g. for direct downloading from Win11 to Win7). For full functionality, after installing system (regular ISO) in VMware, ISO with drivers (VMware Tools) must be mounted to virtual drive and installed. 7-Zip can open a VMDK file with system
 
@@ -1228,7 +1223,7 @@ Switching ***Power Scheme*** (control panels) via hotkeys/shortcuts. ```HKLM\SYS
 <br/>
 ■ bug? - for some data, splitting can increase archive size by tens of % (1 RAR 214MB/56% vs 26 RAR 254MB/67%, probably an anomaly) [1](https://github.com/hornster02/Colin_McRae_Rally-2003-CZ)
 
-***🟦 Total Commander*** (PORTABLE - copy configuration data to folder + edit ```UseIniInProgramDir=1``` ```pluginbasedir=%COMMANDER_PATH%\plugins```) - fast/efficient replacement of Explorer/Desktop/Start Menu with lots of extra features (internal file association including icons, file comparison by content, change attributes, copy data paths to clipboard, show/hide certain files/folders, copying files with certain date while preserving directory structure, copying folders without files, bookmark list for quick access to data, creating CRC check files, advanced file searches by content - containing/not containing/text/HEX/..., moving data via address bar and its subfolders, cut+paste by left+right mouse click, right mouse button for data selection and hold for context menu, left+right keys for browsing panel history, new folder/file, verifying copied data for possible damage, ... = lower hundreds of hotkeys). wincmd.ini -
+***🟦 Total Commander*** (PORTABLE - copy configuration data to folder + edit ```UseIniInProgramDir=1``` ```pluginbasedir=%COMMANDER_PATH%\plugins```) - fast/efficient replacement of Explorer/Desktop/Start Menu with lots of extra features (internal file association including icons, file comparison by content, change attributes, copy data paths to clipboard, show/hide certain files/folders, bookmark list for quick access to data, creating CRC check files, advanced file searches by content - containing/not containing/text/HEX/..., moving data via address bar and its subfolders, cut+paste by left+right mouse click, right mouse button for data selection and hold for context menu, left+right keys for browsing panel history, new folder/file, verifying copied data for possible damage, ... = lower hundreds of hotkeys). wincmd.ini -
 <br/>
 ```IgnoreLinks=8```
 ```CopyLinks=1```
@@ -1251,7 +1246,13 @@ Switching ***Power Scheme*** (control panels) via hotkeys/shortcuts. ```HKLM\SYS
 <br/>
 ■ find abc extensions and ignore first founded folders 12 (paths are not written, and therefore it doesn't really work in practice) - ```*.a *.b *.c |1\ |2\```
 <br/>
+■ find all DLL files but ignore those whose names contain ```4*``` - ```*.dll | 4*```
+<br/>
 ■ copy files to different folders in bulk - search+select folders (panel 1), search+select files (panel 2) and drag them to panel 1 (+ "Options" + "Copy to all selected folders or links in destination panel")
+<br/>
+❷ “Folder Synchronization” - ignore archives ```*.* | *.rar *.7z *.zip```
+<br/>
+❷ copy files, including subfolders (“Only files of this type”) = ```with a date within range 2000 - 2050_SearchFlags=0|002002000020|1.1.2000|1.1.2050|||||||0000|||``` / ```folders without files_SearchFlags=0|002000000000||||||||00001|0000|||``` / ```soubory no older than 10 minutes_SearchFlags=0|002002000020|||10|-1|||||0000|||``` / ```files smaller than 1MB_SearchFlags=0|002002000020|||||2|1|2||0000|||``` (insert this along with related lines into wincmd.ini under [searches], characters before ```_``` are user's descriptions)
 <br/>
 ```How to achieve?``` -
 <br/>
@@ -1270,6 +1271,8 @@ Switching ***Power Scheme*** (control panels) via hotkeys/shortcuts. ```HKLM\SYS
 ■ compare data by content in File Search --> Show in Panel
 <br/>
 ■ automatic renaming based on a custom rule
+<br/>
+❷ third panel
 
 ***🟦 Notepad++*** - bulk removal of rows containing empty/no/duplicates characters, lines sorting, select text block ```ALT+left button```, file list show/select ```RButton+Wheel```, ...
 <br/>
@@ -1547,7 +1550,7 @@ Based on my ten years of observation, Firefox (surely won't be only one) is best
 <br/>
 ***GAMES***
 <br/>
-■ crash/error/bug = non-standard FOV/FPS, compatibility mode + Extended Kernel, dgVoodoo2 + DLL/EXE fixes/drivers, CPU affinity, disable fullscreen/overlay /Power Efficiency (~Radeon Bloatware💩), resolution/frequency missing, enable network card/SWAP, enable/disable/codecs/edit/LAV Filters, don't remove WMP, rename to "codsp.exe" (OpenGL), wrong EXE filename
+■ crash/error/bug = non-standard FOV/FPS, compatibility mode + Extended Kernel, dgVoodoo2 + DLL/EXE fixes/drivers, CPU affinity, disable fullscreen/overlay /Power Efficiency (~Radeon Bloatware💩), resolution/frequency missing, enable network card/SWAP, enable/disable/codecs/edit/LAV Filters, rename to "codsp.exe" (OpenGL), wrong EXE filename
 <br/>
 ■ drops/low FPS, lag, high GPU usage, visual glitches = disable V-Sync/overlay /Power Efficiency (~Radeon Bloatware💩), dgVoodoo2
 <br/>
@@ -1675,6 +1678,8 @@ Multimedia keys ,🟩KMP64X doesn't support global hotkeys
 
 For errors prevention i recommend using AutoHotkeyU64.exe and UTF-8 BOM format in scripts. Script has no user interface (apart "WindowSpy" function - another EXE is not used). AHK contains a few functional scripts such as -
 <br/>
+■ STEAM - import INSTALLSCRIPT.VDF to REGISTRY (CZ/EN game lang + 32/64-bit = 4 AHK). No UI except "OK" (File not found, Registry section not found, Permission error, Entries added counter)
+<br/>
 ■ hold ```F12``` on/off borderless fullscreen (useful for games)
 <br/>
 ■ hold ```F11``` prevents mouse cursor from moving outside active window - switch (useful for games)
@@ -1708,6 +1713,8 @@ For errors prevention i recommend using AutoHotkeyU64.exe and UTF-8 BOM format i
 ***ČEŠTINA***
 
 Pro předejití chyb doporučuji používat AutoHotkeyU64.exe a ve skriptech formát UTF-8 BOM. Skript nemá žádné uživatelské rozhraní (kromě funkce "WindowSpy" - další EXE není spuštěn). AHK obsahuje návod pro začátečníky (globální zkratky, nebo několik funkcí na jedné klávese v rámci jednoho programu přes class a window title) a pár funkčních skriptů jako jsou -
+<br/>
+■ STEAM - importovat INSTALLSCRIPT.VDF do REGISTRY (CZ/EN jazyk her + 32/64-bit = 4 AHK). Žádná UI kromě "OK" (Soubor nenalezen, Registry sekce nenalezena, Chyba oprávnění, Počet přidaných položek)
 <br/>
 ■ podržení ```F12``` zapne/vypne fullscreen - přepínač (užitečné pro hry)
 <br/>
@@ -1874,13 +1881,13 @@ VOP = Všeobecné obchodní podmínky
 
 ***Možná náhrada + opravdový upgrade připojení (navýšení rychlosti u 😉Sralnet z 16 na 300 bylo nevyžádané+nechtěné)***
 <br/>
-```O2 Datamanie``` 2 výhody -
+```Vodafone 1000GB``` 2 výhody -
 <br/>
 ■ anonymní předplacená SIM využitelná po celé ČR = dokud nebudou předplacené SIM (ty bez smluv/dluhů) postavené mimo zákon (ztracené+zneužité předplacené SIM na občanku by asi pro většinu byly méně škodlivé než dluhy = důsledky takových zneužitých SIM by asi nikdy nebyly na úrovni třeba zbraní), tak budou koncesionářské poplatky nevymahatelné (dokud se z nich nestane daň)
 <br/>
-■ nižší cena ~2500+ vs 3600
+■ nižší cena 2500 vs 3600
 <br/>
 ■ nevýhoda - "zastaralé" generace sítí se v ČR postupně vypínají a tak i moderní 4G/android7 bude někdy nutné za ~250,- vyměnit
 <br/>
-■ teoretická a bohužel postupně se zmenšující nevýhoda - 1200+GB FUP
+■ teoretická a bohužel postupně se zmenšující nevýhoda - 1000GB FUP
 
