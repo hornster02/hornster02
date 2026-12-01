@@ -1,5 +1,7 @@
 
 
+
+
 Text content of this page varies depending on whether it is displayed as HTML or as original MD file (written in Notepad++) + my possible error/omission in formatting may unintentionally alter content displayed in HTML.
 <br/>
 Textový obsah této stránky se liší podle toho, zda se zobrazí jako HTML a nebo jako MD originál (psaný v Notepad++) + moje případná chyba/opomenutí ve formátování může pozměnit zobrazený obsah v HTML i nechtěně.
@@ -8,7 +10,7 @@ Textový obsah této stránky se liší podle toho, zda se zobrazí jako HTML a 
 <br/>
 ⬇️ ***CZ*** - [Security](#security-cz) 🔸 [HW](#hw-cz) 🔸 [Games](#games-cz) 🔸 [Other](#other-cz) ⬇️⠀ [↗️ Stars-list](https://github.com/stars/hornster02/lists/non-41444)⠀ ⬇️ ***EN***(deepl.com) - [Security](#security-en) 🔸 [HW](#hw-en) 🔸 [Games](#games-en) 🔸 [Other](#other-en) ⬇️
 <br/>
-```What's new``` - more detailed CTRL+C/V metod for Windows install/backup/restore process (Jan 15, 2026), AlternateStreamView (Feb 1, 2026), RadeonTuner+Null File Finder+Hexer+AIM Toolkit (May 1, 2026), UnSign (May 15, 2026), VideoSubFinder (Jun 1, 2026)
+```What's new``` - more detailed CTRL+C/V metod for Windows install/backup/restore process (Jan 15, 2026), AlternateStreamView (Feb 1, 2026), RadeonTuner+Null File Finder+Hexer+AIM Toolkit (May 1, 2026), UnSign (May 15, 2026), VideoSubFinder (Jun 1, 2026), Xpdf command line tools+pdf2htmlEX (Dec 1, 2026)
 
 ⬇️ [Autohotkey v1.1 scripts](#ahk) 🔸 [KMPlayer Skin + AHK](#kmp) 🔸 [Starnet](#Starnet) ⬇️
 
@@ -38,7 +40,7 @@ I'm not author of translations (most of them come from retail CD/DVD). Nejsem au
 
 ■ k CZ přidávám ```SHA3_512``` (ověření souborů) + ```REG``` (instalace hry) + ```LST``` (archiv = katalog dat - podporuje synchronizaci i mezi skutečnými daty a katalogem [podle byte velikosti, ne podle obsahu]) + složku ```_ZBYTECNOSTI``` (aktivace CZ souborem, různé menší zbytky, ...) = TotalCMD
 <br/>
-■ ```BAT``` (Windows\System32 "cmd.exe" "conhost.exe" "attrib.exe" - pokud chybí, tak je možné je jednoduše vložit) automatizace (hromadné úpravy dat, pouze ve složce spuštění) je možné nahradit čistějším TotalCMD (spustit/najít/hromadně/přejmenovat/přesunout/odstranit)
+■ ```BAT``` (Windows\System32 "cmd.exe" "conhost.exe" - pokud chybí, tak je možné je jednoduše vložit) automatizace (hromadné úpravy dat, pouze ve složce spuštění) je možné nahradit čistějším TotalCMD (spustit/najít/hromadně/přejmenovat/přesunout/odstranit)
 <br/>
 ■ slovo ```DOKUMENTY``` je označení systémových složek DocumentsAndSettings/Users/ProgramData = v různých systémech/nastaveních/jazycích/verzích her mohou být cesty různé a uvedení výchozích tedy nemá smysl = pokud hledaný soubor chybí, tak je pro jeho vygenerování zřejmě nutné hru nejdříve spustit (soubory je možné najít i podle datumu/Google/PCGW)
 <br/>
@@ -206,6 +208,36 @@ V roce 2026 byl CZ Manager nahrazen revolučním ```CZManager Agent``` (zřejmě
 <br/>
 <img width="1280" alt="level" src="https://github.com/user-attachments/assets/025b6f96-2f79-449f-a36d-67d1232fda59" />
 
+***Oskenované časopisy -***
+<br/>
+[↗️ LEVEL PDF archiv](https://level.cz/level/)⠀
+<br/>
+[↗️ SCORE PDF archiv](https://www.score.cz/1.8-archiv)⠀ - PDF se mohou stáhnout z score.cz/pdf_reader/web/pdf-827 (827 je Score 1 = score.cz/1.827.aktuality.clanek-score-1)
+
+[↗️ Moje skeny (2020-2021, scanner "CanoScan LiDE 600F" - 2006) + převzatý SCORE List. Offline bez reklam v této kvalitě mám LEVEL 096-212 (2003-2011) a SCORE 191-214 (2010-2011)](https://drive.google.com/drive/folders/1Yt8MeaPYGC3FOCNmCTlWyD_fX76Kto86)⠀ -
+<br/>
+LEVEL 101 (2003-06) + 116 (2004-08) -
+<br/>
+```Verze 1/3 (PDF, rastr - 2020)``` (Velikost 243MB) - skenovat do "lossy" byla stupidita (budoucí konverze "lossy1 --> lossy2" snižují kvalitu a zvětšují soubory protože "lossy1" oproti "lossless1" přidává nechtěný šum/artefakty). Přesvícení snižuje "detaily" papíru (maskuje ho) a velikost, čitelnost písma (nemusí být důležitá, pokud má být nahrazena fontem) také hodně závisí na nastaveném gamma monitoru. Zvolený postup - Toolbox 5.0 (JPG) + FastStone Image Viewer (JPG) + NAPS2 (JPG + Tesseract + PDFsharp)
+<br/>
+```Verze 2/3 (HTML, rastr+font - 2026)``` (Velikost 104MB) - zvolený postup - pdfimages.exe + XnViewMP (AVIF) + NAPS2 (JPG + Tesseract + PDFsharp) + pdf2htmlEX.exe + AVIF
+<br/>
+■ Výhody - písmo které zoomováním neztrácí na kvalitě a převyšuje (často i řádově) fyzický originál + velikost (-57%) + upravitelné soubory bez rozbalování/konverzí (HTML+CSS+AVIF) + 3 druhy zobrazení = překrytí částí obrázků OCR (černý text na bílém pozadí) + OCR včetně pozic ale bez obrázků (1MB/časopis) (odstranit AVIF) + pouze obrázky, ale s podporou vyhledávání (přepsat SKRYTE OCR\CSS.CSS)
+<br/>
+■ Nevýhody - zoufalý OCR + velká spotřeba RAM, pomalejší vykreslování, pomalý zoom (kvůli AVIF) + nižší kvalita obrázků (-5%) + horší kompatibilita (AVIF podporuje FF99+, OCR bez AVIF FF19+)
+<br/>
+```Verze 3/3 (HTML, rastr+font - 2040)``` -
+<br/>
+■ použít free offline AI OCR korektora textu. Nutná 100% úspěšnost při rozlišování mezi obrázky, obrázky s textem, textem, malými znaky (diakritika/tečky/čárky/...), velikostí, jazykem, pozicemi. Pro zjednodušení pozicování nepřekrývat písmena, ale vložit text černým fontem do vyhrazených bílých obdélníků, zvýrazněná slova/písmena originálu odlišit čímkoli kromě úprav základních barev pozadí/fontu /typu (kvůli stejné čitelnosti textu bez nutnosti neustálých úprav světlosti monitoru)
+<br/>
+■ 25% úspora dat (celkem 82% na 44MB). Automatické přemalování (v rámci celých obrázků = neskládat v průběhu vykreslování Frankensteina z mnoha různých obrázků - výkon nevýkon), hlavních textových částí bílými obdélníky, pro odlišení (a zjednodušení) klidně ponechat barevné okraje. Kvalita obrázků zůstane na úrovni roku 2026
+<br/>
+<img width="1280" alt="a" src="https://github.com/user-attachments/assets/695ffb1f-80f6-4c04-8152-ea52faaf8f71" />
+<br/>
+<img width="1280" alt="b" src="https://github.com/user-attachments/assets/0c21e364-0f10-4b63-bf7a-1e5abaddcbfe" />
+<br/>
+<img width="1280" alt="c" src="https://github.com/user-attachments/assets/72426745-6aa1-4a56-bdc8-9bcb614ab1b3" />
+
 ***🟦 RadeonTuner + 🟦 RadeonMod, ATI Tray Tools*** - náhrada za Radeon Bloatware💩 + ATI/AMD Catalyst ***🟦 ATI GPU Scaling Fix***
 
 ***[🟦 Custom Resolution Utility](https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU)*** - vlastní rozlišení, obnovovací frekvence, poměr stran monitoru (+ jejich kombinace) + možnost odstranit všechna rozlišení atd (např. odstraněním všech 60Hz se tyto přestanou zobrazovat/nastavovat = co může následovat po připojení monitoru/GPU které 61+Hz neumí a třeba i používají stejný ovladač je otázka = černá obrazovka nebo něco víc?), ⚠️ hry které jsou (papírově) natvrdo naprogramovány na např. 60Hz crashnou (0 60Hz rozlišení = žádná rozlišení). Možnost obejití limitu maximálního rozlišení u starých GPU snížením obnovovací frekvence - např. 2560x1080x54Hz na Radeon HD 4670 (2008 - 1920x1200x60Hz). "Detailed resolutions" sloty se mohou uvolnit i v "Edit..." u monitoru. Freesync (a další funkce) se upravují v "Edit..." u monitoru (nechat zaškrtnutý "Include if slot available") a v "Extension blocks" / "CTA-861"/"Data blocks". Může se hodit vždy ponechat alespoň 1 volný slot a volné 2 byte
@@ -294,7 +326,7 @@ Emoji (mají různý počet znaků) + různá písma + náhodné? HEX / části 
 <br/>
 ■ blacklist command-line, block until reboot, blacklist/whitelist (Process Path, Parent Process)
 
-🚫***Easy File Locker*** (XOSLAB.COM, 2016) - zakázat přístup/číst/zapsat/smazat/skrýt soubory/složky (výběr z) + možnost přidat procesy s neomezeným přístupem. Zamknutí funguje jen když je spuštěný SYS ovladač (lehce obejitelné = dá se zapínat/vypínat přes zástupce/klávesové zkratky bez nutnosti spouštět EFL - NirCmd)
+🚫***Easy File Locker*** (XOSLAB.COM, 2016) - zakázat přístup/číst/zapsat/smazat/skrýt soubory/složky (výběr z) + možnost přidat procesy s neomezeným přístupem (podle jednotlivých souborů/složek). Zamknutí funguje jen když je spuštěný SYS ovladač (lehce obejitelné = dá se zapínat/vypínat přes zástupce/klávesové zkratky bez nutnosti spouštět EFL - NirCmd)
 <br/>
 ```Jak docílit?``` -
 <br/>
@@ -308,7 +340,7 @@ Emoji (mají různý počet znaků) + různá písma + náhodné? HEX / části 
 <br/>
 ```Chyby``` - neošetřené NTFS linky mohou ochranu obejít + nemusí fungovat u některých ramdisků (ImDisk Toolkit, Primo Ramdisk) + u AIM Toolkit ramdisku funguje, ale ⚠️WizTree ochranu částečně obejde (bez přístupu, ale odhalí data) + pokus o omezení přístupu procesy otevřených dat může způsobit "freeze" - nejdříve tedy procesy ukončit, SYS ovladač se spouští jako System 1 (Boot 0, Auto 2)
 
-🚫***🟦 EaseFilter*** - různá omezení přístupu neschválených procesů do vybraných složek/souborů/registru + sandbox složky. 🚫***🟦 File System Protector*** - ⚠️WizTree ochranu obejde + všechny verze děsivě neoptimalizované (vysoké nároky na CPU při běžné práci s daty, problém je v SYS). Do ```Exclusions.DB``` se (bohužel) nevkládají cesty
+🚫***🟦 EaseFilter*** - různá omezení přístupu neschválených procesů do vybraných složek/souborů/registru + sandbox složky. 🚫***🟦 File System Protector*** - ⚠️WizTree ochranu obejde + všechny verze děsivě neoptimalizované (vysoké nároky na CPU při běžné práci s daty, problém je v SYS). Do ```Exclusions.DB``` se (bohužel) nevkládají cesty. ***🟦 VaultGuard*** (wesmar)
 
 🚫***🟦 FileLocker*** (Jens Scheffler) - zakázat přístup (čtení+zápis+mazání) k vybraným souborům (bohužel ne složek) CMD procesem ```FileLocker.exe "a:\1.exe" "a:\2"``` . Lehce obejitelné (ukončit EXE). ***🟦 IObit Unlocker*** - odemknutí (NTFS/proces) vybraných souborů/složek
 
@@ -402,7 +434,7 @@ U WinXP je tento způsob zálohy/obnovy bezproblémový, u Win7 je to složitěj
 
 ***🟦 XInput Plus*** - detailní nastavení gamepadu. Pro možnost přemapování (KeyAssign, levá je funkce a pravá vybírací je HW tlačítko) tlačítek zapnout ```Enable DirectInput Output``` (DirectInput)
 
-***Comfort On-Screen Keyboard Pro*** - SW klávesnice
+***Comfort On-Screen Keyboard Pro*** - SW (numerická) klávesnice
 
 ***🟦 OverdriveNTool, 🟦 AMD GPU Clock Tool, MSI Afterburner*** - napětí/frekvence pro Radeon - profily - klávesové zkratky/zástupce
 
@@ -468,7 +500,7 @@ Přepínání ***Schéma napájení*** (ovládací panely) přes klávesové zkr
 
 ***🟦 7+ Taskbar Tweaker, 🟦 WinaeroTweaker*** - úprava uživatelského rozhraní Win7+11
 <br/>
-***ExplorerPatcher, 🟦 WinPaletter,*** [***🟦 Classic Theme and UI***](https://www.askvg.com/enable-classic-theme-and-ui-in-windows-11-using-askvg-theme/) - oprava rozbitého/matoucího/šedobílého Win11 rozhraní z devadesátých let 🤮
+***ExplorerPatcher, 🟦 WinPaletter, 🟦 SignGuiPatcher*** [***🟦 Classic Theme and UI***](https://www.askvg.com/enable-classic-theme-and-ui-in-windows-11-using-askvg-theme/) - oprava rozbitého/matoucího/šedobílého Win11 rozhraní z devadesátých let 🤮
 
 ***🟦 Pazera Free Audio Extractor, 🟦 MKVToolNix*** - úprava videosouborů bez nutnosti konverze. Odstraňování/extrahování audiostop, podrobné informace o audio/video souborech, ...
 
@@ -547,9 +579,9 @@ Přepínání ***Schéma napájení*** (ovládací panely) přes klávesové zkr
 <br/>
 ■ hromadně zkopírovat soubory do různých složek - vyhledat+označit složky (panel1), vyhledat+označit soubory (panel2) a ty přetáhnout do panel1 (+ "Možnosti" + "Kopírovat do všech vybraných složek nebo odkazů v cílovém panelu")
 <br/>
-❷ "Synchronizace složek" - ignorovat archivy ```*.* | *.rar *.7z *.zip```
+■ "Synchronizace složek" - ignorovat archivy ```*.* | *.rar *.7z *.zip```
 <br/>
-❷ zkopírovat soubory včetně podsložek ("Pouze soubory tohoto typu") = ```s datem v rozmezí 2000 - 2050_SearchFlags=0|002002000020|1.1.2000|1.1.2050|||||||0000|||``` / ```složky bez souborů_SearchFlags=0|002000000000||||||||00001|0000|||``` / ```soubory ne starší než 10 minut_SearchFlags=0|002002000020|||10|-1|||||0000|||``` / ```soubory menší než 1MB_SearchFlags=0|002002000020|||||2|1|2||0000|||``` (vložit spolu se souvisejícími řádky do wincmd.ini pod [searches], znaky před ```_``` jsou uživatelský název funkce)
+■ zkopírovat soubory včetně podsložek ("Pouze soubory tohoto typu") = ```s datem v rozmezí 2000 - 2050_SearchFlags=0|002002000020|1.1.2000|1.1.2050|||||||0000|||``` / ```složky bez souborů_SearchFlags=0|002000000000||||||||00001|0000|||``` / ```soubory ne starší než 10 minut_SearchFlags=0|002002000020|||10|-1|||||0000|||``` / ```soubory menší než 1MB_SearchFlags=0|002002000020|||||2|1|2||0000|||``` (vložit spolu se souvisejícími řádky do wincmd.ini pod [searches], znaky před ```_``` jsou uživatelský název funkce)
 <br/>
 ```Jak docílit?``` -
 <br/>
@@ -569,7 +601,7 @@ Přepínání ***Schéma napájení*** (ovládací panely) přes klávesové zkr
 <br/>
 ■ automatické přejmenování podle vlastního vzorce
 <br/>
-❷ třetí panel
+■ třetí panel
 
 ***🟦 Notepad++*** - hromadné odstranění řádků obsahující prázdné/žádné znaky/duplikáty, řazení řádků, výběr bloku textu ```ALT+LButton```, výběr souboru seznam ```RButton+Wheel```, ...
 <br/>
@@ -670,6 +702,8 @@ Rozšířené vyhledávání -
 ■ okamžitého uložení souboru?
 
 ***🟦 SumatraPDF*** - rychlý prohlížeč PDF. Možnost skrytí veškerého UI
+
+***🟦 Xpdf command line tools*** - extrahování obrázků z PDF (třeba když text není vyhledávatelný a je možné použít původní obrázky=stránky = pokud zoom rozmazává písmo, tak je pevnou součástí stránek) ```pdfimages.exe -raw "a:\2.pdf" "a:\2"``` . Převod PDF do PNG s 400% DPI pro zachování maximální byť limitované ostrosti písma (třeba když text není vyhledávatelný a není možné použít původní obrázky=stránky = pokud zoom nerozmazává písmo, tak není pevnou součástí stránek) ```pdftopng.exe -r 400 "a:\2.pdf" "a:\2"``` . ***🟦 pdf2htmlEX*** - převod PDF do HTML ```pdf2htmlEX.exe --embed-image 0 --embed-javascript 0 --embed-css 0 --embed-font 0 --embed-outline 0 --embed-external-font 0 --svg-embed-bitmap 0 2.pdf```
 
 ***🟦 Screen Ruler*** (Bluegrams) - pravítko
 
@@ -885,7 +919,7 @@ Z mých desetiletých pozorování je Firefox (určitě nebude jediný) nejlepš
 <br/>
 ■ gamepad nefunguje = nešahat na myš/klávesnici
 
-***🟦 Audacity (PORTABLE - zkopírovat konfigurační data do složky ```Portable Settings``` + upravit TEMP cestu), 🟦 Avidemux, 🟦 VLC (PORTABLE - zkopírovat konfigurační data do složky ```portable```), 🟦 XnViewMP, PDF Image Extractor Free***
+***🟦 Audacity (PORTABLE - zkopírovat konfigurační data do složky ```Portable Settings``` + upravit TEMP cestu), 🟦 Avidemux, 🟦 VLC (PORTABLE - zkopírovat konfigurační data do složky ```portable```), 🟦 XnViewMP***
 
 ## Games EN
 
@@ -997,7 +1031,7 @@ Emojis (have different numbers of characters) + various fonts + random? HEX / pa
 <br/>
 ■ blacklist command-line, block until reboot, blacklist/whitelist (Process Path, Parent Process)
 
-🚫***Easy File Locker*** (XOSLAB.COM, 2016) - deny access/reading/writing/deleting/hiding files/folders (choice from) + possibility to add processes with unrestricted access. Locking only works when SYS driver running (easy to bypass = can be turned on/off via hotkeys/shortcuts without starting app - NirCmd)
+🚫***Easy File Locker*** (XOSLAB.COM, 2016) - deny access/reading/writing/deleting/hiding files/folders (choice from) + possibility to add processes with unrestricted access (by individual files/folders). Locking only works when SYS driver running (easy to bypass = can be turned on/off via hotkeys/shortcuts without starting app - NirCmd)
 <br/>
 ```How to achieve?``` -
 <br/>
@@ -1011,7 +1045,7 @@ Emojis (have different numbers of characters) + various fonts + random? HEX / pa
 <br/>
 ```Bugs``` - untreated NTFS links can bypass protection + may not work with some ramdisks (ImDisk Toolkit, Primo Ramdisk) + works with AIM Toolkit ramdisk, but ⚠️WizTree partially bypasses protection (no access, but reveals data) + attempting to restrict access to opened data by processes may cause "freeze" - so terminate processes first, SYS driver starts as System 1 (Boot 0, Auto 2)
 
-🚫***🟦 EaseFilter*** - various access restrictions of unapproved processes to selected folders/files/registry + sandbox folders. 🚫***🟦 File System Protector*** - ⚠️WizTree bypasses protection + all versions are terribly unoptimized (problem is in SYS). Paths are not inserted into ```Exclusions.DB``` (unfortunately)
+🚫***🟦 EaseFilter*** - various access restrictions of unapproved processes to selected folders/files/registry + sandbox folders. 🚫***🟦 File System Protector*** - ⚠️WizTree bypasses protection + all versions are terribly unoptimized (problem is in SYS). Paths are not inserted into ```Exclusions.DB``` (unfortunately). ***🟦 VaultGuard*** (wesmar)
 
 🚫***🟦 FileLocker*** (Jens Scheffler) - deny access (read/write/delete) to selected files (unfortunately not folders) by CMD process ```FileLocker.exe "a:\1.exe" "a:\2"```. Easy to bypass (close EXE). ***🟦 IObit Unlocker*** - unlock selected files/folders
 
@@ -1105,7 +1139,7 @@ With WinXP, this backup/restore method is problem-free, with Win7 it is more com
 
 ***🟦 XInput Plus*** - detailed gamepad settings. To remap buttons (KeyAssign, left is a function and right selectable is a HW button) enable ```Enable DirectInput Output``` (DirectInput)
 
-***Comfort On-Screen Keyboard Pro*** - SW keyboard
+***Comfort On-Screen Keyboard Pro*** - SW (numeric) keyboard
 
 ***🟦 OverdriveNTool, 🟦 AMD GPU Clock Tool, MSI Afterburner*** - voltage/frequency for Radeon - profiles - shortcuts/hotkeys
 
@@ -1171,7 +1205,7 @@ Switching ***Power Scheme*** (control panels) via hotkeys/shortcuts. ```HKLM\SYS
 
 ***🟦 7+ Taskbar Tweaker, 🟦 WinaeroTweaker*** - modifying Win7+11 user interface
 <br/>
-***ExplorerPatcher, 🟦 WinPaletter,*** [***🟦 Classic Theme and UI***](https://www.askvg.com/enable-classic-theme-and-ui-in-windows-11-using-askvg-theme/) - fixing broken/confusing/greywhite Win11 interface from 90s 🤮
+***ExplorerPatcher, 🟦 WinPaletter, 🟦 SignGuiPatcher*** [***🟦 Classic Theme and UI***](https://www.askvg.com/enable-classic-theme-and-ui-in-windows-11-using-askvg-theme/) - fixing broken/confusing/greywhite Win11 interface from 90s 🤮
 
 ***🟦 Pazera Free Audio Extractor, 🟦 MKVToolNix*** - editing video files without conversion.  Removing/extracting audio tracks, detailed information about audio/video files, ...
 
@@ -1250,9 +1284,9 @@ Switching ***Power Scheme*** (control panels) via hotkeys/shortcuts. ```HKLM\SYS
 <br/>
 ■ copy files to different folders in bulk - search+select folders (panel 1), search+select files (panel 2) and drag them to panel 1 (+ "Options" + "Copy to all selected folders or links in destination panel")
 <br/>
-❷ “Folder Synchronization” - ignore archives ```*.* | *.rar *.7z *.zip```
+■ “Folder Synchronization” - ignore archives ```*.* | *.rar *.7z *.zip```
 <br/>
-❷ copy files, including subfolders (“Only files of this type”) = ```with a date within range 2000 - 2050_SearchFlags=0|002002000020|1.1.2000|1.1.2050|||||||0000|||``` / ```folders without files_SearchFlags=0|002000000000||||||||00001|0000|||``` / ```soubory no older than 10 minutes_SearchFlags=0|002002000020|||10|-1|||||0000|||``` / ```files smaller than 1MB_SearchFlags=0|002002000020|||||2|1|2||0000|||``` (insert this along with related lines into wincmd.ini under [searches], characters before ```_``` are user's descriptions)
+■ copy files, including subfolders (“Only files of this type”) = ```with a date within range 2000 - 2050_SearchFlags=0|002002000020|1.1.2000|1.1.2050|||||||0000|||``` / ```folders without files_SearchFlags=0|002000000000||||||||00001|0000|||``` / ```soubory no older than 10 minutes_SearchFlags=0|002002000020|||10|-1|||||0000|||``` / ```files smaller than 1MB_SearchFlags=0|002002000020|||||2|1|2||0000|||``` (insert this along with related lines into wincmd.ini under [searches], characters before ```_``` are user's descriptions)
 <br/>
 ```How to achieve?``` -
 <br/>
@@ -1272,7 +1306,7 @@ Switching ***Power Scheme*** (control panels) via hotkeys/shortcuts. ```HKLM\SYS
 <br/>
 ■ automatic renaming based on a custom rule
 <br/>
-❷ third panel
+■ third panel
 
 ***🟦 Notepad++*** - bulk removal of rows containing empty/no/duplicates characters, lines sorting, select text block ```ALT+left button```, file list show/select ```RButton+Wheel```, ...
 <br/>
@@ -1373,6 +1407,8 @@ Advanced search -
 ■ save file immediately?
 
 ***🟦 SumatraPDF*** - fast PDF viewer. Option to hide all UI
+
+***🟦 Xpdf command line tools*** - extracting images from PDF (for example, when text isn't searchable and it's possible to use original images=pages - if zooming blurs text, then is an integral part of pages) ```pdfimages.exe -raw "a:\2.pdf" "a:\2"``` . Convert PDF to PNG with 400% DPI to preserve as much font sharpness as possible, although limited (for example, when text isn't searchable and it's not possible to use original images=pages - if zooming doesn't blur text, then is not an integral part of pages) ```pdftopng.exe -r 400 "a:\2.pdf" "a:\2"``` . ***🟦 pdf2htmlEX*** - convert PDF to HTML ```pdf2htmlEX.exe --embed-image 0 --embed-javascript 0 --embed-css 0 --embed-font 0 --embed-outline 0 --embed-external-font 0 --svg-embed-bitmap 0 2.pdf```
 
 ***🟦 Screen Ruler*** (Bluegrams) - ruler
 
@@ -1588,7 +1624,7 @@ Based on my ten years of observation, Firefox (surely won't be only one) is best
 <br/>
 ■ gamepad not working = don't touch mouse/keyboard
 
-***🟦 Audacity (PORTABLE - copy configuration data to folder ```Portable Settings``` + edit TEMP path), 🟦 Avidemux, 🟦 VLC (PORTABLE - copy configuration data to folder ```portable```), 🟦 XnViewMP, PDF Image Extractor Free***
+***🟦 Audacity (PORTABLE - copy configuration data to folder ```Portable Settings``` + edit TEMP path), 🟦 Avidemux, 🟦 VLC (PORTABLE - copy configuration data to folder ```portable```), 🟦 XnViewMP***
 
 ## KMP
 
@@ -1890,4 +1926,3 @@ VOP = Všeobecné obchodní podmínky
 ■ nevýhoda - "zastaralé" generace sítí se v ČR postupně vypínají a tak i moderní 4G/android7 bude někdy nutné za ~250,- vyměnit
 <br/>
 ■ teoretická a bohužel postupně se zmenšující nevýhoda - 1000GB FUP
-
